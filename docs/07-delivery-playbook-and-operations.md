@@ -14,12 +14,30 @@ Sell a decision before selling hardware. Agree on the deliverable and acceptance
 
 Price discovery and the pilot separately from procurement. State who owns the machines, installation, warranty, on-call work, on-site visits, offline updates and exit handover. No remote support in a physical air gap. Schedule non-urgent model refreshes by value, not automatically; agree a separate urgent security patch process.
 
+## Privacy services for Finnish and EU clients
+
+Offer these services separately or alongside a deployment. A client with an existing AI system can start with a review without buying hardware. Use the [GDPR checklist](13-gdpr-and-data-protection.md) to agree what evidence the client needs.
+
+| Service | Scope the work by | What the client receives |
+|---|---|---|
+| GDPR readiness assessment | One workflow, its purpose, affected people and suppliers | A data-flow diagram, impact-assessment screening notes and a list of unresolved decisions with owners and deadlines. |
+| Data classification and permission mapping | Source collections, user groups and access exceptions | A table showing who may see each data category, plus test results for allowed, denied and revoked access. |
+| Privacy by design | One application and its connectors, logs and support channels | Configured limits on data collection, history and access, with evidence of what is actually stored or sent during a test session. |
+| Retention and deletion verification | Each copy of a record, including indexes, caches, exports and backups | A retention schedule and a rehearsal showing where a corrected or deleted test record still appears, including after restore. Document exceptions and retest outstanding fixes. |
+| Ongoing regulatory and operational review | Agreed review dates and changes to purpose, models, suppliers or support locations | A dated change report, repeat checks of affected controls and an action list for the client's privacy lead and IT team. |
+
+**Example proposal:** for a Finnish manufacturer, quote a fixed fee to review one manuals library and two user groups. Demonstrate that a technician can find an approved manual but cannot retrieve a restricted work order, even from an earlier chat after access is revoked. Quote remediation separately and offer recurring reviews when new sites or suppliers join.
+
+The consultancy documents findings and implements agreed controls. The controller remains accountable for its processing, and any processor retains its own obligations. A successful technical test is not a GDPR certification.
+
 ## Pilot scorecard — complete on client premises
 
 Record scope, dates, model and runtime revisions, hardware, corpus and permission snapshots, sample sizes and reviewer. Freeze a held-out set before tuning. Compare the same tasks with the current permitted workflow. Use more than one reviewer for high-impact cases. Blank results mean **not tested**.
 
 | Decision | Evidence | Acceptance agreed before trial | Observed / owner |
 |---|---|---|---|
+| Is personal-data processing authorised? | [GDPR assessment](13-gdpr-and-data-protection.md), roles, basis, contracts, notices, impact and transfer decisions, deletion and incident procedures | Required controls and approvals in place before processing; no unresolved blockers | — |
+| Does it work in the required languages? | [Finnish, English and any required Swedish cases](12-finland-and-eu.md) with source versions and reviewer corrections | Set minimums per language and source-language pair | — |
 | Is access correct? | Allowed and denied cases, revoked rights, stale grants, history and exports | No unauthorized disclosure; authorized controls work | — |
 | Is the boundary respected? | [Isolation evidence](03-security-and-network-architecture.md) including cold boot, outage and maintenance | No unapproved transfer; required paths observed | — |
 | Are answers useful? | Supported correct answers / answerable cases; correct abstentions / unanswerable cases; citation review | Set both thresholds and critical-error rule | — |

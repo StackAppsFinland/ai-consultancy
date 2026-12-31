@@ -27,13 +27,9 @@ Replay the measured arrival pattern, including bursts and long prompts. For each
 
 [Apple's 2025 Mac Studio specifications](https://support.apple.com/en-us/122211) list a 96 GB M3 Ultra, a 256 GB option and a 128 GB option on the higher M4 Max configuration. Check orderability and local pricing. Use 10Gb Ethernet for this layout; independent replicas need no Thunderbolt mesh.
 
-```text
-Managed clients -> internal gateway -> permission-aware retrieval -> model router
-                                         |                           |-- Mac 1: chat A
-                                  local source/index                 |-- Mac 2: chat B
-                                                                     |-- Mac 3: coding
-Separate sandbox runners and local package mirror                    `-- Mac 4: batch
-```
+![A gateway filters evidence by user permissions, then routes work to two chat replicas, a coding Mac or a batch Mac.](diagrams/03-four-macs.svg)
+
+Keep code execution on [separate sandbox runners](06-code-building-and-external-capabilities.md) with a local package mirror.
 
 - Start with one [candidate model](04-model-and-inference-stack.md) and local search. Add the second Mac for measured queue pressure or maintenance cover, the third for sustained code traffic and the fourth for OCR, indexing or evaluation. If idle, do not buy them. If chat dominates, test a third chat replica instead.
 - Host identity integration, gateway, index, database and monitoring on supported internal infrastructure. One Linux host is a pilot convenience and a single point of failure. A second chat replica cannot recover a lost database, coding worker, switch or power circuit.

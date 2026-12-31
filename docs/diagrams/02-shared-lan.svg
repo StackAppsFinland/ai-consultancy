@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="title desc" font-family="Avenir Next, DejaVu Sans, sans-serif">
+<title id="title">Shared AI on a corporate network</title>
+<desc id="desc">Managed clients use a gateway. Windows Server provides identity and files. Local search checks access before a Linux GPU worker receives evidence.</desc>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#fafbf8" stroke="none" stroke-width="2"/>
+<rect x="50" y="43" width="7" height="11" rx="1" fill="#007367" stroke="none" stroke-width="2"/>
+<rect x="60" y="36" width="7" height="18" rx="1" fill="#2359b3" stroke="none" stroke-width="2"/>
+<rect x="70" y="29" width="7" height="25" rx="1" fill="#007367" stroke="none" stroke-width="2"/>
+<text x="94" y="51" font-size="16" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="1.6">AI CONSULTANCY   /   FINLAND + EU</text>
+<text x="1120" y="51" font-size="16" font-weight="700" fill="#007367" text-anchor="end" letter-spacing="1.6">RESTRICTED LAN   /   B</text>
+<text x="1230" y="52" font-size="20" font-weight="700" fill="#102e44" text-anchor="end" letter-spacing="0">02 / 08</text>
+<text x="48" y="115" font-size="46" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">Shared AI on a corporate network</text>
+<rect x="50" y="139" width="1180" height="2" rx="0" fill="#ccd9dc" stroke="none" stroke-width="2"/>
+<rect x="50" y="170" width="333" height="428" rx="18" fill="#e7edf2" stroke="#aec3d3" stroke-width="2"/>
+<text x="72" y="203" font-size="16" font-weight="700" fill="#285272" text-anchor="start" letter-spacing="1.6">COMPANY SYSTEMS</text>
+<rect x="458" y="170" width="364" height="428" rx="18" fill="#def2eb" stroke="#8bcabc" stroke-width="2"/>
+<text x="480" y="203" font-size="16" font-weight="700" fill="#007367" text-anchor="start" letter-spacing="1.6">INTERNAL SERVICES</text>
+<rect x="897" y="170" width="333" height="428" rx="18" fill="#e5edfd" stroke="#a3bded" stroke-width="2"/>
+<text x="919" y="203" font-size="16" font-weight="700" fill="#2359b3" text-anchor="start" letter-spacing="1.6">LINUX GPU HOST</text>
+<g>
+<rect x="68" y="232" width="297" height="104" rx="11" fill="#ffffff" stroke="#aec3d3" stroke-width="2"/>
+<path transform="translate(83 265) scale(0.95)" d="M4 6h32v22H4zM20 28v6m-9 0h18M4 22h32" fill="none" stroke="#285272" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="134" y="279" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">Staff</text>
+<text x="134" y="308" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Browser or IDE</text>
+</g>
+<g>
+<rect x="68" y="443" width="297" height="104" rx="11" fill="#ffffff" stroke="#aec3d3" stroke-width="2"/>
+<path transform="translate(83 476) scale(0.95)" d="M4 5h32v12H4zM4 23h32v12H4zM10 11h1m5 0h1m7 0h6M10 29h1m5 0h1m7 0h6" fill="none" stroke="#285272" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="134" y="490" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">Windows Server</text>
+<text x="134" y="519" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Identity + files</text>
+</g>
+<g>
+<rect x="478" y="232" width="324" height="104" rx="11" fill="#ffffff" stroke="#8bcabc" stroke-width="2"/>
+<path transform="translate(493 265) scale(0.95)" d="M20 3L5 9v9q0 12 15 19 15-7 15-19V9zM13 19l5 5 10-11" fill="none" stroke="#007367" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="544" y="279" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">AI gateway</text>
+<text x="544" y="308" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Identity + limits</text>
+</g>
+<g>
+<rect x="478" y="443" width="324" height="104" rx="11" fill="#ffffff" stroke="#8bcabc" stroke-width="2"/>
+<path transform="translate(493 476) scale(0.95)" d="M17 29a12 12 0 1 0 0-24 12 12 0 1 0 0 24M26 26l10 10M12 15h10m-10 5h6" fill="none" stroke="#007367" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="544" y="490" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">Local search</text>
+<text x="544" y="519" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Filter by user rights</text>
+</g>
+<g>
+<rect x="915" y="232" width="297" height="104" rx="11" fill="#ffffff" stroke="#a3bded" stroke-width="2"/>
+<path transform="translate(930 265) scale(0.95)" d="M8 8h24v24H8zM15 15h10v10H15zM14 3v5m6-5v5m6-5v5M14 32v5m6-5v5m6-5v5M3 14h5m-5 6h5m-5 6h5M32 14h5m-5 6h5m-5 6h5" fill="none" stroke="#2359b3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="981" y="279" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">Model server</text>
+<text x="981" y="308" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Approved context</text>
+</g>
+<g>
+<rect x="915" y="443" width="297" height="104" rx="11" fill="#ffffff" stroke="#a3bded" stroke-width="2"/>
+<path transform="translate(930 476) scale(0.95)" d="M4 5h32v12H4zM4 23h32v12H4zM10 11h1m5 0h1m7 0h6M10 29h1m5 0h1m7 0h6" fill="none" stroke="#2359b3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="981" y="490" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">GPU workers</text>
+<text x="981" y="519" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Local inference</text>
+</g>
+<polyline points="365,284 476,284" fill="none" stroke="#102e44" stroke-width="3" stroke-linejoin="round"/>
+<path d="M0 0l-14-7v14Z" transform="translate(476 284) rotate(0)" fill="#102e44"/>
+<polyline points="365,495 476,495" fill="none" stroke="#102e44" stroke-width="3" stroke-linejoin="round"/>
+<path d="M0 0l-14-7v14Z" transform="translate(476 495) rotate(0)" fill="#102e44"/>
+<polyline points="606,336 606,441" fill="none" stroke="#102e44" stroke-width="3" stroke-linejoin="round"/>
+<path d="M0 0l-14-7v14Z" transform="translate(606 441) rotate(90)" fill="#102e44"/>
+<polyline points="674,443 674,338" fill="none" stroke="#007367" stroke-width="3" stroke-linejoin="round"/>
+<path d="M0 0l-14-7v14Z" transform="translate(674 338) rotate(-90)" fill="#007367"/>
+<text x="592" y="394" font-size="18" font-weight="600" fill="#3b586d" text-anchor="end" letter-spacing="0">Query</text>
+<text x="688" y="394" font-size="18" font-weight="600" fill="#007367" text-anchor="start" letter-spacing="0">Evidence</text>
+<polyline points="802,284 913,284" fill="none" stroke="#102e44" stroke-width="3" stroke-linejoin="round"/>
+<path d="M0 0l-14-7v14Z" transform="translate(913 284) rotate(0)" fill="#102e44"/>
+<polyline points="1063,336 1063,441" fill="none" stroke="#102e44" stroke-width="3" stroke-linejoin="round"/>
+<path d="M0 0l-14-7v14Z" transform="translate(1063 441) rotate(90)" fill="#102e44"/>
+<rect x="0" y="632" width="1280" height="88" rx="0" fill="#102e44" stroke="none" stroke-width="2"/>
+<rect x="50" y="659" width="5" height="34" rx="2" fill="#75e1bc" stroke="none" stroke-width="2"/>
+<text x="76" y="684" font-size="23" font-weight="600" fill="#ffffff" text-anchor="start" letter-spacing="0">Staff use the gateway, not the model port. Private services have no internet route.</text>
+</svg>

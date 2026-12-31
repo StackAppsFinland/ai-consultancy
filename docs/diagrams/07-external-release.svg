@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="title desc" font-family="Avenir Next, DejaVu Sans, sans-serif">
+<title id="title">Build privately, publish by approval</title>
+<desc id="desc">A private coding assistant works in a sandbox. A reviewer approves an exact release and destination. Only the approved bundle passes to the separate publishing system.</desc>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#fafbf8" stroke="none" stroke-width="2"/>
+<rect x="50" y="43" width="7" height="11" rx="1" fill="#007367" stroke="none" stroke-width="2"/>
+<rect x="60" y="36" width="7" height="18" rx="1" fill="#2359b3" stroke="none" stroke-width="2"/>
+<rect x="70" y="29" width="7" height="25" rx="1" fill="#007367" stroke="none" stroke-width="2"/>
+<text x="94" y="51" font-size="16" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="1.6">AI CONSULTANCY   /   FINLAND + EU</text>
+<text x="1120" y="51" font-size="16" font-weight="700" fill="#007367" text-anchor="end" letter-spacing="1.6">SEPARATE DELIVERY ZONE   /   C</text>
+<text x="1230" y="52" font-size="20" font-weight="700" fill="#102e44" text-anchor="end" letter-spacing="0">07 / 08</text>
+<text x="48" y="115" font-size="46" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">Build privately, publish by approval</text>
+<rect x="50" y="139" width="1180" height="2" rx="0" fill="#ccd9dc" stroke="none" stroke-width="2"/>
+<rect x="50" y="170" width="351" height="431" rx="18" fill="#def2eb" stroke="#8bcabc" stroke-width="2"/>
+<text x="72" y="203" font-size="16" font-weight="700" fill="#007367" text-anchor="start" letter-spacing="1.6">PRIVATE BUILD</text>
+<rect x="464" y="170" width="352" height="431" rx="18" fill="#fff0d8" stroke="#eab879" stroke-width="2"/>
+<text x="486" y="203" font-size="16" font-weight="700" fill="#984409" text-anchor="start" letter-spacing="1.6">RELEASE REVIEW</text>
+<rect x="879" y="170" width="351" height="431" rx="18" fill="#e5edfd" stroke="#a3bded" stroke-width="2"/>
+<text x="901" y="203" font-size="16" font-weight="700" fill="#2359b3" text-anchor="start" letter-spacing="1.6">DELIVERY ZONE</text>
+<g>
+<rect x="70" y="231" width="311" height="104" rx="11" fill="#ffffff" stroke="#8bcabc" stroke-width="2"/>
+<path transform="translate(85 264) scale(0.95)" d="M12 10L3 20l9 10M28 10l9 10-9 10M24 5l-8 30" fill="none" stroke="#007367" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="136" y="278" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">Coding assistant</text>
+<text x="136" y="307" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Local model + Git</text>
+</g>
+<g>
+<rect x="70" y="447" width="311" height="104" rx="11" fill="#ffffff" stroke="#8bcabc" stroke-width="2"/>
+<path transform="translate(85 480) scale(0.95)" d="M20 3 4 12v16l16 9 16-9V12zM4 12l16 9 16-9M20 21v16M12 8l16 9" fill="none" stroke="#007367" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="136" y="494" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">Sandbox</text>
+<text x="136" y="523" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Build and test</text>
+</g>
+<g>
+<rect x="484" y="447" width="312" height="104" rx="11" fill="#ffffff" stroke="#eab879" stroke-width="2"/>
+<path transform="translate(499 480) scale(0.95)" d="M17 29a12 12 0 1 0 0-24 12 12 0 1 0 0 24M26 26l10 10M12 15h10m-10 5h6" fill="none" stroke="#984409" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="550" y="494" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">Export checks</text>
+<text x="550" y="523" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Files, secrets, rights</text>
+</g>
+<g>
+<rect x="484" y="231" width="312" height="104" rx="11" fill="#ffffff" stroke="#eab879" stroke-width="2"/>
+<path transform="translate(499 264) scale(0.95)" d="M20 3L5 9v9q0 12 15 19 15-7 15-19V9zM13 19l5 5 10-11" fill="none" stroke="#984409" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="550" y="278" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">Release owner</text>
+<text x="550" y="307" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Approve file + target</text>
+</g>
+<g>
+<rect x="899" y="231" width="311" height="104" rx="11" fill="#ffffff" stroke="#a3bded" stroke-width="2"/>
+<path transform="translate(914 264) scale(0.95)" d="M20 3 4 12v16l16 9 16-9V12zM4 12l16 9 16-9M20 21v16M12 8l16 9" fill="none" stroke="#2359b3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="965" y="278" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">Delivery system</text>
+<text x="965" y="307" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Verify exact bundle</text>
+</g>
+<g>
+<rect x="899" y="447" width="311" height="104" rx="11" fill="#ffffff" stroke="#a3bded" stroke-width="2"/>
+<path transform="translate(914 480) scale(0.95)" d="M12 31h16a9 9 0 0 0 1-18A11 11 0 0 0 8 16a8 8 0 0 0 4 15Z" fill="none" stroke="#2359b3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="965" y="494" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">Recipient</text>
+<text x="965" y="523" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Client or public site</text>
+</g>
+<polyline points="225,335 225,445" fill="none" stroke="#102e44" stroke-width="3" stroke-linejoin="round"/>
+<path d="M0 0l-14-7v14Z" transform="translate(225 445) rotate(90)" fill="#102e44"/>
+<polyline points="381,499 482,499" fill="none" stroke="#102e44" stroke-width="3" stroke-linejoin="round"/>
+<path d="M0 0l-14-7v14Z" transform="translate(482 499) rotate(0)" fill="#102e44"/>
+<polyline points="640,447 640,337" fill="none" stroke="#102e44" stroke-width="3" stroke-linejoin="round"/>
+<path d="M0 0l-14-7v14Z" transform="translate(640 337) rotate(-90)" fill="#102e44"/>
+<polyline points="796,283 897,283" fill="none" stroke="#984409" stroke-width="3" stroke-linejoin="round" stroke-dasharray="8 8"/>
+<path d="M0 0l-14-7v14Z" transform="translate(897 283) rotate(0)" fill="#984409"/>
+<polyline points="1055,335 1055,445" fill="none" stroke="#102e44" stroke-width="3" stroke-linejoin="round"/>
+<path d="M0 0l-14-7v14Z" transform="translate(1055 445) rotate(90)" fill="#102e44"/>
+<text x="244" y="397" font-size="19" font-weight="600" fill="#3b586d" text-anchor="start" letter-spacing="0">Scoped copy</text>
+<text x="658" y="397" font-size="19" font-weight="600" fill="#3b586d" text-anchor="start" letter-spacing="0">Review</text>
+<text x="1072" y="397" font-size="19" font-weight="600" fill="#3b586d" text-anchor="start" letter-spacing="0">Publish</text>
+<rect x="0" y="632" width="1280" height="88" rx="0" fill="#102e44" stroke="none" stroke-width="2"/>
+<rect x="50" y="659" width="5" height="34" rx="2" fill="#75e1bc" stroke="none" stroke-width="2"/>
+<text x="76" y="684" font-size="23" font-weight="600" fill="#ffffff" text-anchor="start" letter-spacing="0">Only the approved bundle crosses the boundary. Publishing credentials stay on the delivery side.</text>
+</svg>

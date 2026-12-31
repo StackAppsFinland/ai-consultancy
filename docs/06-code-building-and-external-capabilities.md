@@ -29,9 +29,7 @@ A local tool broker, optionally using Model Context Protocol (MCP), can expose s
 
 ## Releasing an external deliverable
 
-```text
-Private build -> reviewed export bundle -> authorized transfer -> separate delivery system
-```
+![The private build passes through an isolated test runner, export checks and a release owner. Only the approved bundle reaches the separate delivery system.](diagrams/07-external-release.svg)
 
 - Start from an allowlist of files, not a copy of the working directory. Exclude internal history, hidden material, prompts, logs, customer data, source maps and document metadata unless explicitly cleared. Check rendered output as well as source and packaged contents.
 - Run local secret and confidential-data checks, inventory dependencies in a software bill of materials, and review licenses, notices and test results. Automated checks can miss proprietary information. Require a named release owner to review content and rights.

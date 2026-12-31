@@ -2,7 +2,7 @@
 
 **96 GB is one example, not a requirement or upper limit.** A small transcription worker might need much less. A company may already have several terabytes of server RAM, or need a dedicated accelerator system with multiple terabytes of GPU memory. Identify the bottleneck before comparing prices.
 
-Prices are public listing examples reviewed in December 2026, not procurement quotes or guaranteed stock. Follow each machine link for the source. Figures are rounded. Finnish retail prices include VAT; the approximate net column divides by [1.255](https://www.vero.fi/en/businesses-and-corporations/taxes-and-charges/vat/rates-of-vat/). Other rows use the seller's stated tax basis and currency. Compare like-for-like quotes before ordering.
+Prices are public listing examples reviewed in December 2026, not procurement quotes or guaranteed stock. For [Finnish and EU proposals](12-finland-and-eu.md), compare delivered EUR prices excluding VAT first, then show VAT and the buyer's total. Figures are rounded. Finnish retail prices include VAT; the approximate net column divides by [1.255](https://www.vero.fi/en/businesses-and-corporations/taxes-and-charges/vat/rates-of-vat/). Other rows use the seller's stated tax basis. Do not apply Finland's rate to another country's retail price.
 
 ## What kind of memory?
 
@@ -14,6 +14,8 @@ Prices are public listing examples reviewed in December 2026, not procurement qu
 | SSD or network storage | Model files, archives, datasets and backups | A 4 TB SSD is not 4 TB of RAM. A machine can store a model it cannot serve interactively. |
 
 ## Desktops and workstations
+
+See the [single-workstation pilot](diagrams/01-workstation.svg) for the components that share the machine.
 
 | Example configuration | Memory | Approx. price | Best use and limitation |
 |---|---|---|---|
@@ -34,10 +36,10 @@ Windows Server is an operating system, not a class of accelerator. The same supp
 | Example | Installed memory or supported maximum | Approx. hardware price | Practical use |
 |---|---|---|---|
 | [Dell PowerEdge R760, 2U](https://www.dell.com/en-ie/shop/servers-storage-and-networking/poweredge-r760-rack-server/spd/poweredge-r760/per7601a?view=configurations) | [Up to 8 TB DDR5](https://www.dell.com/en-gb/shop/ipovw/poweredge-r760) across 32 slots | From EUR 22,960 ex VAT in Dell Ireland's configuration, **not** the price for 8 TB | Database, retrieval and virtual machines. Quote the actual processors and populated memory separately. |
-| [HPE ProLiant DL380 Gen10, refurbished](https://serverdepotus.com/products/hpe-proliant-dl380-gen10-8sff-2x-xeon-gold-6246r-2tb-ram-no-drive-server) | 2 TB DDR4, dual Xeon Gold 6246R | About USD 19,500, US listing before local taxes/import, no drives | Example of a single large CPU memory space. Check support life and compare CPU inference latency with a smaller GPU host. |
+| HPE ProLiant DL380 Gen10, refurbished | Request 2 TB DDR4 and dual Xeon Gold 6246R | Obtain a Finnish or EU quote including drives, delivery and warranty. | Example of a single large CPU memory space. Check support life and compare CPU inference latency with a smaller GPU host. |
 | [Lenovo ThinkSystem SR950 V3](https://lenovopress.lenovo.com/lp1729-thinksystem-sr950-v3-server) | Up to 32 TB DDR5 with 8 processors and 128 x 256 GB modules | Custom quote; require separate CPU, memory, chassis and support totals | Very large in-memory datasets. Access to memory attached to a different CPU can be slower. Benchmark the actual data layout. |
 
-**Software is extra unless explicitly bundled.** [Microsoft's Windows Server 2025 reference pricing](https://www.microsoft.com/en-us/windows-server/pricing) lists USD 1,176 Standard and USD 6,771 Datacenter per 16-core license. For example, 64 physical cores at four such packs give USD 4,704 or USD 27,084 for one licensing pass, before client access licenses (CALs), virtualization rights beyond those included, discounts or support. Confirm licensing with the reseller. Do not assume a cloud-connected billing option works offline. Linux may have no OS license fee but enterprise subscriptions and operations still cost money.
+**Software is extra unless explicitly bundled.** Finnish 16-core Windows Server 2025 listings include [Standard OEM/ROK](https://www.proshop.fi/Kaeyttoejaerjestelmaet/Microsoft-Windows-Server-2025-Standard/3323085) at about EUR 793 ex VAT and [Dell Datacenter ROK](https://www.proshop.fi/Kaeyttoejaerjestelmaet/Dell-Microsoft-Windows-Server-2025-Datacenter/3341193) at about EUR 4,901 ex VAT. These are hardware-linked reseller kits, not interchangeable licences. Confirm eligible hardware, all cores, client access licences, virtualisation and support with the reseller using [Microsoft's licensing guide](https://www.microsoft.com/en-us/windows-server/pricing). Do not assume cloud-connected billing works offline. Linux may have no OS licence fee but enterprise subscriptions and operations still cost money.
 
 ## Blades and modular servers
 
@@ -63,6 +65,8 @@ The following are **advertised configuration ranges** from one EU reseller, not 
 | [Supermicro SYS-822GS-NB3RT, 8U](https://geniushpc.com/products/supermicro-sys-822gs-nb3rt) | 2 TB | 8 x NVIDIA B300 288 GB nominal = 2,304 GB | 429,000-609,000 | Large CUDA deployment. Confirm usable memory per device, site power and actual utilization. |
 
 ## What does roughly 2 TB buy?
+
+![Four CPU blades hold the search and access services. A separate eight-GPU server runs inference with its own device memory.](diagrams/04-blades-and-gpus.svg)
 
 - **Four used Dell M640 blades:** about EUR 11,960 including German VAT for the modules alone. Four separate 512 GB CPU hosts suit parallel indexing, not one large GPU job.
 - **One 2 TB CPU server:** a single OS can address the installed RAM. Useful for a large in-memory dataset or batch work when response time permits.

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="title desc" font-family="Avenir Next, DejaVu Sans, sans-serif">
+<title id="title">Four Mac Studios, four separate jobs</title>
+<desc id="desc">A gateway checks permissions and routes requests over the LAN to two chat replicas, one coding worker or one batch worker. Each has its own memory.</desc>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#fafbf8" stroke="none" stroke-width="2"/>
+<rect x="50" y="43" width="7" height="11" rx="1" fill="#007367" stroke="none" stroke-width="2"/>
+<rect x="60" y="36" width="7" height="18" rx="1" fill="#2359b3" stroke="none" stroke-width="2"/>
+<rect x="70" y="29" width="7" height="25" rx="1" fill="#007367" stroke="none" stroke-width="2"/>
+<text x="94" y="51" font-size="16" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="1.6">AI CONSULTANCY   /   FINLAND + EU</text>
+<text x="1120" y="51" font-size="16" font-weight="700" fill="#007367" text-anchor="end" letter-spacing="1.6">INDEPENDENT WORKERS   /   B</text>
+<text x="1230" y="52" font-size="20" font-weight="700" fill="#102e44" text-anchor="end" letter-spacing="0">03 / 08</text>
+<text x="48" y="115" font-size="46" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">Four Mac Studios, four separate jobs</text>
+<rect x="50" y="139" width="1180" height="2" rx="0" fill="#ccd9dc" stroke="none" stroke-width="2"/>
+<rect x="50" y="173" width="400" height="423" rx="18" fill="#def2eb" stroke="#8bcabc" stroke-width="2"/>
+<text x="72" y="206" font-size="16" font-weight="700" fill="#007367" text-anchor="start" letter-spacing="1.6">SHARED SERVICES</text>
+<g>
+<rect x="73" y="235" width="354" height="112" rx="11" fill="#ffffff" stroke="#8bcabc" stroke-width="2"/>
+<path transform="translate(88 272) scale(0.95)" d="M20 3L5 9v9q0 12 15 19 15-7 15-19V9zM13 19l5 5 10-11" fill="none" stroke="#007367" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="139" y="286" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">Gateway + search</text>
+<text x="139" y="315" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Check user and sources</text>
+</g>
+<g>
+<rect x="73" y="443" width="354" height="112" rx="11" fill="#ffffff" stroke="#8bcabc" stroke-width="2"/>
+<path transform="translate(88 480) scale(0.95)" d="M4 13h32v14H4zM10 20h1m5 0h1m6 0h7M20 13V4m-4 4 4-4 4 4M20 27v9m-4-4 4 4 4-4" fill="none" stroke="#007367" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="139" y="494" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">Request router</text>
+<text x="139" y="523" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Queue jobs by workload</text>
+</g>
+<polyline points="250,347 250,441" fill="none" stroke="#102e44" stroke-width="3" stroke-linejoin="round"/>
+<path d="M0 0l-14-7v14Z" transform="translate(250 441) rotate(90)" fill="#102e44"/>
+<rect x="698" y="161" width="532" height="450" rx="18" fill="#e5edfd" stroke="#a3bded" stroke-width="2"/>
+<text x="720" y="194" font-size="16" font-weight="700" fill="#2359b3" text-anchor="start" letter-spacing="1.6">MAC STUDIO WORKERS</text>
+<g>
+<rect x="721" y="209" width="486" height="85" rx="11" fill="#ffffff" stroke="#a3bded" stroke-width="2"/>
+<path transform="translate(736 232) scale(0.95)" d="M3 17l6-8h22l6 8v12H3zM3 17h34M9 23h3m4 0h2m12 0h1" fill="none" stroke="#2359b3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="787" y="246" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">01   /   Chat A</text>
+<text x="787" y="275" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Interactive requests</text>
+</g>
+<polyline points="571,251 719,251" fill="none" stroke="#102e44" stroke-width="3" stroke-linejoin="round"/>
+<path d="M0 0l-14-7v14Z" transform="translate(719 251) rotate(0)" fill="#102e44"/>
+<g>
+<rect x="721" y="308" width="486" height="85" rx="11" fill="#ffffff" stroke="#a3bded" stroke-width="2"/>
+<path transform="translate(736 331) scale(0.95)" d="M3 17l6-8h22l6 8v12H3zM3 17h34M9 23h3m4 0h2m12 0h1" fill="none" stroke="#2359b3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="787" y="345" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">02   /   Chat B</text>
+<text x="787" y="374" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Second chat replica</text>
+</g>
+<polyline points="571,350 719,350" fill="none" stroke="#102e44" stroke-width="3" stroke-linejoin="round"/>
+<path d="M0 0l-14-7v14Z" transform="translate(719 350) rotate(0)" fill="#102e44"/>
+<g>
+<rect x="721" y="407" width="486" height="85" rx="11" fill="#ffffff" stroke="#a3bded" stroke-width="2"/>
+<path transform="translate(736 430) scale(0.95)" d="M3 17l6-8h22l6 8v12H3zM3 17h34M9 23h3m4 0h2m12 0h1" fill="none" stroke="#2359b3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="787" y="444" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">03   /   Code</text>
+<text x="787" y="473" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Repository changes</text>
+</g>
+<polyline points="571,449 719,449" fill="none" stroke="#102e44" stroke-width="3" stroke-linejoin="round"/>
+<path d="M0 0l-14-7v14Z" transform="translate(719 449) rotate(0)" fill="#102e44"/>
+<g>
+<rect x="721" y="506" width="486" height="85" rx="11" fill="#ffffff" stroke="#a3bded" stroke-width="2"/>
+<path transform="translate(736 529) scale(0.95)" d="M3 17l6-8h22l6 8v12H3zM3 17h34M9 23h3m4 0h2m12 0h1" fill="none" stroke="#2359b3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="787" y="543" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">04   /   Batch</text>
+<text x="787" y="572" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">OCR and indexing</text>
+</g>
+<polyline points="571,548 719,548" fill="none" stroke="#102e44" stroke-width="3" stroke-linejoin="round"/>
+<path d="M0 0l-14-7v14Z" transform="translate(719 548) rotate(0)" fill="#102e44"/>
+<polyline points="427,499 571,499" fill="none" stroke="#102e44" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="571,251 571,548" fill="none" stroke="#102e44" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="571" cy="251" r="5" fill="#102e44"/>
+<circle cx="571" cy="350" r="5" fill="#102e44"/>
+<circle cx="571" cy="449" r="5" fill="#102e44"/>
+<circle cx="571" cy="499" r="5" fill="#102e44"/>
+<circle cx="571" cy="548" r="5" fill="#102e44"/>
+<text x="570" y="214" font-size="18" font-weight="700" fill="#102e44" text-anchor="middle" letter-spacing="0">10 GbE LAN</text>
+<rect x="0" y="632" width="1280" height="88" rx="0" fill="#102e44" stroke="none" stroke-width="2"/>
+<rect x="50" y="659" width="5" height="34" rx="2" fill="#75e1bc" stroke="none" stroke-width="2"/>
+<text x="76" y="684" font-size="23" font-weight="600" fill="#ffffff" text-anchor="start" letter-spacing="0">Four 96 GB hosts give 384 GB in total, not one 384 GB memory pool. Size each job separately.</text>
+</svg>

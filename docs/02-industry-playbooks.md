@@ -20,5 +20,5 @@ Start with one costly, frequent task that a named reviewer can judge. Establish 
 ## Decisions to settle before importing private data
 
 - Document permitted purpose, jurisdiction, retention, export restrictions and who may see source files, prompts, logs, backups and support bundles. Get the responsible owner's decision, not a model's interpretation of a regulation.
-- On-site processing does not automatically remove contractual obligations. In US healthcare, for example, a consultancy handling protected health information may need a [business associate agreement](https://www.hhs.gov/hipaa/for-professionals/covered-entities/sample-business-associate-agreement-provisions/index.html). Do not assume a universal prompt-retention period or that automated redaction makes data anonymous.
+- For a Finnish healthcare client, start with approved procedures rather than patient files. Before processing health data, check sector law, the GDPR lawful basis and special-category condition, and whether an impact assessment is required. Use the [GDPR checklist](13-gdpr-and-data-protection.md) for both hosted and on-site services.
 - Have the client determine eligibility for controlled technical data, including support personnel. An air gap or group name alone is not authorization. Keep consequential medical, financial, legal and safety decisions with qualified people.

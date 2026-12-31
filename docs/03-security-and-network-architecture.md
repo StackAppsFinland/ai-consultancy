@@ -12,6 +12,8 @@ If external inference is under consideration, [assess the cloud service separate
 
 **Example:** a client wants an air gap and live SharePoint Online answers. Offer a time-stamped, approved offline snapshot with an access manifest, or change the requirement. Never label a live cloud connector air-gapped. For B, a separate corporate staging service may prepare approved snapshots. If a cloud identity provider or vendor service is indispensable, document the dependency and outage behavior; do not claim disconnected operation.
 
+Compare the [physical air gap](diagrams/05-air-gap.svg), [restricted LAN](diagrams/02-shared-lan.svg) and [separate delivery zone](diagrams/07-external-release.svg). The dashed transfer in the air-gap diagram is hand-carried media, not a network route.
+
 ## Reference layout for B
 
 ```text

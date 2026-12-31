@@ -2,6 +2,8 @@
 
 **Can a company safely use an LLM over the internet?** Often yes for approved work. The harder question is whether the company may disclose this particular information to this particular service. Decide per workflow, not just by sector or provider name.
 
+For personal data, apply the [GDPR checklist](13-gdpr-and-data-protection.md) to both options. For example, support by a separate organisation outside the EEA can require a transfer assessment even if the server is in Finland.
+
 ## What happens to a prompt?
 
 Consider a bank employee asking, "Why was this transfer held?" The typed question contains no customer details. The assistant may attach the transaction history, account identifiers and an internal investigation note before sending the request. Assess the **complete request**, its answer and every system that receives a copy.
@@ -59,6 +61,8 @@ Before sharing, check partner NDAs, patent strategy, permitted uses, rights to i
 Patient notes, privileged legal advice and HR investigations need a purpose-specific review even when processed locally. For EU personal data, assess lawful basis, minimization, processor terms, any required impact assessment and international transfers under the [GDPR](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679). Replacing a name with a reference number does not necessarily anonymize a record.
 
 ## Record the decision before a pilot
+
+![Two separate workspaces keep restricted data local and allow only approved public questions to reach the hosted service.](diagrams/06-local-and-cloud.svg)
 
 1. **Data owner:** list permitted inputs, automatic context, outputs and prohibited data. Include the sensitivity of the question itself.
 2. **Security and procurement:** document the service, processing and support locations, personnel, subcontractors, training terms, retention by feature, deletion evidence and incident obligations.

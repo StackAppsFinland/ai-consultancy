@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="title desc" font-family="Avenir Next, DejaVu Sans, sans-serif">
+<title id="title">Private work and approved cloud use</title>
+<desc id="desc">Two separate workflows: confidential questions go to local retrieval and inference. A different managed workspace sends approved public material to a contracted service.</desc>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#fafbf8" stroke="none" stroke-width="2"/>
+<rect x="50" y="43" width="7" height="11" rx="1" fill="#007367" stroke="none" stroke-width="2"/>
+<rect x="60" y="36" width="7" height="18" rx="1" fill="#2359b3" stroke="none" stroke-width="2"/>
+<rect x="70" y="29" width="7" height="25" rx="1" fill="#007367" stroke="none" stroke-width="2"/>
+<text x="94" y="51" font-size="16" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="1.6">AI CONSULTANCY   /   FINLAND + EU</text>
+<text x="1120" y="51" font-size="16" font-weight="700" fill="#007367" text-anchor="end" letter-spacing="1.6">SEPARATE WORKSPACES</text>
+<text x="1230" y="52" font-size="20" font-weight="700" fill="#102e44" text-anchor="end" letter-spacing="0">06 / 08</text>
+<text x="48" y="115" font-size="46" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">Private work and approved cloud use</text>
+<rect x="50" y="139" width="1180" height="2" rx="0" fill="#ccd9dc" stroke="none" stroke-width="2"/>
+<rect x="50" y="168" width="1180" height="184" rx="18" fill="#def2eb" stroke="#8bcabc" stroke-width="2"/>
+<text x="72" y="201" font-size="16" font-weight="700" fill="#007367" text-anchor="start" letter-spacing="1.6">RESTRICTED WORK   /   INTERNAL LAN</text>
+<g>
+<rect x="73" y="222" width="334" height="104" rx="11" fill="#ffffff" stroke="#8bcabc" stroke-width="2"/>
+<path transform="translate(88 255) scale(0.95)" d="M8 17h24v18H8zM12 17v-5a8 8 0 0 1 16 0v5M20 24v5" fill="none" stroke="#007367" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="139" y="269" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">Internal workspace</text>
+<text x="139" y="298" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Confidential question</text>
+</g>
+<g>
+<rect x="473" y="222" width="334" height="104" rx="11" fill="#ffffff" stroke="#8bcabc" stroke-width="2"/>
+<path transform="translate(488 255) scale(0.95)" d="M17 29a12 12 0 1 0 0-24 12 12 0 1 0 0 24M26 26l10 10M12 15h10m-10 5h6" fill="none" stroke="#007367" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="539" y="269" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">Local retrieval</text>
+<text x="539" y="298" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Authorised records</text>
+</g>
+<polyline points="407,274 471,274" fill="none" stroke="#102e44" stroke-width="3" stroke-linejoin="round"/>
+<path d="M0 0l-14-7v14Z" transform="translate(471 274) rotate(0)" fill="#102e44"/>
+<g>
+<rect x="873" y="222" width="334" height="104" rx="11" fill="#ffffff" stroke="#8bcabc" stroke-width="2"/>
+<path transform="translate(888 255) scale(0.95)" d="M8 8h24v24H8zM15 15h10v10H15zM14 3v5m6-5v5m6-5v5M14 32v5m6-5v5m6-5v5M3 14h5m-5 6h5m-5 6h5M32 14h5m-5 6h5m-5 6h5" fill="none" stroke="#007367" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="939" y="269" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">On-site model</text>
+<text x="939" y="298" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Private answer</text>
+</g>
+<polyline points="807,274 871,274" fill="none" stroke="#102e44" stroke-width="3" stroke-linejoin="round"/>
+<path d="M0 0l-14-7v14Z" transform="translate(871 274) rotate(0)" fill="#102e44"/>
+<rect x="50" y="415" width="1180" height="184" rx="18" fill="#e5edfd" stroke="#a3bded" stroke-width="2"/>
+<text x="72" y="448" font-size="16" font-weight="700" fill="#2359b3" text-anchor="start" letter-spacing="1.6">PUBLIC MATERIAL   /   APPROVED CLOUD SERVICE</text>
+<g>
+<rect x="73" y="469" width="334" height="104" rx="11" fill="#ffffff" stroke="#a3bded" stroke-width="2"/>
+<path transform="translate(88 502) scale(0.95)" d="M4 6h32v22H4zM20 28v6m-9 0h18M4 22h32" fill="none" stroke="#2359b3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="139" y="516" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">Cloud workspace</text>
+<text x="139" y="545" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Public question only</text>
+</g>
+<g>
+<rect x="473" y="469" width="334" height="104" rx="11" fill="#ffffff" stroke="#a3bded" stroke-width="2"/>
+<path transform="translate(488 502) scale(0.95)" d="M20 3L5 9v9q0 12 15 19 15-7 15-19V9zM13 19l5 5 10-11" fill="none" stroke="#2359b3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="539" y="516" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">Outbound policy</text>
+<text x="539" y="545" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Approved service only</text>
+</g>
+<polyline points="407,521 471,521" fill="none" stroke="#102e44" stroke-width="3" stroke-linejoin="round"/>
+<path d="M0 0l-14-7v14Z" transform="translate(471 521) rotate(0)" fill="#102e44"/>
+<g>
+<rect x="873" y="469" width="334" height="104" rx="11" fill="#ffffff" stroke="#a3bded" stroke-width="2"/>
+<path transform="translate(888 502) scale(0.95)" d="M12 31h16a9 9 0 0 0 1-18A11 11 0 0 0 8 16a8 8 0 0 0 4 15Z" fill="none" stroke="#2359b3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="939" y="516" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">Hosted model</text>
+<text x="939" y="545" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Contracted endpoint</text>
+</g>
+<polyline points="807,521 871,521" fill="none" stroke="#102e44" stroke-width="3" stroke-linejoin="round"/>
+<path d="M0 0l-14-7v14Z" transform="translate(871 521) rotate(0)" fill="#102e44"/>
+<path transform="translate(361 365) scale(0.85)" d="M20 36a16 16 0 1 0 0-32 16 16 0 0 0 0 32M9 9l22 22" fill="none" stroke="#984409" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="412" y="390" font-size="21" font-weight="700" fill="#984409" text-anchor="start" letter-spacing="0">No shared index, history or automatic fallback</text>
+<rect x="0" y="632" width="1280" height="88" rx="0" fill="#102e44" stroke="none" stroke-width="2"/>
+<rect x="50" y="659" width="5" height="34" rx="2" fill="#75e1bc" stroke="none" stroke-width="2"/>
+<text x="76" y="684" font-size="23" font-weight="600" fill="#ffffff" text-anchor="start" letter-spacing="0">An EU storage region does not establish where inference, backups or support access take place.</text>
+</svg>

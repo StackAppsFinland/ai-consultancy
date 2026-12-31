@@ -1,6 +1,16 @@
-# AI Consultancy — Private AI on company premises
+# AI Consultancy — Private AI for Finland and the EU
 
-Help a company answer questions from its own records and build software without sending private work to a hosted model. This is a **planning guide**, not a tested installation, price list or compliance certification.
+Help Finnish companies search their own records and build software without sending private work to a hosted model. Start with one measurable task in Finland, then adapt the service for other EU markets. This is a **planning guide**, not a tested installation, price list or compliance certification.
+
+[Browse eight deployment diagrams](docs/14-deployment-diagrams.md) · [Open the presentation PDF](docs/diagrams/deployment-setups.pdf)
+
+![Example shared service: Windows Server supplies identities and files, a local gateway enforces access, and Linux GPU workers generate answers.](docs/diagrams/02-shared-lan.svg)
+
+## Start in Finland
+
+**Can a technician ask a question in Finnish and find the right part in an English manual?** The [Finland and EU pilot guide](docs/12-finland-and-eu.md) turns this into a first client engagement, with Swedish where needed, EUR pricing, procurement routes and a checklist for the next EU country.
+
+**On-site does not mean GDPR-compliant.** Even an offline assistant can process personal data in user accounts, questions, search indexes and logs. Use the [GDPR checklist](docs/13-gdpr-and-data-protection.md) before importing client data and again when the purpose, suppliers or access arrangements change.
 
 ## Why choose an on-site LLM?
 
@@ -49,3 +59,6 @@ Start with the [discovery worksheet](docs/08-client-intake-checklist.md). Keep c
 | 09 | [Cloud alternatives and internet safety](docs/09-cloud-alternatives-and-safety.md) | What encryption covers, provider terms, sector examples and a cloud approval checklist. |
 | 10 | [Model comparison](docs/10-model-comparison.md) | Hosted, open-weight and open-source choices, licensing, strengths, weaknesses and local specialists. |
 | 11 | [Hardware and prices](docs/11-hardware-and-prices.md) | Windows, Apple, Linux, blades and GPU servers; system RAM vs accelerator memory and example budgets. |
+| 12 | [Finland and EU rollout](docs/12-finland-and-eu.md) | Finnish client offer, multilingual pilot, procurement and EU expansion checks. |
+| 13 | [GDPR and data protection](docs/13-gdpr-and-data-protection.md) | Lawful use, consultancy duties, impact assessments, transfers, rights, deletion and incidents. |
+| 14 | [Deployment diagrams](docs/14-deployment-diagrams.md) | Eight editable diagrams and a presentation PDF covering hardware, isolation, release and data handling. |

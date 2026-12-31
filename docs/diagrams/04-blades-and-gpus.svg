@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="title desc" font-family="Avenir Next, DejaVu Sans, sans-serif">
+<title id="title">CPU blades and a dedicated GPU server</title>
+<desc id="desc">A local gateway uses CPU blades for permission-aware retrieval. A separate eight-GPU rack server uses approved passages to generate responses.</desc>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#fafbf8" stroke="none" stroke-width="2"/>
+<rect x="50" y="43" width="7" height="11" rx="1" fill="#007367" stroke="none" stroke-width="2"/>
+<rect x="60" y="36" width="7" height="18" rx="1" fill="#2359b3" stroke="none" stroke-width="2"/>
+<rect x="70" y="29" width="7" height="25" rx="1" fill="#007367" stroke="none" stroke-width="2"/>
+<text x="94" y="51" font-size="16" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="1.6">AI CONSULTANCY   /   FINLAND + EU</text>
+<text x="1120" y="51" font-size="16" font-weight="700" fill="#007367" text-anchor="end" letter-spacing="1.6">DATA CENTRE   /   B</text>
+<text x="1230" y="52" font-size="20" font-weight="700" fill="#102e44" text-anchor="end" letter-spacing="0">04 / 08</text>
+<text x="48" y="115" font-size="46" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">CPU blades and a dedicated GPU server</text>
+<rect x="50" y="139" width="1180" height="2" rx="0" fill="#ccd9dc" stroke="none" stroke-width="2"/>
+<rect x="50" y="170" width="397" height="431" rx="18" fill="#def2eb" stroke="#8bcabc" stroke-width="2"/>
+<text x="72" y="203" font-size="16" font-weight="700" fill="#007367" text-anchor="start" letter-spacing="1.6">BLADE ENCLOSURE</text>
+<rect x="825" y="170" width="405" height="431" rx="18" fill="#e5edfd" stroke="#a3bded" stroke-width="2"/>
+<text x="847" y="203" font-size="16" font-weight="700" fill="#2359b3" text-anchor="start" letter-spacing="1.6">GPU RACK SERVER</text>
+<g>
+<rect x="484" y="313" width="304" height="124" rx="11" fill="#ffffff" stroke="#aec3d3" stroke-width="2"/>
+<path transform="translate(499 356) scale(0.95)" d="M4 13h32v14H4zM10 20h1m5 0h1m6 0h7M20 13V4m-4 4 4-4 4 4M20 27v9m-4-4 4 4 4-4" fill="none" stroke="#285272" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="550" y="370" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">Gateway</text>
+<text x="550" y="399" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Policy + routing</text>
+</g>
+<rect x="72" y="220" width="353" height="66" rx="8" fill="white" stroke="#8bcabc" stroke-width="2"/>
+<path transform="translate(84 237) scale(0.8)" d="M4 5h32v12H4zM4 23h32v12H4zM10 11h1m5 0h1m7 0h6M10 29h1m5 0h1m7 0h6" fill="none" stroke="#007367" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="128" y="260" font-size="20" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">Blade 01</text>
+<text x="238" y="260" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Access checks</text>
+<rect x="72" y="299" width="353" height="66" rx="8" fill="white" stroke="#8bcabc" stroke-width="2"/>
+<path transform="translate(84 316) scale(0.8)" d="M4 5h32v12H4zM4 23h32v12H4zM10 11h1m5 0h1m7 0h6M10 29h1m5 0h1m7 0h6" fill="none" stroke="#007367" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="128" y="339" font-size="20" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">Blade 02</text>
+<text x="238" y="339" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">File ingestion</text>
+<rect x="72" y="378" width="353" height="66" rx="8" fill="white" stroke="#8bcabc" stroke-width="2"/>
+<path transform="translate(84 395) scale(0.8)" d="M4 5h32v12H4zM4 23h32v12H4zM10 11h1m5 0h1m7 0h6M10 29h1m5 0h1m7 0h6" fill="none" stroke="#007367" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="128" y="418" font-size="20" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">Blade 03</text>
+<text x="238" y="418" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Batch services</text>
+<rect x="72" y="457" width="353" height="66" rx="8" fill="white" stroke="#8bcabc" stroke-width="2"/>
+<path transform="translate(84 474) scale(0.8)" d="M4 5h32v12H4zM4 23h32v12H4zM10 11h1m5 0h1m7 0h6M10 29h1m5 0h1m7 0h6" fill="none" stroke="#007367" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="128" y="497" font-size="20" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">Blade 04</text>
+<text x="238" y="497" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Search index</text>
+<text x="249" y="570" font-size="18" font-weight="600" fill="#3b586d" text-anchor="middle" letter-spacing="0">4 x 512 GB host RAM</text>
+<rect x="847" y="220" width="361" height="303" rx="10" fill="white" stroke="#a3bded" stroke-width="2"/>
+<text x="1027" y="260" font-size="24" font-weight="700" fill="#2359b3" text-anchor="middle" letter-spacing="0">3   Generate on GPU</text>
+<rect x="862" y="279" width="75" height="78" rx="6" fill="#e5edfd" stroke="none" stroke-width="2"/>
+<path transform="translate(882 285) scale(0.85)" d="M8 8h24v24H8zM15 15h10v10H15zM14 3v5m6-5v5m6-5v5M14 32v5m6-5v5m6-5v5M3 14h5m-5 6h5m-5 6h5M32 14h5m-5 6h5m-5 6h5" fill="none" stroke="#2359b3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="899" y="342" font-size="18" font-weight="700" fill="#2359b3" text-anchor="middle" letter-spacing="0">01</text>
+<rect x="947" y="279" width="75" height="78" rx="6" fill="#e5edfd" stroke="none" stroke-width="2"/>
+<path transform="translate(967 285) scale(0.85)" d="M8 8h24v24H8zM15 15h10v10H15zM14 3v5m6-5v5m6-5v5M14 32v5m6-5v5m6-5v5M3 14h5m-5 6h5m-5 6h5M32 14h5m-5 6h5m-5 6h5" fill="none" stroke="#2359b3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="984" y="342" font-size="18" font-weight="700" fill="#2359b3" text-anchor="middle" letter-spacing="0">02</text>
+<rect x="1032" y="279" width="75" height="78" rx="6" fill="#e5edfd" stroke="none" stroke-width="2"/>
+<path transform="translate(1052 285) scale(0.85)" d="M8 8h24v24H8zM15 15h10v10H15zM14 3v5m6-5v5m6-5v5M14 32v5m6-5v5m6-5v5M3 14h5m-5 6h5m-5 6h5M32 14h5m-5 6h5m-5 6h5" fill="none" stroke="#2359b3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1069" y="342" font-size="18" font-weight="700" fill="#2359b3" text-anchor="middle" letter-spacing="0">03</text>
+<rect x="1117" y="279" width="75" height="78" rx="6" fill="#e5edfd" stroke="none" stroke-width="2"/>
+<path transform="translate(1137 285) scale(0.85)" d="M8 8h24v24H8zM15 15h10v10H15zM14 3v5m6-5v5m6-5v5M14 32v5m6-5v5m6-5v5M3 14h5m-5 6h5m-5 6h5M32 14h5m-5 6h5m-5 6h5" fill="none" stroke="#2359b3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1154" y="342" font-size="18" font-weight="700" fill="#2359b3" text-anchor="middle" letter-spacing="0">04</text>
+<rect x="862" y="367" width="75" height="78" rx="6" fill="#e5edfd" stroke="none" stroke-width="2"/>
+<path transform="translate(882 373) scale(0.85)" d="M8 8h24v24H8zM15 15h10v10H15zM14 3v5m6-5v5m6-5v5M14 32v5m6-5v5m6-5v5M3 14h5m-5 6h5m-5 6h5M32 14h5m-5 6h5m-5 6h5" fill="none" stroke="#2359b3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="899" y="430" font-size="18" font-weight="700" fill="#2359b3" text-anchor="middle" letter-spacing="0">05</text>
+<rect x="947" y="367" width="75" height="78" rx="6" fill="#e5edfd" stroke="none" stroke-width="2"/>
+<path transform="translate(967 373) scale(0.85)" d="M8 8h24v24H8zM15 15h10v10H15zM14 3v5m6-5v5m6-5v5M14 32v5m6-5v5m6-5v5M3 14h5m-5 6h5m-5 6h5M32 14h5m-5 6h5m-5 6h5" fill="none" stroke="#2359b3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="984" y="430" font-size="18" font-weight="700" fill="#2359b3" text-anchor="middle" letter-spacing="0">06</text>
+<rect x="1032" y="367" width="75" height="78" rx="6" fill="#e5edfd" stroke="none" stroke-width="2"/>
+<path transform="translate(1052 373) scale(0.85)" d="M8 8h24v24H8zM15 15h10v10H15zM14 3v5m6-5v5m6-5v5M14 32v5m6-5v5m6-5v5M3 14h5m-5 6h5m-5 6h5M32 14h5m-5 6h5m-5 6h5" fill="none" stroke="#2359b3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1069" y="430" font-size="18" font-weight="700" fill="#2359b3" text-anchor="middle" letter-spacing="0">07</text>
+<rect x="1117" y="367" width="75" height="78" rx="6" fill="#e5edfd" stroke="none" stroke-width="2"/>
+<path transform="translate(1137 373) scale(0.85)" d="M8 8h24v24H8zM15 15h10v10H15zM14 3v5m6-5v5m6-5v5M14 32v5m6-5v5m6-5v5M3 14h5m-5 6h5m-5 6h5M32 14h5m-5 6h5m-5 6h5" fill="none" stroke="#2359b3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1154" y="430" font-size="18" font-weight="700" fill="#2359b3" text-anchor="middle" letter-spacing="0">08</text>
+<text x="1027" y="490" font-size="20" font-weight="600" fill="#3b586d" text-anchor="middle" letter-spacing="0">GPU interconnect</text>
+<text x="1027" y="570" font-size="18" font-weight="600" fill="#3b586d" text-anchor="middle" letter-spacing="0">8 x 288 GB device memory</text>
+<polyline points="636,313 636,253 449,253" fill="none" stroke="#102e44" stroke-width="3" stroke-linejoin="round"/>
+<path d="M0 0l-14-7v14Z" transform="translate(449 253) rotate(180)" fill="#102e44"/>
+<text x="634" y="233" font-size="18" font-weight="600" fill="#3b586d" text-anchor="middle" letter-spacing="0">1   Check access</text>
+<polyline points="447,494 636,494 636,439" fill="none" stroke="#007367" stroke-width="3" stroke-linejoin="round"/>
+<path d="M0 0l-14-7v14Z" transform="translate(636 439) rotate(-90)" fill="#007367"/>
+<text x="627" y="529" font-size="18" font-weight="600" fill="#007367" text-anchor="middle" letter-spacing="0">2   Allowed excerpts</text>
+<polyline points="788,375 845,375" fill="none" stroke="#102e44" stroke-width="3" stroke-linejoin="round"/>
+<path d="M0 0l-14-7v14Z" transform="translate(845 375) rotate(0)" fill="#102e44"/>
+<rect x="0" y="632" width="1280" height="88" rx="0" fill="#102e44" stroke="none" stroke-width="2"/>
+<rect x="50" y="659" width="5" height="34" rx="2" fill="#75e1bc" stroke="none" stroke-width="2"/>
+<text x="76" y="684" font-size="23" font-weight="600" fill="#ffffff" text-anchor="start" letter-spacing="0">CPU RAM holds the index. GPU memory serves the model. Neither total is a single shared pool.</text>
+</svg>

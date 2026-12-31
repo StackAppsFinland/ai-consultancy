@@ -20,6 +20,9 @@ For each workload, collect aggregate counts and token lengths without saving pro
 ## Section 1: Company Profile & Scale
 
 - [ ] **Company Name & Industry Vertical:** _(Legal / Healthcare / Finance / Software / Manufacturing-AEC / Defense-Gov / Agency / Other)_
+- [ ] **Market:** Finnish contracting entity, Business ID (Y-tunnus), delivery sites and any other EU countries in scope: ___
+- [ ] **Languages:** Source, user, training and support languages; reviewers for Finnish, English, Swedish or other required languages: ___
+- [ ] **Procurement:** Private purchase, framework agreement or public tender; [Finnish and EU requirements](12-finland-and-eu.md): ___
 - [ ] **Total Employees:** ___
 - [ ] **Expected Pilot Users (Month 1):** ___
 - [ ] **Expected Full Rollout Users (Month 3–6):** ___
@@ -44,7 +47,7 @@ Use the [cloud safety guide](09-cloud-alternatives-and-safety.md) to decide sepa
   - [ ] **Tier A:** True physical air-gap (zero internet path, offline airlock updates only)
   - [ ] **Tier B:** Restricted LAN/VPN (no internet route from private services, staged updates)
   - [ ] **Tier C:** Split-Zone (zero-egress internal vault + sanitized external release / optional DMZ tier)
-- [ ] **Regulatory & Contractual Mandates:** _(HIPAA, SOC 2, ISO 27001, GDPR, ITAR/EAR, FINRA/SEC, Legal Outside-Counsel Guidelines, Client NDAs)_
+- [ ] **Applicable rules:** GDPR, Finnish data protection and employment law, EU AI Act, NIS2 implementation, DORA, sector rules, security classifications and client agreements as applicable: ___
 - [ ] **Identity Provider (SSO):** _(Entra ID / Okta / On-Prem Active Directory / LDAP / Keycloak / None yet)_
 - [ ] **Offline dependencies:** Can users sign in and administrators patch, renew certificates and restore without a live cloud connection? ___
 - [ ] **Source rights:** Who owns each source, how are grants verified, how quickly must revocations apply, and when must stale access be blocked? ___
@@ -53,10 +56,21 @@ Use the [cloud safety guide](09-cloud-alternatives-and-safety.md) to decide sepa
   - [ ] Department-level isolation (HR, Finance, Executive, Legal, M&A)?
 - [ ] **Audit & Retention Policy:**
   - [ ] Must log full prompts/responses, or metadata/hashes only?
-  - [ ] Required log retention period (e.g., 1 yr / 6 yrs / 7 yrs)?
+  - [ ] Documented purpose, retention period and deletion owner for each log type: ___
   - [ ] Existing SIEM to forward logs to? _(Splunk / Wazuh / Elastic / Sentinel / None)_
 
 ---
+
+## GDPR screening before data access
+
+Use the [GDPR checklist](13-gdpr-and-data-protection.md). Record decisions or references, not personal records. Include user accounts and operational logs even if the source collection is public.
+
+- [ ] People affected, data categories, purpose and Article 6 basis per activity; Article 9 or 10 conditions where relevant: ___
+- [ ] Controller, processor, subprocessors, privacy contact, required contracts and notices: ___
+- [ ] DPIA screening outcome, significant automated decisions, outstanding actions and authorising owner: ___
+- [ ] Storage, inference, backup and support locations; Finland-only contractual limits and any non-EEA transfer assessment: ___
+- [ ] Retention and deletion by copy, correction and access request process, restore checks and breach contacts: ___
+- [ ] Approved for the pilot / excluded until resolved / not applicable with reasons; review date: ___
 
 ## Section 3: Knowledge Sources & Data Landscape
 
@@ -96,12 +110,12 @@ List each approved source, including the local import path for cloud exports. Pr
 ## Section 5: Physical Site & Infrastructure Readiness
 
 - [ ] **Server Room / Closet Available?** _(Dedicated cooled server room vs. quiet office rack cabinet)_
-- [ ] **Available Power Circuits:** _(Standard 120V/230V 15A–20A office circuit vs. 208V/240V 30A datacenter PDU)_
+- [ ] **Available power:** Facilities-confirmed 230 V single-phase or 400 V three-phase supply, usable kW, redundancy and UPS capacity: ___
 - [ ] **Noise, cooling and rack limits:** Approved site, available rack depth, power per rack and cooling capacity: ___
 - [ ] **Internal Network Speed:** _(1GbE / 10GbE / 25GbE+ backbone; managed switch VLAN availability)_
 - [ ] **Existing Backup / NAS Infrastructure:** _(ZFS/Synology/TrueNAS/Veeam available, or include dedicated backup appliance in BOM?)_
 - [ ] **Hardware Preference & Budget Envelope:**
-  - [ ] Target CapEx range: ___
+  - [ ] Capital budget in EUR excluding VAT, applicable VAT and total cost to the buyer: ___
   - [ ] Existing desktops, workstations, rack servers, blade enclosures or accelerator clusters: ___
   - [ ] Per host: CPU RAM, unified memory if applicable, GPU model/count and memory per device, network and storage: ___
   - [ ] Supported OS editions, driver versions, licenses, offline requirements and support expiry: ___
@@ -117,5 +131,5 @@ Agree targets before installation and record results separately in the [pilot sc
 1. _Example: 90%+ grounded accuracy with valid citations on a 100-question company eval benchmark._
 2. _Example: No unauthorized retrieval or unapproved outward flow observed in the agreed tests, with evidence reviewed by InfoSec._
 3. _Example: Reduce contract/RFP first-draft turnaround from 2 days to < 2 hours._
-4. _Example: Enable 20 engineers with private IDE autocomplete + coding agents at < $X/month operating cost._
+4. _Example: Enable 20 engineers with private IDE autocomplete and coding agents within the agreed monthly EUR budget._
 5. _Example: Ship external client web/API deliverables through an audited clean-room release gate._

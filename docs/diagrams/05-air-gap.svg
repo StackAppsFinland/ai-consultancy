@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="title desc" font-family="Avenir Next, DejaVu Sans, sans-serif">
+<title id="title">No live connection to the outside</title>
+<desc id="desc">An external staging station prepares reviewed media. A person carries it across the gap for offline verification. All user activity stays inside the isolated site.</desc>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#fafbf8" stroke="none" stroke-width="2"/>
+<rect x="50" y="43" width="7" height="11" rx="1" fill="#007367" stroke="none" stroke-width="2"/>
+<rect x="60" y="36" width="7" height="18" rx="1" fill="#2359b3" stroke="none" stroke-width="2"/>
+<rect x="70" y="29" width="7" height="25" rx="1" fill="#007367" stroke="none" stroke-width="2"/>
+<text x="94" y="51" font-size="16" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="1.6">AI CONSULTANCY   /   FINLAND + EU</text>
+<text x="1120" y="51" font-size="16" font-weight="700" fill="#007367" text-anchor="end" letter-spacing="1.6">PHYSICAL AIR GAP   /   A</text>
+<text x="1230" y="52" font-size="20" font-weight="700" fill="#102e44" text-anchor="end" letter-spacing="0">05 / 08</text>
+<text x="48" y="115" font-size="46" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">No live connection to the outside</text>
+<rect x="50" y="139" width="1180" height="2" rx="0" fill="#ccd9dc" stroke="none" stroke-width="2"/>
+<rect x="50" y="170" width="342" height="431" rx="18" fill="#e7edf2" stroke="#aec3d3" stroke-width="2"/>
+<text x="72" y="203" font-size="16" font-weight="700" fill="#285272" text-anchor="start" letter-spacing="1.6">OUTSIDE THE SITE</text>
+<rect x="649" y="170" width="581" height="431" rx="18" fill="#def2eb" stroke="#8bcabc" stroke-width="2"/>
+<text x="671" y="203" font-size="16" font-weight="700" fill="#007367" text-anchor="start" letter-spacing="1.6">PHYSICALLY ISOLATED SITE</text>
+<g>
+<rect x="69" y="231" width="304" height="104" rx="11" fill="#ffffff" stroke="#aec3d3" stroke-width="2"/>
+<path transform="translate(84 264) scale(0.95)" d="M20 3 4 12v16l16 9 16-9V12zM4 12l16 9 16-9M20 21v16M12 8l16 9" fill="none" stroke="#285272" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="135" y="278" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">Intake station</text>
+<text x="135" y="307" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Review packages</text>
+</g>
+<g>
+<rect x="69" y="447" width="304" height="104" rx="11" fill="#ffffff" stroke="#aec3d3" stroke-width="2"/>
+<path transform="translate(84 480) scale(0.95)" d="M13 13h14v17a7 7 0 0 1-14 0zM15 13V4h10v9M18 8v1m4-1v1M17 27l2 2 5-6" fill="none" stroke="#285272" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="135" y="494" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">Media station</text>
+<text x="135" y="523" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Signed bundle</text>
+</g>
+<polyline points="221,335 221,445" fill="none" stroke="#102e44" stroke-width="3" stroke-linejoin="round"/>
+<path d="M0 0l-14-7v14Z" transform="translate(221 445) rotate(90)" fill="#102e44"/>
+<path transform="translate(491 229) scale(1.5)" d="M20 36a16 16 0 1 0 0-32 16 16 0 0 0 0 32M9 9l22 22" fill="none" stroke="#984409" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="520" y="327" font-size="16" font-weight="700" fill="#984409" text-anchor="middle" letter-spacing="1.6">NO NETWORK</text>
+<text x="520" y="360" font-size="18" font-weight="600" fill="#3b586d" text-anchor="middle" letter-spacing="0">No VPN or Wi-Fi</text>
+<g>
+<rect x="672" y="447" width="535" height="104" rx="11" fill="#ffffff" stroke="#eab879" stroke-width="2"/>
+<path transform="translate(687 480) scale(0.95)" d="M20 3L5 9v9q0 12 15 19 15-7 15-19V9zM13 19l5 5 10-11" fill="none" stroke="#984409" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="738" y="494" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">Offline verification</text>
+<text x="738" y="523" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Check signature and transfer record</text>
+</g>
+<g>
+<rect x="672" y="231" width="244" height="104" rx="11" fill="#ffffff" stroke="#8bcabc" stroke-width="2"/>
+<path transform="translate(687 264) scale(0.95)" d="M20 19a7 7 0 1 0 0-14 7 7 0 1 0 0 14M6 35v-3q0-9 14-9t14 9v3Z" fill="none" stroke="#007367" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="738" y="278" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">Local user</text>
+<text x="738" y="307" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Site account</text>
+</g>
+<g>
+<rect x="970" y="231" width="237" height="104" rx="11" fill="#ffffff" stroke="#8bcabc" stroke-width="2"/>
+<path transform="translate(985 264) scale(0.95)" d="M8 8h24v24H8zM15 15h10v10H15zM14 3v5m6-5v5m6-5v5M14 32v5m6-5v5m6-5v5M3 14h5m-5 6h5m-5 6h5M32 14h5m-5 6h5m-5 6h5" fill="none" stroke="#007367" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1036" y="278" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">Private AI</text>
+<text x="1036" y="307" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Model + files</text>
+</g>
+<polyline points="916,283 968,283" fill="none" stroke="#102e44" stroke-width="3" stroke-linejoin="round"/>
+<path d="M0 0l-14-7v14Z" transform="translate(968 283) rotate(0)" fill="#102e44"/>
+<polyline points="1088,447 1088,337" fill="none" stroke="#102e44" stroke-width="3" stroke-linejoin="round"/>
+<path d="M0 0l-14-7v14Z" transform="translate(1088 337) rotate(-90)" fill="#102e44"/>
+<text x="1072" y="398" font-size="18" font-weight="600" fill="#007367" text-anchor="end" letter-spacing="0">Approved import</text>
+<polyline points="373,499 670,499" fill="none" stroke="#984409" stroke-width="3" stroke-linejoin="round" stroke-dasharray="8 8"/>
+<path d="M0 0l-14-7v14Z" transform="translate(670 499) rotate(0)" fill="#984409"/>
+<text x="520" y="476" font-size="18" font-weight="600" fill="#984409" text-anchor="middle" letter-spacing="0">Hand-carried media</text>
+<text x="520" y="538" font-size="16" font-weight="700" fill="#984409" text-anchor="middle" letter-spacing="1.6">NO EXPORTS</text>
+<rect x="0" y="632" width="1280" height="88" rx="0" fill="#102e44" stroke="none" stroke-width="2"/>
+<rect x="50" y="659" width="5" height="34" rx="2" fill="#75e1bc" stroke="none" stroke-width="2"/>
+<text x="76" y="684" font-size="23" font-weight="600" fill="#ffffff" text-anchor="start" letter-spacing="0">Updates arrive on approved media, never over a network. Classified use needs separate approval.</text>
+</svg>
