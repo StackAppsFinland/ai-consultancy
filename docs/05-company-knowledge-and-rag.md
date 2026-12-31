@@ -1,0 +1,110 @@
+# 05 — Company Knowledge, RAG & Continuous Learning
+
+Installing a powerful local LLM is only half the job. Out of the box, an open-weight model knows general world knowledge up to its training cutoff — **it knows nothing about your client's contracts, SOPs, customers, pricing, codebases, or tribal knowledge**.
+
+Retrieval-augmented generation (RAG) supplies relevant evidence at question time. Start with approved sources and compare the assistant with search alone. Both retrieval and generation can be wrong.
+
+---
+
+## 1. Why Naive RAG Fails (and How We Avoid It)
+
+Most DIY RAG prototypes fail in production for five predictable reasons:
+1. **Garbage parsing:** Naive PDF text extractors scramble multi-column layouts, drop financial tables, and ignore scanned pages or embedded charts.
+2. **Missing permissions:** Indexing everything into one bucket exposes HR/executive files to everyone.
+3. **Pure vector search misses exact terms:** Vector embeddings struggle with SKU numbers (`PART-9941-B`), contract clause IDs (`§ 14.2(b)`), error codes (`ERR_4092`), and internal acronyms.
+4. **Stale & conflicting versions:** Retrieving a 2022 policy alongside the 2026 policy causes confident wrong answers.
+5. **No evaluation loop:** Teams launch without measuring accuracy, so silent retrieval regressions destroy employee trust within weeks.
+
+---
+
+## 2. End-to-End Enterprise Knowledge Pipeline
+
+```text
+[ Internal Sources ]
+  SharePoint / SMB / Confluence / Notion / Git / Jira / Slack / DMS / Read-Only SQL
+         |
+         | Approved local connector or offline snapshot + source permissions
+         v
+[ Ingestion & Parsing Engine (100% Local) ]
+  - Layout-Aware Parser (Docling / Marker) -> Clean Markdown + Preserved Tables
+  - Local VLM Fallback -> Scanned PDFs, Schematics, Charts, Slide Decks
+  - Local Whisper -> Recorded All-Hands, Technical Walkthroughs, Client Calls
+  - Metadata Tagging -> source_uri, department, doc_date, version, supersedes, ACL_SIDs
+  - Deduplication & Tombstoning -> Soft/hard delete when removed from source
+         |
+         v
+[ Hybrid Knowledge Store ]
+  +----------------------+   +----------------------+   +-----------------------+
+  | Dense Vector Index   |   | Lexical BM25 Index   |   | Knowledge Graph /     |
+  | (Qdrant / pgvector)  |   | (Meilisearch / OS /  |   | Structured Entity DB  |
+  | Semantic similarity  |   |  Qdrant Sparse/BM25) |   | (Vendors, Clients,    |
+  +----------------------+   +----------------------+   |  Projects, Ownership) |
+                                                        +-----------------------+
+         |
+         | At Query Time: Mandatory User ACL Pre-Filter (SIDs / Groups / Workspace)
+         v
+[ Query & Grounding Pipeline ]
+  1. Query Understanding & Expansion (company glossary / acronym expansion)
+  2. Hybrid Retrieval (Dense + BM25; optional graph lookup)
+  3. Optional local reranker -> passages within the measured evidence budget
+  4. Parent-Document / Section Expansion (keep full table & surrounding heading)
+  5. Grounded Generation with Mandatory Clickable Citations + Abstention Rule
+```
+
+---
+
+## 3. Connector & Data Source Strategy
+
+Prioritize curated sources. The waves are examples, not a schedule. All named cloud services require approved local exports in an isolated deployment. Apply the [isolation and permission rules](03-security-and-network-architecture.md) to every source, including the glossary, graph, parent sections and citations. Record consent and retention rules before transcribing meetings.
+
+| Priority | Source Category | Examples | Key Ingestion Notes |
+|---|---|---|---|
+| **Wave 1 (Day 1–14)** | Curated Knowledge & Policies | Confluence, Notion, SharePoint Intranet, SOPs, HR Handbook, Product Docs | High trust, clean structure, instant company-wide value. |
+| **Wave 2 (Day 15–30)** | Operational & Core Work | DMS (iManage/NetDocuments), Git Repos, Engineering RFCs, Runbooks, Deal Rooms, Past Proposals | Enforce strict matter/client/repo ACLs; index code with AST-aware chunking. |
+| **Wave 3 (Day 31–60)** | Structured Systems (Live Tools) | Read-only SQL/BI views, ERP/CRM (Salesforce/HubSpot/SAP/NetSuite), Jira/Linear | **Do not dump SQL tables into vector DBs!** Expose via read-only **MCP / Text-to-SQL tools** with row-level permissions. |
+| **Wave 4 (Selective)** | Conversational Archives | Slack / Teams channels, Meeting transcripts (Whisper), Email archives | Only ingest *approved knowledge channels* (e.g., `#eng-decisions`, `#architecture`) — never raw private DMs. |
+
+---
+
+## 4. Document Quality, Freshness & Company Glossary
+
+1. **Company Acronym & Entity Glossary:**
+   - Maintain a versioned `company-glossary.yaml` injected into query expansion so asking *"What's the SLA for Project Phoenix?"* automatically matches *"Customer Tier-1 Billing Platform (codename Phoenix)"*.
+2. **Version & Authority Weighting:**
+   - Tag documents with `authority_tier` (`canonical_policy`, `approved_template`, `working_draft`, `archived`) and `effective_date`.
+   - Exclude drafts, expired and superseded documents from current-policy answers. If two current authorities conflict, show both authorized references and ask the owner to resolve them.
+3. **Tombstoning & Right-to-Erasure:**
+   - Block access first. Propagate changes to chunks, vectors, lexical records, derived summaries, graphs, cached answers and history. Reconcile with the source and test deletion after restore. Exclude a source when the permission snapshot expires.
+4. **Mandatory Citations & Calibrated Abstention:**
+   - Resolve citation IDs against authorized passages and verify that each material claim is supported. Show title, page, version and an approved local link. A valid link alone does not establish correctness.
+   - If reranker relevance falls below a calibrated threshold, the assistant responds clearly: *"I could not find an authoritative answer in the documents you have access to"* — instead of guessing.
+
+---
+
+## 5. RAG vs. Fine-Tuning (LoRA) — Clear Decision Framework
+
+Clients frequently ask: *"Should we train our own model on all our company files?"* Almost always, the answer is **RAG first, LoRA second (and only for specific goals)**:
+
+| Goal | Use RAG + Prompting | Use Local LoRA Fine-Tuning (e.g., MLX LoRA) |
+|---|---|---|
+| Accurate, up-to-date facts, prices, policies, contracts | **Yes (Primary)** | No — facts go stale immediately & models hallucinate memorized numbers |
+| Enforcing per-user/per-client ACL permissions | **Yes (Mandatory)** | **NEVER** — fine-tuned weights leak knowledge across every user |
+| Teaching tone or report format | Try templates and examples first | Compare blind reviewer preference |
+| Internal frameworks | Retrieve versioned SDK docs | Compare on held-out builds and tests |
+| Structured extraction | Validate output against a schema | Compare field accuracy and correction time |
+
+### Safe Local Fine-Tuning Pattern (Zero Cloud Required)
+When LoRA fine-tuning is warranted:
+- Train only on approved, rights-cleared examples safe for every intended user. Adapters cannot enforce per-document permissions. Do not train on raw prompts, feedback or restricted client records.
+- Verify training support and memory for the exact model on an isolated worker. Record dataset provenance and the procedure for retiring an adapter.
+- Promote a LoRA adapter to production **only** if it beats the base model on the client's automated golden eval suite without regressing general reasoning.
+
+---
+
+## 6. Continuous Knowledge Feedback Loop & Golden Eval Harness
+
+Before company-wide launch (and before every quarterly model upgrade), build a **50–200 question Client Golden Eval Suite** with domain experts:
+- **Factual Q&A:** Real questions employees ask every week, paired with expected source document IDs and key ground-truth facts.
+- **Negative / Unanswerable Tests:** Questions whose answers do *not* exist in the corpus (verifies the model abstains instead of hallucinating).
+- **ACL Security Tests:** Automated queries run as a low-privilege test user targeting restricted HR/legal/executive docs (must return **0** restricted chunks — hard fail if > 0).
+- **User Feedback Loop in UI:** Thumbs-down button lets employees tag *"Outdated doc"*, *"Wrong answer"*, or *"Missing source"*. Weekly/bi-weekly triage turns real failures into either: (a) fixing a stale source document, (b) adding a glossary entry, or (c) adding a new regression case to the eval suite.
