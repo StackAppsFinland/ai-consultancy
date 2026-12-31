@@ -25,6 +25,8 @@ Stage new artifacts through the [approved import process](03-security-and-networ
 
 ## Tools beyond coding
 
+Use the [in-house agent playbook](16-in-house-agents.md) to build role-specific assistants for service, research, finance and other teams. Define what each can read from the [company and external knowledge sources](15-knowledge-sources-and-connectors.md) before choosing tools.
+
 A local tool broker, optionally using Model Context Protocol (MCP), can expose scoped document search, read-only reporting views, ticket drafts and document templates. Authorize each operation for the current user and workspace. Limit rows and runtime. Require a person to approve the actual payload and destination before a write. Do not give the model a general-purpose production shell.
 
 ## Releasing an external deliverable

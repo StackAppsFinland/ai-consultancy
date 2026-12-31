@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="title desc" font-family="Avenir Next, DejaVu Sans, sans-serif">
+<title id="title">Aino checks a part for the Tampere team</title>
+<desc id="desc">A technician asks about a part. The service agent compares the internal rule with a supplier bulletin and checks depot stock. A conflict and unavailable stock require a human review, not an order.</desc>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#fafbf8" stroke="none" stroke-width="2"/>
+<rect x="50" y="43" width="7" height="11" rx="1" fill="#007367" stroke="none" stroke-width="2"/>
+<rect x="60" y="36" width="7" height="18" rx="1" fill="#2359b3" stroke="none" stroke-width="2"/>
+<rect x="70" y="29" width="7" height="25" rx="1" fill="#007367" stroke="none" stroke-width="2"/>
+<text x="94" y="51" font-size="16" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="1.6">AI CONSULTANCY   /   FINLAND + EU</text>
+<text x="1120" y="51" font-size="16" font-weight="700" fill="#007367" text-anchor="end" letter-spacing="1.6">FINLAND   /   WORKED EXAMPLE</text>
+<text x="1230" y="52" font-size="20" font-weight="700" fill="#102e44" text-anchor="end" letter-spacing="0">12 / 12</text>
+<text x="48" y="115" font-size="46" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">Aino checks a part for the Tampere team</text>
+<rect x="50" y="139" width="1180" height="2" rx="0" fill="#ccd9dc" stroke="none" stroke-width="2"/>
+<rect x="50" y="168" width="1180" height="184" rx="18" fill="#def2eb" stroke="#8bcabc" stroke-width="2"/>
+<text x="72" y="201" font-size="16" font-weight="700" fill="#007367" text-anchor="start" letter-spacing="1.6">EVIDENCE   /   EXAMPLE SERVICE REQUEST</text>
+<g>
+<rect x="73" y="222" width="334" height="104" rx="11" fill="#ffffff" stroke="#8bcabc" stroke-width="2"/>
+<path transform="translate(88 255) scale(0.95)" d="M20 19a7 7 0 1 0 0-14 7 7 0 1 0 0 14M6 35v-3q0-9 14-9t14 9v3Z" fill="none" stroke="#007367" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="139" y="269" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">1   Technician</text>
+<text x="139" y="298" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Part, revision, depot</text>
+</g>
+<g>
+<rect x="473" y="222" width="334" height="104" rx="11" fill="#ffffff" stroke="#8bcabc" stroke-width="2"/>
+<path transform="translate(488 255) scale(0.95)" d="M5 6h30v22H17L8 35v-7H5zM12 14h16m-16 6h10" fill="none" stroke="#007367" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="539" y="269" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">2   Aino</text>
+<text x="539" y="298" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Load check-part skill</text>
+</g>
+<g>
+<rect x="873" y="222" width="334" height="104" rx="11" fill="#ffffff" stroke="#8bcabc" stroke-width="2"/>
+<path transform="translate(888 255) scale(0.95)" d="M17 29a12 12 0 1 0 0-24 12 12 0 1 0 0 24M26 26l10 10M12 15h10m-10 5h6" fill="none" stroke="#007367" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="939" y="269" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">3   Compare</text>
+<text x="939" y="298" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Wiki, bulletin, API</text>
+</g>
+<polyline points="407,274 471,274" fill="none" stroke="#102e44" stroke-width="3" stroke-linejoin="round"/>
+<path d="M0 0l-14-7v14Z" transform="translate(471 274) rotate(0)" fill="#102e44"/>
+<polyline points="807,274 871,274" fill="none" stroke="#102e44" stroke-width="3" stroke-linejoin="round"/>
+<path d="M0 0l-14-7v14Z" transform="translate(871 274) rotate(0)" fill="#102e44"/>
+<text x="1018" y="392" font-size="20" font-weight="700" fill="#984409" text-anchor="end" letter-spacing="0">Conflicting revisions</text>
+<rect x="50" y="415" width="1180" height="184" rx="18" fill="#fff0d8" stroke="#eab879" stroke-width="2"/>
+<text x="72" y="448" font-size="16" font-weight="700" fill="#984409" text-anchor="start" letter-spacing="1.6">EXCEPTION   /   NO AUTOMATIC ACTION</text>
+<polyline points="1040,326 1040,467" fill="none" stroke="#984409" stroke-width="3" stroke-linejoin="round"/>
+<path d="M0 0l-14-7v14Z" transform="translate(1040 467) rotate(90)" fill="#984409"/>
+<g>
+<rect x="873" y="469" width="334" height="104" rx="11" fill="#ffffff" stroke="#eab879" stroke-width="2"/>
+<path transform="translate(888 502) scale(0.95)" d="M5 10a15 6 0 1 0 30 0 15 6 0 1 0-30 0M5 10v20a15 6 0 0 0 30 0V10M5 20a15 6 0 0 0 30 0" fill="none" stroke="#984409" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="939" y="516" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">4   Check stock</text>
+<text x="939" y="545" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Depot view unavailable</text>
+</g>
+<g>
+<rect x="473" y="469" width="334" height="104" rx="11" fill="#ffffff" stroke="#eab879" stroke-width="2"/>
+<path transform="translate(488 502) scale(0.95)" d="M9 4h15l8 8v24H9zM24 4v9h8M15 19h11m-11 6h11m-11 6h7" fill="none" stroke="#984409" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="539" y="516" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">5   Draft answer</text>
+<text x="539" y="545" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Conflict + unknowns</text>
+</g>
+<g>
+<rect x="73" y="469" width="334" height="104" rx="11" fill="#ffffff" stroke="#eab879" stroke-width="2"/>
+<path transform="translate(88 502) scale(0.95)" d="M20 3L5 9v9q0 12 15 19 15-7 15-19V9zM13 19l5 5 10-11" fill="none" stroke="#984409" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="139" y="516" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">6   Human review</text>
+<text x="139" y="545" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Inspect both sources</text>
+</g>
+<polyline points="873,521 809,521" fill="none" stroke="#984409" stroke-width="3" stroke-linejoin="round"/>
+<path d="M0 0l-14-7v14Z" transform="translate(809 521) rotate(180)" fill="#984409"/>
+<polyline points="473,521 409,521" fill="none" stroke="#984409" stroke-width="3" stroke-linejoin="round"/>
+<path d="M0 0l-14-7v14Z" transform="translate(409 521) rotate(180)" fill="#984409"/>
+<rect x="0" y="632" width="1280" height="88" rx="0" fill="#102e44" stroke="none" stroke-width="2"/>
+<rect x="50" y="659" width="5" height="34" rx="2" fill="#75e1bc" stroke="none" stroke-width="2"/>
+<text x="76" y="684" font-size="22" font-weight="600" fill="#ffffff" text-anchor="start" letter-spacing="0">Aino reports the conflict in Finnish. She cannot approve installation, reserve stock or order parts.</text>
+</svg>

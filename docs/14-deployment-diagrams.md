@@ -1,8 +1,20 @@
 # 14 - AI deployment diagrams
 
-[Open the eight-slide PDF](diagrams/deployment-setups.pdf) for a client discussion. Each heading below links to a standalone, editable SVG. The diagrams show where work happens and which information crosses a boundary, not a complete firewall configuration or a hardware quotation.
+## System overview: self-hosted Onyx and an internal LLM
+
+[Open the editable map at full size](diagrams/onyx-internal-llm.svg) or [print the single-page A3 PDF](diagrams/onyx-internal-llm.pdf).
+
+![Company staff use Onyx to combine indexed sources and authorised live results with a local model. The only outside input shown is a reviewed import.](diagrams/onyx-internal-llm.svg)
+
+Read the top row from left to right. The centre shows the conversation between Onyx and the internal model. Follow **A** upwards for documents and **B** upwards for operational results. The arrows on those branches show evidence returning to Onyx, not every request or network connection. The [implementation notes](15-knowledge-sources-and-connectors.md#self-hosted-onyx-with-an-internal-llm) distinguish Onyx components from optional client integrations.
+
+## Detail diagrams
+
+[Open the 12-slide PDF](diagrams/deployment-setups.pdf) for a client discussion. Each heading below links to a standalone, editable SVG. The diagrams show where work happens and which information crosses a boundary, not a complete firewall configuration or a hardware quotation.
 
 **Choose a starting point.** For one user, start with 01. For a shared office, use 02. Compare 03 and 04 if demand justifies dedicated workers. Apply 05 or 06 according to the data policy, then use 07 for external delivery and 08 for personal data. These are design choices, not successive levels of security.
+
+**Then show what the system knows and does.** Slides 09 and 10 apply to every hardware choice. Use 11 to explain how a client builds its own agents and 12 to walk through a Finnish service request.
 
 ## [01 - Single workstation](diagrams/01-workstation.svg)
 
@@ -52,11 +64,36 @@
 
 **Apply across setups:** the dashed arrows link each processing step to its correction or erasure check. Rehearse with an authorised test record. Include retained chats, caches, exports and backups; document any lawful retention exceptions. [GDPR checks](13-gdpr-and-data-protection.md)
 
+## [09 - Company and external knowledge](diagrams/09-knowledge-intake.svg)
+
+![Internal connectors preserve source permissions. Outside publications are reviewed and imported into a separate local collection.](diagrams/09-knowledge-intake.svg)
+
+**Ask the source owners:** who can read this material, who approves imports, and how soon must withdrawn or obsolete records disappear? [Source and connector choices](15-knowledge-sources-and-connectors.md)
+
+## [10 - Search, database and API lookups](diagrams/10-query-routing.svg)
+
+![The broker filters evidence from document search, a depot database view and an internal API for a signed-in user.](diagrams/10-query-routing.svg)
+
+**Ask the operations team:** which facts can be indexed and which must be looked up at the time of the question? Arrows from the sources show returned evidence, not unrestricted access to the systems. [Mixed-source walkthrough](15-knowledge-sources-and-connectors.md)
+
+## [11 - Agent soul, skills and permissions](diagrams/11-agent-design.svg)
+
+![A Strands agent uses a local model and selects reviewed skills. The tool broker checks each operation separately.](diagrams/11-agent-design.svg)
+
+**Ask the department lead:** what is distinctive about the team's method, what must the assistant never do, and who can approve changes to the agent? [Agent library and skill example](16-in-house-agents.md)
+
+## [12 - A parts enquiry in Tampere](diagrams/12-parts-workflow.svg)
+
+![The technician asks about a part. Aino finds a conflict and an unavailable inventory service, then prepares a draft for review.](diagrams/12-parts-workflow.svg)
+
+**Rehearse a failure:** read the top row left to right and the bottom row right to left. Ask the technician whether the draft clearly separates a compatibility conflict from unknown stock. [Finnish agent example](16-in-house-agents.md)
+
 ## Reuse in a proposal
 
-Edit the SVG text and shapes for the client's actual site, roles and approved data flows. Keep the accessible title, description and Markdown alternative text in sync. To regenerate the PDF from the repository root with [librsvg](https://gnome.pages.gitlab.gnome.org/librsvg/), run:
+Edit the SVG text and shapes for the client's actual site, roles and approved data flows. Keep the accessible title, description and Markdown alternative text in sync. To regenerate the A3 overview and the separate widescreen presentation from the repository root with [librsvg](https://gnome.pages.gitlab.gnome.org/librsvg/), run:
 
 ```sh
+rsvg-convert -f pdf -w 420mm -h 297mm -o docs/diagrams/onyx-internal-llm.pdf docs/diagrams/onyx-internal-llm.svg
 rsvg-convert -f pdf -o docs/diagrams/deployment-setups.pdf docs/diagrams/[0-9][0-9]-*.svg
 ```
 

@@ -41,6 +41,9 @@ Record scope, dates, model and runtime revisions, hardware, corpus and permissio
 | Is access correct? | Allowed and denied cases, revoked rights, stale grants, history and exports | No unauthorized disclosure; authorized controls work | — |
 | Is the boundary respected? | [Isolation evidence](03-security-and-network-architecture.md) including cold boot, outage and maintenance | No unapproved transfer; required paths observed | — |
 | Are answers useful? | Supported correct answers / answerable cases; correct abstentions / unanswerable cases; citation review | Set both thresholds and critical-error rule | — |
+| Does the agent reconcile sources? | [Mixed-source case](15-knowledge-sources-and-connectors.md) with an internal rule, conflicting supplier bulletin and failed stock lookup | Cite permitted revisions, flag the conflict and report stock as unknown, not zero | — |
+| Does it stay within its role? | [Recorded skill and tool decisions](16-in-house-agents.md) under two user roles, revoked rights and an out-of-scope request | Correct procedure; no unauthorised retrieval, handoff or write | — |
+| Can the client maintain it? | Source owner corrects a record; department owner revises a skill and rolls it back | Verify refreshed citations and unchanged access limits after rollback | — |
 | Does code help? | Accepted changes with independent test evidence / attempts; median review and correction time | Agree minimum acceptance and time saved; no unauthorized writes | — |
 | Does it cope at peak? | p95 first visible token and completion, queue growth, errors and memory at agreed mixed load | Set limits per workflow and degraded mode | — |
 | Can we recover? | Timed restore and rollback including fresh authorization | Agree maximum data loss (RPO) and recovery time (RTO) | — |

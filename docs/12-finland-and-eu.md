@@ -22,6 +22,8 @@ For banks, healthcare, public authorities and defence suppliers, begin with the 
 4. **Acceptance:** have a reviewer fluent in each required language record citation accuracy, correct abstentions and minutes spent correcting answers separately. Test an authorised user, a denied user and revoked access. A strong English result cannot compensate for a failed Finnish requirement.
 5. **Decision:** present the [scorecard](07-delivery-playbook-and-operations.md), an itemised three-year cost and a recommendation to expand, narrow or stop. Agree on the languages for training, documentation, incident reporting and support.
 
+**Optional second pilot:** once the manuals search works, let a service specialist design [Aino's parts skill](16-in-house-agents.md). Add one approved supplier feed, a catalogue API and a read-only depot inventory lookup. Rehearse the [Tampere scenario](diagrams/12-parts-workflow.svg) with conflicting sources and a failed lookup. Price connector maintenance and skill reviews separately from hardware.
+
 ## Quoting and procurement
 
 - For buyers who already run AI, offer a [standalone privacy review](07-delivery-playbook-and-operations.md#privacy-services-for-finnish-and-eu-clients). Specify which sources, user groups and systems are included, what evidence the buyer receives and whether fixes and retesting are covered.

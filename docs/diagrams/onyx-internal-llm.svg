@@ -1,0 +1,209 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 2520 1782" width="2520" height="1782" role="img" aria-labelledby="title desc">
+  <title id="title">Self-hosted Onyx and the internal company LLM</title>
+  <desc id="desc">Staff sign into Onyx. Onyx combines access-filtered search results with permitted live lookups, sends the question and evidence to the local language model, then returns a cited answer. Company documents and reviewed external copies feed local indexing. Optional Strands workflows and internal systems sit behind a separate tool service. No private question goes to a cloud model.</desc>
+  <defs>
+    <style>
+      text { font-family: "Avenir Next", "DejaVu Sans", sans-serif; fill: #102e44; font-size: 24px; font-weight: 500 }
+      .hero { font-size: 64px; font-weight: 700; letter-spacing: -1.6px }
+      .title { font-size: 36px; font-weight: 700; letter-spacing: -.5px }
+      .sub { font-size: 26px; font-weight: 700 }
+      .k { font-size: 19px; font-weight: 700; letter-spacing: 2.4px }
+      .tag { font-size: 21px; font-weight: 700 }
+      .s { font-size: 22px; fill: #39556a }
+      .white { fill: #fff }
+      .ice { fill: #cae1ee }
+      .mint { fill: #83edc9 }
+      .teal { fill: #00685e }
+      .blue { fill: #214faa }
+      .amber { fill: #924008 }
+      .card { fill: #fff; stroke: #b9cfd8; stroke-width: 2 }
+      .rule { stroke: #d4e0e4; stroke-width: 2 }
+      .line { stroke-linecap: round; stroke-linejoin: round; fill: none; stroke-width: 5 }
+      .inkLine { stroke: #102e44; marker-end: url(#inkTip) }
+      .searchLine { stroke: #007367; marker-end: url(#tealTip) }
+      .toolLine { stroke: #2359b3; marker-end: url(#blueTip) }
+      .icon { fill: none; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round }
+    </style>
+    <marker id="inkTip" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0 12 6 0 12Z" fill="#102e44"/></marker>
+    <marker id="tealTip" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0 12 6 0 12Z" fill="#007367"/></marker>
+    <marker id="blueTip" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0 12 6 0 12Z" fill="#2359b3"/></marker>
+    <marker id="goldTip" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 12 6 0 12Z" fill="#a4490c"/></marker>
+    <g id="users" class="icon">
+      <circle cx="21" cy="16" r="10"/><path d="M4 50v-5q0-13 17-13t17 13v5zM39 7a10 10 0 0 1 0 19M44 33q10 1 10 12v5h-8"/>
+    </g>
+    <g id="chat" class="icon">
+      <path d="M5 7h46v33H25L11 51V40H5zM15 18h26M15 28h15"/>
+    </g>
+    <g id="check" class="icon">
+      <path d="M28 4 7 12v13q0 17 21 27 21-10 21-27V12zM18 26l7 7 13-15"/>
+    </g>
+    <g id="search" class="icon">
+      <circle cx="23" cy="23" r="18"/><path d="M36 36l15 15M15 19h16M15 27h10"/>
+    </g>
+    <g id="broker" class="icon">
+      <rect x="4" y="18" width="48" height="20" rx="5"/><path d="M12 28h2m6 0h2m10 0h11M28 18V4m-6 6 6-6 6 6M28 38v14m-6-6 6 6 6-6"/>
+    </g>
+    <g id="chip" class="icon">
+      <rect x="10" y="10" width="36" height="36" rx="4"/><path d="M20 20h16v16H20zM19 3v7m9-7v7m9-7v7M19 46v7m9-7v7m9-7v7M3 19h7m-7 9h7m-7 9h7M46 19h7m-7 9h7m-7 9h7"/>
+    </g>
+    <g id="db" class="icon">
+      <ellipse cx="28" cy="12" rx="21" ry="8"/><path d="M7 12v31a21 8 0 0 0 42 0V12M7 27a21 8 0 0 0 42 0"/>
+    </g>
+    <g id="docs" class="icon">
+      <path d="M15 4h22l11 11v29H15zM37 4v12h11M23 24h16m-16 9h11M7 13v39h32"/>
+    </g>
+    <g id="server" class="icon">
+      <path d="M5 6h46v17H5zM5 33h46v17H5zM13 14h2m7 0h2m9 0h10M13 41h2m7 0h2m9 0h10"/>
+    </g>
+  </defs>
+  <rect width="2520" height="1782" fill="#fafbf8"/>
+  <g id="heading">
+    <path d="M58 51V37m15 14V28m15 23V19" stroke="#007367" stroke-width="10"/>
+    <path d="M73 51V28" stroke="#2359b3" stroke-width="10"/>
+    <text x="115" y="48" class="k">AI CONSULTANCY   /   FINLAND + EU</text>
+    <text x="50" y="133" class="hero">Self-hosted Onyx + internal LLM</text>
+    <text x="2462" y="49" class="k teal" text-anchor="end">REFERENCE ARCHITECTURE   /   COMPANY NETWORK</text>
+    <path d="M1355 110h65" class="line inkLine"/>
+    <text x="1440" y="118" class="tag">Conversation</text>
+    <path d="M1650 110h65" class="line searchLine"/>
+    <text x="1735" y="118" class="tag teal">Indexed</text>
+    <path d="M1880 110h65" class="line toolLine"/>
+    <text x="1965" y="118" class="tag blue">Live tools</text>
+    <path d="M2135 110h65" class="line" stroke="#a4490c" stroke-dasharray="9 10" marker-end="url(#goldTip)"/>
+    <text x="2220" y="118" class="tag amber">Reviewed import</text>
+  </g>
+
+  <rect x="48" y="175" width="2424" height="1265" rx="30" fill="#edf3f4" stroke="#98b6c2" stroke-width="3"/>
+  <text x="92" y="227" class="k">ON COMPANY PREMISES   /   RESTRICTED LAN</text>
+  <text x="2428" y="227" class="k" text-anchor="end">LOCAL SIGN-IN   +   LOCAL SEARCH   +   LOCAL GENERATION   /   NO CLOUD FALLBACK</text>
+
+  <g id="staff">
+    <rect class="card" x="92" y="260" width="700" height="202" rx="20"/>
+    <use xlink:href="#users" x="122" y="289" stroke="#285272"/>
+    <text x="203" y="301" class="k">01   /   ASK</text>
+    <text x="203" y="345" class="title">Company staff</text>
+    <text x="126" y="395">Managed browser  /  corporate single sign-on</text>
+    <text x="126" y="432" class="s">User, department, project and access groups</text>
+  </g>
+  <g id="onyx">
+    <rect x="898" y="260" width="724" height="202" rx="20" fill="#00685e"/>
+    <use xlink:href="#chat" x="930" y="289" stroke="#83edc9"/>
+    <text x="1010" y="301" class="k mint">02   /   ORCHESTRATE</text>
+    <text x="1010" y="345" class="title white">Onyx  /  self-hosted</text>
+    <text x="932" y="395" class="white">Web app + API  /  chat, search and agents</text>
+    <text x="932" y="432" class="ice s">Select evidence and tools for this user and task.</text>
+  </g>
+  <g id="reply">
+    <rect class="card" x="1728" y="260" width="700" height="202" rx="20"/>
+    <use xlink:href="#check" x="1760" y="289" stroke="#285272"/>
+    <text x="1840" y="301" class="k">03   /   RETURN TO THE SAME USER</text>
+    <text x="1840" y="345" class="title">Answer with sources</text>
+    <text x="1762" y="395">Citations, revisions, timestamps and gaps</text>
+    <text x="1762" y="432" class="s">Flag conflicts. A person approves any action.</text>
+  </g>
+  <g id="request-path" class="line">
+    <path d="M794 330H893" class="inkLine"/>
+    <path d="M1625 330H1724" class="inkLine"/>
+    <path d="M443 569V515H833Q850 515 850 498V435Q850 418 867 418H893" class="searchLine"/>
+    <path d="M2077 569V515H1687Q1670 515 1670 498V435Q1670 418 1653 418H1626" class="toolLine"/>
+    <path d="M1235 465V563" class="inkLine"/>
+    <path d="M1285 566V467" class="inkLine"/>
+  </g>
+  <text x="424" y="523" class="tag teal" text-anchor="end">Permitted passages</text>
+  <text x="2098" y="523" class="tag blue">Authorised results</text>
+  <text x="1214" y="523" class="tag" text-anchor="end">Question + evidence</text>
+  <text x="1306" y="523" class="tag">Draft + tool requests</text>
+
+  <g id="knowledge-search">
+    <rect x="92" y="570" width="700" height="354" rx="20" fill="#fff" stroke="#80c4b4" stroke-width="3"/>
+    <use xlink:href="#search" x="122" y="597" stroke="#007367"/>
+    <text x="203" y="609" class="k teal">A   /   DOCUMENT RETRIEVAL</text>
+    <text x="203" y="653" class="title">Onyx knowledge search</text>
+    <path d="M125 679H759" class="rule"/>
+    <text x="126" y="723" class="sub">OpenSearch</text>
+    <text x="126" y="760" class="s">Exact terms + vector matches, filtered by access</text>
+    <text x="126" y="810" class="sub">Local embedding models</text>
+    <text x="126" y="847" class="s">Embed documents on import and queries at search.</text>
+    <text x="126" y="891" class="tag teal">Keep source links, revisions and access rules.</text>
+  </g>
+  <g id="internal-llm">
+    <rect x="898" y="570" width="724" height="354" rx="22" fill="#102e44"/>
+    <use xlink:href="#chip" transform="translate(930 599) scale(1.4)" stroke="#83edc9"/>
+    <text x="1037" y="618" class="k mint">LOCAL INFERENCE ENDPOINT</text>
+    <text x="1033" y="683" class="white" style="font-size:58px;font-weight:700">Internal LLM</text>
+    <path d="M932 711H1588" stroke="#406076" stroke-width="2"/>
+    <text x="932" y="758" class="white sub">Example: Qwen on self-hosted Ollama</text>
+    <text x="932" y="800" class="ice">Generate from permitted context, not direct</text>
+    <text x="932" y="836" class="ice">database access or unrestricted web queries.</text>
+    <text x="932" y="890" class="mint tag">The model proposes. The application authorises.</text>
+  </g>
+  <g id="agent-tools">
+    <rect x="1728" y="570" width="700" height="354" rx="20" fill="#fff" stroke="#95b7ec" stroke-width="3"/>
+    <use xlink:href="#broker" x="1760" y="597" stroke="#2359b3"/>
+    <text x="1840" y="609" class="k blue">B   /   OPTIONAL INTEGRATION</text>
+    <text x="1840" y="653" class="title">Internal MCP service</text>
+    <path d="M1761 679H2395" class="rule"/>
+    <text x="1762" y="723" class="sub">Onyx calls a named tool</text>
+    <text x="1762" y="760" class="s">Check identity, scope, inputs and returned fields.</text>
+    <text x="1762" y="810" class="sub">Optional Strands workflow</text>
+    <text x="1762" y="847" class="s">Agent soul + reviewed skills for specialist tasks</text>
+    <text x="1762" y="891" class="tag blue">No new rights from a prompt or a skill.</text>
+  </g>
+  <g id="source-paths" class="line">
+    <path d="M443 1016V929" class="searchLine"/>
+    <path d="M1260 1016V929" class="inkLine"/>
+    <path d="M2077 1016V929" class="toolLine"/>
+  </g>
+  <text x="467" y="981" class="tag teal">Sync + index</text>
+  <text x="1284" y="981" class="tag">Hosts the model</text>
+  <text x="2101" y="981" class="tag blue">Scoped reads</text>
+  <g id="connectors">
+    <rect x="92" y="1018" width="700" height="303" rx="20" fill="#def2eb" stroke="#92cdbf" stroke-width="2"/>
+    <use xlink:href="#docs" x="122" y="1044" stroke="#007367"/>
+    <text x="203" y="1058" class="k teal">APPROVED COLLECTIONS</text>
+    <text x="203" y="1102" class="title">Onyx connectors</text>
+    <text x="126" y="1155" class="sub">Internal records</text>
+    <text x="126" y="1191" class="s">Confluence, file shares, Git, approved wiki exports</text>
+    <text x="126" y="1242" class="sub">Imported reference library</text>
+    <text x="126" y="1278" class="s">Separate local copies with owners and expiry dates</text>
+  </g>
+  <g id="hardware">
+    <rect class="card" x="898" y="1018" width="724" height="303" rx="20"/>
+    <use xlink:href="#server" x="930" y="1044" stroke="#285272"/>
+    <text x="1010" y="1058" class="k">CHOOSE BY WORKLOAD</text>
+    <text x="1010" y="1102" class="title">On-site compute</text>
+    <text x="932" y="1155" class="sub">Pilot</text>
+    <text x="932" y="1191" class="s">One Mac Studio or a Windows / Linux GPU host</text>
+    <text x="932" y="1242" class="sub">Scale when measured</text>
+    <text x="932" y="1278" class="s">Independent Mac workers or a Linux GPU server</text>
+  </g>
+  <g id="live-systems">
+    <rect x="1728" y="1018" width="700" height="303" rx="20" fill="#e5edfd" stroke="#a3bded" stroke-width="2"/>
+    <use xlink:href="#db" x="1760" y="1044" stroke="#2359b3"/>
+    <text x="1840" y="1058" class="k blue">READ AT QUESTION TIME</text>
+    <text x="1840" y="1102" class="title">Business systems</text>
+    <text x="1762" y="1155" class="sub">Views + internal APIs</text>
+    <text x="1762" y="1191" class="s">SQL Server, PostgreSQL, ERP, CRM and tickets</text>
+    <text x="1762" y="1242" class="sub">Existing Elasticsearch, if needed</text>
+    <text x="1762" y="1278" class="s">Custom search tool, not the Onyx document index</text>
+  </g>
+  <path d="M442 1490V1326" class="line" stroke="#a4490c" stroke-dasharray="10 12" marker-end="url(#goldTip)"/>
+  <text x="475" y="1392" class="tag amber">Approved copies only</text>
+  <text x="900" y="1392" class="tag">Onyx services</text>
+  <text x="1090" y="1392" class="s">PostgreSQL for app data   /   Redis for queues and cache   /   local object storage for files</text>
+
+  <g id="outside">
+    <rect x="48" y="1490" width="1160" height="244" rx="22" fill="#fff0d8" stroke="#eab879" stroke-width="2"/>
+    <text x="86" y="1538" class="k amber">OUTSIDE THE PRIVATE NETWORK   /   SEPARATE STAGING</text>
+    <text x="86" y="1596" class="title">External knowledge, not external inference</text>
+    <text x="86" y="1644">Supplier manuals, software docs, Finlex, EUR-Lex and StatFin</text>
+    <text x="86" y="1691" class="s">Review origin, licence and revision. For an air gap, transfer by approved media.</text>
+  </g>
+  <g id="example">
+    <rect x="1246" y="1490" width="1226" height="244" rx="22" fill="#102e44"/>
+    <text x="1284" y="1538" class="k mint">WORKED EXAMPLE   /   AINO, THE SERVICE ASSISTANT</text>
+    <text x="1284" y="1596" class="title white">Does this part fit, and is it in Tampere?</text>
+    <text x="1284" y="1644" class="ice">A   Compare the company procedure with the supplier bulletin.</text>
+    <text x="1284" y="1691" class="ice">B   Check depot stock. If the lookup fails, report availability as unknown.</text>
+  </g>
+</svg>

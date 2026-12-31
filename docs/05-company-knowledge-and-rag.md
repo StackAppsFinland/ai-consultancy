@@ -1,8 +1,12 @@
 # 05 — Company Knowledge, RAG & Continuous Learning
 
-Installing a powerful local LLM is only half the job. Out of the box, an open-weight model knows general world knowledge up to its training cutoff — **it knows nothing about your client's contracts, SOPs, customers, pricing, codebases, or tribal knowledge**.
+**Design every installation around three kinds of knowledge:** what the company has approved, what its operational systems report now, and what outside authorities or suppliers have published. A model's training is not authoritative evidence for any of these.
+
+For example, "Can we fit this replacement part today?" needs the company's approved procedure, the manufacturer's latest applicable bulletin and a stock check at the right depot. More model memory cannot supply a missing revision or an unavailable inventory system.
 
 Retrieval-augmented generation (RAG) supplies relevant evidence at question time. Start with approved sources and compare the assistant with search alone. Both retrieval and generation can be wrong.
+
+Use the [connector guide](15-knowledge-sources-and-connectors.md) to choose a search platform, decide what to copy and define update rules. The [in-house agent guide](16-in-house-agents.md) shows how different teams use the same evidence without sharing permissions.
 
 ---
 
@@ -20,8 +24,10 @@ Most DIY RAG prototypes fail in production for five predictable reasons:
 ## 2. End-to-End Enterprise Knowledge Pipeline
 
 ```text
-[ Internal Sources ]
-  SharePoint / SMB / Confluence / Notion / Git / Jira / Slack / DMS / Read-Only SQL
+[ Internal documents ]                       [ Approved external references ]
+  SharePoint / SMB / wiki / Git                Supplier manuals / Finlex / StatFin
+         |                                     Reviewed, dated local copies
+         +-----------------------------------------------+
          |
          | Approved local connector or offline snapshot + source permissions
          v
@@ -29,15 +35,15 @@ Most DIY RAG prototypes fail in production for five predictable reasons:
   - Layout-Aware Parser (Docling / Marker) -> Clean Markdown + Preserved Tables
   - Local VLM Fallback -> Scanned PDFs, Schematics, Charts, Slide Decks
   - Local Whisper -> Recorded All-Hands, Technical Walkthroughs, Client Calls
-  - Metadata Tagging -> source_uri, department, doc_date, version, supersedes, ACL_SIDs
+  - Metadata -> source_id, origin, owner, version, effective_date, fetched_at, rights
   - Deduplication & Tombstoning -> Soft/hard delete when removed from source
          |
          v
 [ Hybrid Knowledge Store ]
   +----------------------+   +----------------------+   +-----------------------+
   | Dense Vector Index   |   | Lexical BM25 Index   |   | Knowledge Graph /     |
-  | (Qdrant / pgvector)  |   | (Meilisearch / OS /  |   | Structured Entity DB  |
-  | Semantic similarity  |   |  Qdrant Sparse/BM25) |   | (Vendors, Clients,    |
+  | Semantic similarity  |   | Exact text and codes |   | Structured Entity DB  |
+  |                      |   |                      |   | (Vendors, Clients,    |
   +----------------------+   +----------------------+   |  Projects, Ownership) |
                                                         +-----------------------+
          |
@@ -48,7 +54,8 @@ Most DIY RAG prototypes fail in production for five predictable reasons:
   2. Hybrid Retrieval (Dense + BM25; optional graph lookup)
   3. Optional local reranker -> passages within the measured evidence budget
   4. Parent-Document / Section Expansion (keep full table & surrounding heading)
-  5. Grounded Generation with Mandatory Clickable Citations + Abstention Rule
+  5. Current facts if needed <- authorised tool broker <- internal DB views / APIs
+  6. Cited answer with versions, observation times and explicit unknowns
 ```
 
 ---
@@ -59,9 +66,9 @@ Prioritize curated sources. The waves are examples, not a schedule. All named cl
 
 | Priority | Source Category | Examples | Key Ingestion Notes |
 |---|---|---|---|
-| **Wave 1 (Day 1–14)** | Curated Knowledge & Policies | Confluence, Notion, SharePoint Intranet, SOPs, HR Handbook, Product Docs | High trust, clean structure, instant company-wide value. |
+| **Wave 1 (pilot)** | Curated internal and external references | Approved wiki pages, company procedures and supplier manuals | Compare the internal rule with the applicable external revision. Keep provenance separate. |
 | **Wave 2 (Day 15–30)** | Operational & Core Work | DMS (iManage/NetDocuments), Git Repos, Engineering RFCs, Runbooks, Deal Rooms, Past Proposals | Enforce strict matter/client/repo ACLs; index code with AST-aware chunking. |
-| **Wave 3 (Day 31–60)** | Structured Systems (Live Tools) | Read-only SQL/BI views, ERP/CRM (Salesforce/HubSpot/SAP/NetSuite), Jira/Linear | **Do not dump SQL tables into vector DBs!** Expose via read-only **MCP / Text-to-SQL tools** with row-level permissions. |
+| **Wave 3 (when justified)** | Current operational facts | Read-only SQL views, ERP/CRM, service desk | Use named, parameterised lookups subject to source permissions. A snapshot is not live data. |
 | **Wave 4 (Selective)** | Conversational Archives | Slack / Teams channels, Meeting transcripts (Whisper), Email archives | Only ingest *approved knowledge channels* (e.g., `#eng-decisions`, `#architecture`) — never raw private DMs. |
 
 ---
@@ -103,7 +110,8 @@ When LoRA fine-tuning is warranted:
 
 ## 6. Continuous Knowledge Feedback Loop & Golden Eval Harness
 
-Before company-wide launch (and before every quarterly model upgrade), build a **50–200 question Client Golden Eval Suite** with domain experts:
+Build a held-out set of questions with domain experts before launch. Repeat it after changes to models, permissions, connectors, parsers, skills or ranking. Include:
+- **Mixed evidence:** Questions requiring both an internal rule and an external publication, with an operational lookup. Repeat with an expired bulletin, incompatible equipment revision and unavailable database.
 - **Factual Q&A:** Real questions employees ask every week, paired with expected source document IDs and key ground-truth facts.
 - **Negative / Unanswerable Tests:** Questions whose answers do *not* exist in the corpus (verifies the model abstains instead of hallucinating).
 - **ACL Security Tests:** Automated queries run as a low-privilege test user targeting restricted HR/legal/executive docs (must return **0** restricted chunks — hard fail if > 0).

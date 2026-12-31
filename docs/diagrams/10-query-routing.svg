@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="title desc" font-family="Avenir Next, DejaVu Sans, sans-serif">
+<title id="title">One answer from three kinds of evidence</title>
+<desc id="desc">A broker checks the user and workspace before each query. Only authorised excerpts, timestamps and records reach the local agent. Unavailable results remain unknown.</desc>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#fafbf8" stroke="none" stroke-width="2"/>
+<rect x="50" y="43" width="7" height="11" rx="1" fill="#007367" stroke="none" stroke-width="2"/>
+<rect x="60" y="36" width="7" height="18" rx="1" fill="#2359b3" stroke="none" stroke-width="2"/>
+<rect x="70" y="29" width="7" height="25" rx="1" fill="#007367" stroke="none" stroke-width="2"/>
+<text x="94" y="51" font-size="16" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="1.6">AI CONSULTANCY   /   FINLAND + EU</text>
+<text x="1120" y="51" font-size="16" font-weight="700" fill="#007367" text-anchor="end" letter-spacing="1.6">KNOWLEDGE   /   RETRIEVAL</text>
+<text x="1230" y="52" font-size="20" font-weight="700" fill="#102e44" text-anchor="end" letter-spacing="0">10 / 12</text>
+<text x="48" y="115" font-size="46" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">One answer from three kinds of evidence</text>
+<rect x="50" y="139" width="1180" height="2" rx="0" fill="#ccd9dc" stroke="none" stroke-width="2"/>
+<rect x="50" y="170" width="370" height="430" rx="18" fill="#e7edf2" stroke="#aec3d3" stroke-width="2"/>
+<text x="72" y="203" font-size="16" font-weight="700" fill="#285272" text-anchor="start" letter-spacing="1.6">LOCAL EVIDENCE SOURCES</text>
+<g>
+<rect x="70" y="222" width="330" height="100" rx="11" fill="#ffffff" stroke="#aec3d3" stroke-width="2"/>
+<path transform="translate(85 253) scale(0.95)" d="M17 29a12 12 0 1 0 0-24 12 12 0 1 0 0 24M26 26l10 10M12 15h10m-10 5h6" fill="none" stroke="#285272" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="136" y="267" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">Document search</text>
+<text x="136" y="296" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Onyx or Elasticsearch</text>
+</g>
+<g>
+<rect x="70" y="345" width="330" height="100" rx="11" fill="#ffffff" stroke="#aec3d3" stroke-width="2"/>
+<path transform="translate(85 376) scale(0.95)" d="M5 10a15 6 0 1 0 30 0 15 6 0 1 0-30 0M5 10v20a15 6 0 0 0 30 0V10M5 20a15 6 0 0 0 30 0" fill="none" stroke="#285272" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="136" y="390" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">Database view</text>
+<text x="136" y="419" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Stock at one depot</text>
+</g>
+<g>
+<rect x="70" y="468" width="330" height="100" rx="11" fill="#ffffff" stroke="#aec3d3" stroke-width="2"/>
+<path transform="translate(85 499) scale(0.95)" d="M4 13h32v14H4zM10 20h1m5 0h1m6 0h7M20 13V4m-4 4 4-4 4 4M20 27v9m-4-4 4 4 4-4" fill="none" stroke="#285272" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="136" y="513" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">Internal API</text>
+<text x="136" y="542" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Part revision + status</text>
+</g>
+<g>
+<rect x="492" y="180" width="330" height="104" rx="11" fill="#ffffff" stroke="#8bcabc" stroke-width="2"/>
+<path transform="translate(507 213) scale(0.95)" d="M20 19a7 7 0 1 0 0-14 7 7 0 1 0 0 14M6 35v-3q0-9 14-9t14 9v3Z" fill="none" stroke="#007367" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="558" y="227" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">Signed-in user</text>
+<text x="558" y="256" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Question + workspace</text>
+</g>
+<g>
+<rect x="492" y="341" width="330" height="108" rx="11" fill="#ffffff" stroke="#8bcabc" stroke-width="2"/>
+<path transform="translate(507 376) scale(0.95)" d="M20 3L5 9v9q0 12 15 19 15-7 15-19V9zM13 19l5 5 10-11" fill="none" stroke="#007367" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="558" y="390" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">Evidence broker</text>
+<text x="558" y="419" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Enforce access limits</text>
+</g>
+<polyline points="657,284 657,339" fill="none" stroke="#102e44" stroke-width="3" stroke-linejoin="round"/>
+<path d="M0 0l-14-7v14Z" transform="translate(657 339) rotate(90)" fill="#102e44"/>
+<polyline points="400,272 446,272 446,365 490,365" fill="none" stroke="#007367" stroke-width="3" stroke-linejoin="round"/>
+<path d="M0 0l-14-7v14Z" transform="translate(490 365) rotate(0)" fill="#007367"/>
+<polyline points="400,395 490,395" fill="none" stroke="#007367" stroke-width="3" stroke-linejoin="round"/>
+<path d="M0 0l-14-7v14Z" transform="translate(490 395) rotate(0)" fill="#007367"/>
+<polyline points="400,518 446,518 446,425 490,425" fill="none" stroke="#007367" stroke-width="3" stroke-linejoin="round"/>
+<path d="M0 0l-14-7v14Z" transform="translate(490 425) rotate(0)" fill="#007367"/>
+<text x="657" y="507" font-size="21" font-weight="700" fill="#102e44" text-anchor="middle" letter-spacing="0">Named lookups only</text>
+<text x="657" y="538" font-size="19" font-weight="500" fill="#3b586d" text-anchor="middle" letter-spacing="0">No arbitrary SQL or URLs</text>
+<rect x="894" y="170" width="336" height="430" rx="18" fill="#e5edfd" stroke="#a3bded" stroke-width="2"/>
+<text x="916" y="203" font-size="16" font-weight="700" fill="#2359b3" text-anchor="start" letter-spacing="1.6">PRIVATE SERVICE</text>
+<g>
+<rect x="914" y="231" width="296" height="104" rx="11" fill="#ffffff" stroke="#a3bded" stroke-width="2"/>
+<path transform="translate(929 264) scale(0.95)" d="M8 8h24v24H8zM15 15h10v10H15zM14 3v5m6-5v5m6-5v5M14 32v5m6-5v5m6-5v5M3 14h5m-5 6h5m-5 6h5M32 14h5m-5 6h5m-5 6h5" fill="none" stroke="#2359b3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="980" y="278" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">Local agent</text>
+<text x="980" y="307" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Compare evidence</text>
+</g>
+<g>
+<rect x="914" y="447" width="296" height="104" rx="11" fill="#ffffff" stroke="#a3bded" stroke-width="2"/>
+<path transform="translate(929 480) scale(0.95)" d="M5 6h30v22H17L8 35v-7H5zM12 14h16m-16 6h10" fill="none" stroke="#2359b3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="980" y="494" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">Cited answer</text>
+<text x="980" y="523" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Sources + times</text>
+</g>
+<polyline points="822,395 860,395 860,283 912,283" fill="none" stroke="#102e44" stroke-width="3" stroke-linejoin="round"/>
+<path d="M0 0l-14-7v14Z" transform="translate(912 283) rotate(0)" fill="#102e44"/>
+<polyline points="1062,335 1062,445" fill="none" stroke="#102e44" stroke-width="3" stroke-linejoin="round"/>
+<path d="M0 0l-14-7v14Z" transform="translate(1062 445) rotate(90)" fill="#102e44"/>
+<rect x="0" y="632" width="1280" height="88" rx="0" fill="#102e44" stroke="none" stroke-width="2"/>
+<rect x="50" y="659" width="5" height="34" rx="2" fill="#75e1bc" stroke="none" stroke-width="2"/>
+<text x="76" y="684" font-size="22" font-weight="600" fill="#ffffff" text-anchor="start" letter-spacing="0">Arrows from sources show permitted results. A failed lookup is not evidence of zero stock.</text>
+</svg>

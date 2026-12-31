@@ -82,6 +82,10 @@ List each approved source, including the local import path for cloud exports. Pr
 | 2. | | | | | |
 | 3. | | | | | |
 
+- [ ] **Expert knowledge:** Who can walk us through a difficult case, an exception and a decision that must be escalated? Where will approved corrections live? ___
+- [ ] **External knowledge:** Publishers, supplier bulletins, standards, legislation, datasets and approved languages. What can be copied under licence, who stages updates and when does a snapshot expire? ___
+- [ ] **Current facts:** Which [database or API lookups](15-knowledge-sources-and-connectors.md) need live results? Allowed fields, sites, freshness limits, permission checks and outage behaviour: ___
+- [ ] **Source conflicts:** Which record governs each claim? Who reconciles disagreements, withdrawals and translation changes? ___
 - [ ] **Multimodal / Speech Needs:**
   - [ ] Vision/OCR for scanned documents, invoices, charts, or CAD blueprints?
   - [ ] Private meeting transcription / dictation (local Whisper)?
@@ -90,6 +94,15 @@ List each approved source, including the local import path for cloud exports. Pr
 ---
 
 ## Section 4: Code Building, Agents & External Delivery Scope
+
+For each [in-house agent](16-in-house-agents.md), record these answers even if the agent never writes code:
+
+- [ ] **Soul:** Department, owner, intended users, language, style, example good response and when to defer to a person: ___
+- [ ] **Skills:** Named procedure, required inputs, expected evidence and a case where the skill should not be used: ___
+- [ ] **Authority:** Permitted collections and read tools, prohibited actions, named approver for any write and permitted handoff recipients: ___
+- [ ] **Memory and operation:** Session boundary, any justified persistence, expiry, tool-call budget and who can disable or roll back the agent: ___
+
+For software teams and external delivery:
 
 - [ ] **Primary Languages & Frameworks:** _(TypeScript, Python, Java, C#, Rust, Go, Swift, SQL, Terraform, etc.)_
 - [ ] **Current Git & CI Platform:** _(GitLab self-hosted / GitHub Enterprise / Bitbucket / Gitea / Cloud GitHub)_

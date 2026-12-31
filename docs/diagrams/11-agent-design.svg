@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="title desc" font-family="Avenir Next, DejaVu Sans, sans-serif">
+<title id="title">What gives an agent its character?</title>
+<desc id="desc">An approved soul and selected skills inform the Strands agent. A local model reasons over evidence. A separate broker controls which tools are actually available.</desc>
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#fafbf8" stroke="none" stroke-width="2"/>
+<rect x="50" y="43" width="7" height="11" rx="1" fill="#007367" stroke="none" stroke-width="2"/>
+<rect x="60" y="36" width="7" height="18" rx="1" fill="#2359b3" stroke="none" stroke-width="2"/>
+<rect x="70" y="29" width="7" height="25" rx="1" fill="#007367" stroke="none" stroke-width="2"/>
+<text x="94" y="51" font-size="16" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="1.6">AI CONSULTANCY   /   FINLAND + EU</text>
+<text x="1120" y="51" font-size="16" font-weight="700" fill="#007367" text-anchor="end" letter-spacing="1.6">IN-HOUSE AGENTS   /   DESIGN</text>
+<text x="1230" y="52" font-size="20" font-weight="700" fill="#102e44" text-anchor="end" letter-spacing="0">11 / 12</text>
+<text x="48" y="115" font-size="46" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">What gives an agent its character?</text>
+<rect x="50" y="139" width="1180" height="2" rx="0" fill="#ccd9dc" stroke="none" stroke-width="2"/>
+<rect x="50" y="170" width="350" height="431" rx="18" fill="#def2eb" stroke="#8bcabc" stroke-width="2"/>
+<text x="72" y="203" font-size="16" font-weight="700" fill="#007367" text-anchor="start" letter-spacing="1.6">REVIEWED LIBRARY</text>
+<g>
+<rect x="70" y="231" width="310" height="104" rx="11" fill="#ffffff" stroke="#8bcabc" stroke-width="2"/>
+<path transform="translate(85 264) scale(0.95)" d="M5 6h30v22H17L8 35v-7H5zM12 14h16m-16 6h10" fill="none" stroke="#007367" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="136" y="278" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">Soul</text>
+<text x="136" y="307" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Role, voice, values</text>
+</g>
+<g>
+<rect x="70" y="447" width="310" height="104" rx="11" fill="#ffffff" stroke="#8bcabc" stroke-width="2"/>
+<path transform="translate(85 480) scale(0.95)" d="M9 4h15l8 8v24H9zM24 4v9h8M15 19h11m-11 6h11m-11 6h7" fill="none" stroke="#007367" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="136" y="494" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">Skills</text>
+<text x="136" y="523" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Task instructions</text>
+</g>
+<rect x="464" y="170" width="352" height="431" rx="18" fill="#e7edf2" stroke="#aec3d3" stroke-width="2"/>
+<text x="486" y="203" font-size="16" font-weight="700" fill="#285272" text-anchor="start" letter-spacing="1.6">APPLICATION</text>
+<g>
+<rect x="484" y="231" width="312" height="104" rx="11" fill="#ffffff" stroke="#aec3d3" stroke-width="2"/>
+<path transform="translate(499 264) scale(0.95)" d="M4 13h32v14H4zM10 20h1m5 0h1m6 0h7M20 13V4m-4 4 4-4 4 4M20 27v9m-4-4 4 4 4-4" fill="none" stroke="#285272" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="550" y="278" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">Strands agent</text>
+<text x="550" y="307" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Select a skill</text>
+</g>
+<g>
+<rect x="484" y="447" width="312" height="104" rx="11" fill="#ffffff" stroke="#eab879" stroke-width="2"/>
+<path transform="translate(499 480) scale(0.95)" d="M20 3L5 9v9q0 12 15 19 15-7 15-19V9zM13 19l5 5 10-11" fill="none" stroke="#984409" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="550" y="494" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">Tool broker</text>
+<text x="550" y="523" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">User + role + scope</text>
+</g>
+<rect x="880" y="170" width="350" height="431" rx="18" fill="#e5edfd" stroke="#a3bded" stroke-width="2"/>
+<text x="902" y="203" font-size="16" font-weight="700" fill="#2359b3" text-anchor="start" letter-spacing="1.6">LOCAL SERVICES</text>
+<g>
+<rect x="900" y="231" width="310" height="104" rx="11" fill="#ffffff" stroke="#a3bded" stroke-width="2"/>
+<path transform="translate(915 264) scale(0.95)" d="M8 8h24v24H8zM15 15h10v10H15zM14 3v5m6-5v5m6-5v5M14 32v5m6-5v5m6-5v5M3 14h5m-5 6h5m-5 6h5M32 14h5m-5 6h5m-5 6h5" fill="none" stroke="#2359b3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="966" y="278" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">Local model</text>
+<text x="966" y="307" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Reason and draft</text>
+</g>
+<g>
+<rect x="900" y="447" width="310" height="104" rx="11" fill="#ffffff" stroke="#a3bded" stroke-width="2"/>
+<path transform="translate(915 480) scale(0.95)" d="M5 10a15 6 0 1 0 30 0 15 6 0 1 0-30 0M5 10v20a15 6 0 0 0 30 0V10M5 20a15 6 0 0 0 30 0" fill="none" stroke="#2359b3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="966" y="494" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">Allowed tools</text>
+<text x="966" y="523" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Search, SQL view, API</text>
+</g>
+<polyline points="380,264 482,264" fill="none" stroke="#102e44" stroke-width="3" stroke-linejoin="round"/>
+<path d="M0 0l-14-7v14Z" transform="translate(482 264) rotate(0)" fill="#102e44"/>
+<polyline points="380,499 432,499 432,307 482,307" fill="none" stroke="#102e44" stroke-width="3" stroke-linejoin="round"/>
+<path d="M0 0l-14-7v14Z" transform="translate(482 307) rotate(0)" fill="#102e44"/>
+<polyline points="796,266 898,266" fill="none" stroke="#102e44" stroke-width="3" stroke-linejoin="round"/>
+<path d="M0 0l-14-7v14Z" transform="translate(898 266) rotate(0)" fill="#102e44"/>
+<polyline points="900,302 798,302" fill="none" stroke="#2359b3" stroke-width="3" stroke-linejoin="round"/>
+<path d="M0 0l-14-7v14Z" transform="translate(798 302) rotate(180)" fill="#2359b3"/>
+<polyline points="640,335 640,445" fill="none" stroke="#984409" stroke-width="3" stroke-linejoin="round"/>
+<path d="M0 0l-14-7v14Z" transform="translate(640 445) rotate(90)" fill="#984409"/>
+<text x="660" y="397" font-size="18" font-weight="600" fill="#984409" text-anchor="start" letter-spacing="0">Check each call</text>
+<polyline points="796,499 898,499" fill="none" stroke="#984409" stroke-width="3" stroke-linejoin="round"/>
+<path d="M0 0l-14-7v14Z" transform="translate(898 499) rotate(0)" fill="#984409"/>
+<rect x="0" y="632" width="1280" height="88" rx="0" fill="#102e44" stroke="none" stroke-width="2"/>
+<rect x="50" y="659" width="5" height="34" rx="2" fill="#75e1bc" stroke="none" stroke-width="2"/>
+<text x="76" y="684" font-size="22" font-weight="600" fill="#ffffff" text-anchor="start" letter-spacing="0">The soul sets the style. A skill explains the method. Only the broker can authorise a tool call.</text>
+</svg>
