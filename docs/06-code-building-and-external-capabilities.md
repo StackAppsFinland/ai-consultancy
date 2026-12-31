@@ -6,7 +6,20 @@ A private assistant can help create software for external customers without beco
 |---|---|---|
 | Internal development | Operations dashboard, report generator, migration or test suite | Nothing. Code and builds stay internal. |
 | External deliverable | Customer website, SDK, mobile app, proposal or documentation | Only an approved artifact for a named recipient, if policy permits. |
-| Public AI service | Product support assistant | A separate deployment receives a reviewed public knowledge pack. Public users never query the private model. |
+| Customer support service | Public product guidance and signed-in order status | The support model uses published material. The customer portal independently checks ownership before showing account data. Neither uses the staff model. |
+
+## Trace a reported fix to production
+
+![Link a Jira issue and Confluence decision to a GitHub or Bitbucket change, its tested revision and a separate deployment record.](diagrams/13-engineering-evidence.svg)
+
+When support asks **"Has the export bug been fixed for our customers?"**, start with the affected product version and symptom. The [engineering connectors](15-knowledge-sources-and-connectors.md#connector-coverage-and-limits) let staff trace the answer without knowing which developer made the change.
+
+1. Find the Jira issue and relevant Confluence wiki revision. Quote the expected behaviour and identify the affected release.
+2. Follow the linked GitHub or Bitbucket pull request. Confirm the repository, target branch and resulting commit, including squash or rebase changes.
+3. Match the actual revision tested by GitHub Actions or Bitbucket Pipelines to the released artifact. Check test reports and skipped jobs, not just workflow colour.
+4. Verify the artifact, target environment, deployment outcome and later rollbacks. A good answer when only the build is known is: *"The change was merged and the relevant tests passed. I cannot confirm a production deployment."* Cite the evidence the employee may open.
+
+The lookup has no permission to dispatch, retry or approve a workflow. A proposed code change follows the separate process below. A customer-facing answer uses published information, never the internal evidence trail.
 
 ## First pilot: add a CSV export to an internal dashboard
 
@@ -38,6 +51,8 @@ A local tool broker, optionally using Model Context Protocol (MCP), can expose s
 - Bind approval to the exact artifact digest, destination, reviewer and date. Recheck the digest at receipt; changes require fresh approval. Keep external publishing credentials in the delivery system. No direct push from a private runner. For a physical air gap, prohibit release unless an offline transfer is specifically authorized.
 - Record what shipped, who can withdraw it and how recipients will be notified. Withdrawal cannot guarantee that earlier copies disappear.
 
-## If the product itself needs AI
+## Customer-facing support
 
-Use separate compute, identity, keys, logs, indexes and storage in the delivery zone. Publish only reviewed public sources. Do not reuse private adapters, caches, chats, internal tools or a route to the corporate network. Apply separate limits, moderation, monitoring and a shutdown procedure. Customer-specific account information requires its own authenticated design and approval; it is outside this public-document pilot.
+Use separate compute, identity, keys, logs, indexes and storage in the delivery zone. Publish only reviewed public sources. Do not reuse private adapters, caches, chats, internal tools or a route to the corporate network. Apply separate limits, moderation, monitoring and a shutdown procedure.
+
+The [support chatbot design](17-customer-support.md) combines public guidance with a separately authorised, read-only account view. Customers can see their own status after signing in without giving the external LLM access to the customer database.

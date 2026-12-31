@@ -19,7 +19,7 @@ Two departments can use the same local model without getting the same assistant.
 
 ## A starting catalogue for a Finnish client
 
-These are example roles, not preinstalled agents. Start with a single role and one skill, then add others only when their results can be evaluated.
+These are example roles, not preinstalled agents or a requirement to run six models. Start with a single role and one skill, then add others only when their results can be evaluated. For customers, the [Pluribus design](17-customer-support.md) combines several support skills in a single assistant outside the staff environment.
 
 | Agent and working style | Skills to create | Permitted evidence and tools | Explicit stop |
 |---|---|---|---|
@@ -29,6 +29,12 @@ These are example roles, not preinstalled agents. Start with a single role and o
 | **Kajo - finance analyst.** States units, dates and uncertainty. | Reconcile totals, compare a budget with a StatFin series | Approved reporting views, local statistical extracts and deterministic calculations | No transactions, credit decisions or inference of missing balances. |
 | **Säde - policy librarian.** Separates company rules from external guidance. | Check effective dates, compare Finnish and Swedish editions | Published internal policies, local Finlex and EUR-Lex references | Escalate conflicts. Do not give binding legal advice or inspect individual HR cases. |
 | **Tuuli - proposal writer.** Uses approved house style and flags assumptions. | Build a tender checklist, draft a response, list missing evidence | Current client workspace, cleared examples, approved product catalogue | No other client's files, unsupported claims or automatic sending. |
+
+### Shared skill: trace a release
+
+Aino and Sisu can both use a [read-only release check](06-code-building-and-external-capabilities.md#trace-a-reported-fix-to-production) without receiving identical evidence. Match a symptom to a Jira issue and Confluence wiki decision, follow the GitHub or Bitbucket pull request, then compare GitHub Actions or Bitbucket Pipelines results with deployment history. Sisu may see engineering details where authorised; Aino may see only a published release note. If evidence is missing, report what is known without disclosing hidden records.
+
+The [external support chatbot](17-customer-support.md) is a different deployment, not a public login to Aino. It can explain the published fix, offer troubleshooting and display the signed-in customer's own case status through the portal. It cannot use the internal release-check skill.
 
 ## From an expert's method to a skill
 

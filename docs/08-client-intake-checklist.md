@@ -106,6 +106,8 @@ For software teams and external delivery:
 
 - [ ] **Primary Languages & Frameworks:** _(TypeScript, Python, Java, C#, Rust, Go, Swift, SQL, Terraform, etc.)_
 - [ ] **Current Git & CI Platform:** _(GitLab self-hosted / GitHub Enterprise / Bitbucket / Gitea / Cloud GitHub)_
+- [ ] **Engineering search:** Which Jira projects, Confluence wiki spaces, GitHub or Bitbucket repositories and pull requests may each team search? Which require approved exports? ___
+- [ ] **Release evidence:** GitHub Actions, Bitbucket Pipelines or other CI; how do we match the tested revision to an artifact, environment and current deployment? ___
 - [ ] **IDEs Used by Developers:** _(VS Code / JetBrains / Xcode / Neovim / Cursor-style workflows)_
 - [ ] **Desired Developer Capabilities:**
   - [ ] Fast local FIM autocomplete
@@ -116,7 +118,9 @@ For software teams and external delivery:
 - [ ] **External Creation & Delivery Needs:**
   - [ ] Will teams ship external websites, SaaS products, mobile apps, or client deliverables built with this LLM?
   - [ ] Who can approve an export, which artifact types and destinations are allowed, and what evidence is required?
-  - [ ] Need a separate **DMZ External Customer-Facing AI Tier** (e.g., public docs/support bot)?
+  - [ ] [Customer support chatbot](17-customer-support.md): approved public articles, languages, support model location and human escalation route: ___
+  - [ ] Signed-in self-service: existing portal, identity provider, customer-facing API, permitted account fields and owner of access decisions: ___
+  - [ ] Which questions currently require several teams? Baseline correct resolutions, transfers, repeat contacts and time per case: ___
 
 ---
 

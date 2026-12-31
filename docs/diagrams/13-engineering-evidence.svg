@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="title desc" font-family="Avenir Next, DejaVu Sans, sans-serif">
+  <title id="title">Did the fix reach production?</title>
+  <desc id="desc">Trace a Jira issue and Confluence wiki decision to either a GitHub pull request and Actions run or a Bitbucket pull request and Pipelines run. Match the tested commit and artifact with an independent deployment record. The assistant reads evidence; it cannot trigger builds or deployments.</desc>
+  <defs>
+    <style>
+      text { fill:#102e44; font-size:19px; font-weight:500 }
+      .cap { font-size:16px; font-weight:700; letter-spacing:1.6px }
+      .title { font-size:23px; font-weight:700 }
+      .body { fill:#3b586d; font-size:18px }
+      .teal { fill:#007367 } .blue { fill:#2359b3 } .amber { fill:#984409 }
+      .box { fill:#fff; stroke-width:2 }
+      .flow { fill:none; stroke:#102e44; stroke-width:3; stroke-linejoin:round; marker-end:url(#tip) }
+    </style>
+    <marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path fill="#102e44" d="M0 0 10 5 0 10Z"/></marker>
+  </defs>
+  <rect width="1280" height="720" fill="#fafbf8"/>
+  <path d="M53 54V43M73 54V29" stroke="#007367" stroke-width="7"/>
+  <path d="M63 54V36" stroke="#2359b3" stroke-width="7"/>
+  <text x="94" y="51" class="cap">AI CONSULTANCY   /   FINLAND + EU</text>
+  <text x="1120" y="51" class="cap teal" text-anchor="end">ENGINEERING   /   READ ONLY</text>
+  <text x="1230" y="52" text-anchor="end" style="font-size:20px;font-weight:700">13 / 14</text>
+  <text x="48" y="115" style="font-size:46px;font-weight:700">Did the fix reach production?</text>
+  <path d="M50 140H1230" stroke="#ccd9dc" stroke-width="2"/>
+  <g id="intent">
+    <rect x="50" y="169" width="260" height="367" rx="18" fill="#def2eb" stroke="#8bcabc" stroke-width="2"/>
+    <text x="70" y="203" class="cap teal">01 / INTENT</text>
+    <rect x="68" y="226" width="224" height="113" rx="11" class="box" stroke="#8bcabc"/>
+    <text x="84" y="262" class="title">Jira</text>
+    <text x="84" y="294" class="body">Issue key</text>
+    <text x="84" y="319" class="body">Acceptance criteria</text>
+    <rect x="68" y="395" width="224" height="113" rx="11" class="box" stroke="#8bcabc"/>
+    <text x="84" y="431" class="title">Confluence</text>
+    <text x="84" y="463" class="body">Wiki page revision</text>
+    <text x="84" y="488" class="body">Design decision</text>
+    <path d="M180 339v56" stroke="#007367" stroke-width="3" stroke-dasharray="6 6"/>
+  </g>
+  <g id="alternatives">
+    <rect x="355" y="169" width="580" height="367" rx="18" fill="#e5edfd" stroke="#a3bded" stroke-width="2"/>
+    <text x="375" y="203" class="cap blue">02 / REPOSITORY</text>
+    <text x="648" y="203" class="cap blue">03 / BUILD AND TEST</text>
+    <g class="box" stroke="#a3bded">
+      <rect x="373" y="226" width="220" height="113" rx="11"/>
+      <rect x="645" y="226" width="272" height="113" rx="11"/>
+      <rect x="373" y="395" width="220" height="113" rx="11"/>
+      <rect x="645" y="395" width="272" height="113" rx="11"/>
+    </g>
+    <text x="389" y="262" class="title">GitHub</text>
+    <text x="389" y="294" class="body">Pull request</text>
+    <text x="389" y="319" class="body">Merge commit</text>
+    <text x="661" y="262" class="title">GitHub Actions</text>
+    <text x="661" y="294" class="body">Workflow run + attempt</text>
+    <text x="661" y="319" class="body">Tested SHA + results</text>
+    <text x="645" y="374" class="cap blue" text-anchor="middle">OR</text>
+    <text x="389" y="431" class="title">Bitbucket</text>
+    <text x="389" y="463" class="body">Pull request</text>
+    <text x="389" y="488" class="body">Merge commit</text>
+    <text x="661" y="431" class="title" style="font-size:21px">Bitbucket Pipelines</text>
+    <text x="661" y="463" class="body">Pipeline ID + steps</text>
+    <text x="661" y="488" class="body">Tested SHA + results</text>
+  </g>
+  <g id="deployment">
+    <rect x="980" y="169" width="250" height="367" rx="18" fill="#fff0d8" stroke="#eab879" stroke-width="2"/>
+    <text x="1000" y="203" class="cap amber">04 / RELEASE</text>
+    <rect x="998" y="226" width="214" height="282" rx="11" class="box" stroke="#eab879"/>
+    <text x="1014" y="262" class="title">Deployment</text>
+    <text x="1014" y="298" class="body">Artifact digest</text>
+    <text x="1014" y="328" class="body">Environment</text>
+    <text x="1014" y="358" class="body">Status + time</text>
+    <path d="M1014 380h180" stroke="#eab879" stroke-width="2"/>
+    <text x="1014" y="419" class="cap amber">CHECK FOR</text>
+    <text x="1014" y="453" class="body">Later releases</text>
+    <text x="1014" y="482" class="body">or rollback</text>
+  </g>
+  <g class="flow">
+    <path d="M293 283h78"/><path d="M332 283v169h39"/>
+    <path d="M594 283h49"/><path d="M594 452h49"/>
+    <path d="M918 283h78"/><path d="M918 452h78"/>
+  </g>
+  <text x="640" y="586" text-anchor="middle" style="font-size:21px;font-weight:600">Arrows link evidence, not actions. Onyx can report a run but cannot start, retry or deploy it here.</text>
+  <rect y="632" width="1280" height="88" fill="#102e44"/>
+  <rect x="50" y="659" width="5" height="34" rx="2" fill="#75e1bc"/>
+  <text x="76" y="684" style="font-size:22px;fill:#fff;font-weight:600">A passing build is not proof of deployment. Without a matching release record, report it as unconfirmed.</text>
+</svg>

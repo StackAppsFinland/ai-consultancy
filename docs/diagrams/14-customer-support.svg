@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="title desc" font-family="Avenir Next, DejaVu Sans, sans-serif">
+  <title id="title">Pluribus: one chat, several support skills</title>
+  <desc id="desc">A dedicated support model answers public questions from approved articles. For personal information, the customer signs into the portal. A separate read-only service checks ownership on every request and displays permitted fields in a private card outside the model. Neither path reaches employee Onyx.</desc>
+  <defs>
+    <style>
+      text { fill:#102e44; font-size:19px; font-weight:500 }
+      .cap { font-size:16px; font-weight:700; letter-spacing:1.6px }
+      .title { font-size:23px; font-weight:700 }
+      .body { fill:#3b586d; font-size:18px }
+      .teal { fill:#007367 } .blue { fill:#2359b3 } .amber { fill:#984409 }
+      .flow { fill:none; stroke:#102e44; stroke-width:3; stroke-linejoin:round; marker-end:url(#tip) }
+    </style>
+    <marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path fill="#102e44" d="M0 0 10 5 0 10Z"/></marker>
+  </defs>
+  <rect width="1280" height="720" fill="#fafbf8"/>
+  <path d="M53 54V43M73 54V29" stroke="#007367" stroke-width="7"/>
+  <path d="M63 54V36" stroke="#2359b3" stroke-width="7"/>
+  <text x="94" y="51" class="cap">AI CONSULTANCY   /   FINLAND + EU</text>
+  <text x="1120" y="51" class="cap teal" text-anchor="end">PUBLIC SUPPORT   /   SEPARATE ZONE</text>
+  <text x="1230" y="52" text-anchor="end" style="font-size:20px;font-weight:700">14 / 14</text>
+  <text x="48" y="115" style="font-size:46px;font-weight:700">Pluribus: one chat, several support skills</text>
+  <path d="M50 140H1230" stroke="#ccd9dc" stroke-width="2"/>
+  <g id="visitor">
+    <rect x="50" y="170" width="295" height="432" rx="18" fill="#e7edf2" stroke="#aec3d3" stroke-width="2"/>
+    <text x="70" y="204" class="cap">CUSTOMER WEBSITE</text>
+    <g fill="#fff" stroke="#aec3d3" stroke-width="2">
+      <rect x="68" y="234" width="259" height="122" rx="11"/>
+      <rect x="68" y="438" width="259" height="122" rx="11"/>
+    </g>
+    <text x="87" y="272" class="title">Public question</text>
+    <text x="87" y="306" class="body">How do returns work?</text>
+    <text x="87" y="333" class="body">Finnish, Swedish, English</text>
+    <text x="87" y="476" class="title">Account question</text>
+    <text x="87" y="510" class="body">Where is my refund?</text>
+    <text x="87" y="537" class="body">Sign in via the portal</text>
+  </g>
+  <g id="public-service">
+    <rect x="408" y="170" width="822" height="432" rx="18" fill="#e5edfd" stroke="#a3bded" stroke-width="2"/>
+    <text x="430" y="204" class="cap blue">SKILLS   /   PRODUCTS   +   DELIVERY   +   RETURNS   +   BILLING</text>
+    <g fill="#fff" stroke="#a3bded" stroke-width="2">
+      <rect x="430" y="234" width="325" height="122" rx="11"/>
+      <rect x="430" y="438" width="325" height="122" rx="11"/>
+      <rect x="880" y="234" width="328" height="122" rx="11"/>
+    </g>
+    <rect x="880" y="438" width="328" height="122" rx="11" fill="#102e44"/>
+    <text x="452" y="272" class="title">Public help search</text>
+    <text x="452" y="306" class="body">FAQs, terms and manuals</text>
+    <text x="452" y="333" class="body">Match market and version</text>
+    <text x="902" y="272" class="title">One support LLM</text>
+    <text x="902" y="306" class="body">Explain, cite and guide</text>
+    <text x="902" y="333" class="body">Offer a human when needed</text>
+    <text x="902" y="476" class="title" style="fill:#fff">Private card in chat</text>
+    <text x="902" y="510" style="fill:#cae1ee">Own status + next step</text>
+    <text x="902" y="537" style="fill:#cae1ee">Not sent to the model</text>
+    <text x="452" y="476" class="title">Read-only account API</text>
+    <text x="452" y="510" class="body">Verify session and ownership</text>
+    <text x="452" y="537" class="body">Return allowed fields only</text>
+    <g class="flow">
+      <path d="M328 295h100"/><path d="M756 295h122"/>
+      <path d="M328 499h100"/><path d="M756 499h122"/>
+    </g>
+    <text x="819" y="404" text-anchor="middle" class="cap blue">ONE CHAT WINDOW   /   TWO SEPARATE DATA PATHS</text>
+  </g>
+  <rect y="632" width="1280" height="88" fill="#102e44"/>
+  <rect x="50" y="659" width="5" height="34" rx="2" fill="#75e1bc"/>
+  <text x="76" y="684" style="font-size:22px;fill:#fff;font-weight:600">Sign-in unlocks only the customer's own records. No staff Onyx, Jira, private wikis or build tools.</text>
+</svg>

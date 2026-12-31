@@ -4,17 +4,19 @@
 
 [Open the editable map at full size](diagrams/onyx-internal-llm.svg) or [print the single-page A3 PDF](diagrams/onyx-internal-llm.pdf).
 
-![Company staff use Onyx to combine indexed sources and authorised live results with a local model. The only outside input shown is a reviewed import.](diagrams/onyx-internal-llm.svg)
+![Staff use Onyx with engineering and business evidence. A separate support service handles public help and signed-in account cards outside the private network.](diagrams/onyx-internal-llm.svg)
 
 Read the top row from left to right. The centre shows the conversation between Onyx and the internal model. Follow **A** upwards for documents and **B** upwards for operational results. The arrows on those branches show evidence returning to Onyx, not every request or network connection. The [implementation notes](15-knowledge-sources-and-connectors.md#self-hosted-onyx-with-an-internal-llm) distinguish Onyx components from optional client integrations.
 
 ## Detail diagrams
 
-[Open the 12-slide PDF](diagrams/deployment-setups.pdf) for a client discussion. Each heading below links to a standalone, editable SVG. The diagrams show where work happens and which information crosses a boundary, not a complete firewall configuration or a hardware quotation.
+[Open the 14-slide PDF](diagrams/deployment-setups.pdf) for a client discussion. Each heading below links to a standalone, editable SVG. The diagrams show where work happens and which information crosses a boundary, not a complete firewall configuration or a hardware quotation.
 
 **Choose a starting point.** For one user, start with 01. For a shared office, use 02. Compare 03 and 04 if demand justifies dedicated workers. Apply 05 or 06 according to the data policy, then use 07 for external delivery and 08 for personal data. These are design choices, not successive levels of security.
 
 **Then show what the system knows and does.** Slides 09 and 10 apply to every hardware choice. Use 11 to explain how a client builds its own agents and 12 to walk through a Finnish service request.
+
+**Compare staff and customer access.** Slide 13 follows internal engineering records through to release. Slide 14 shows how a customer can get public guidance and see their own account information without access to that internal trail.
 
 ## [01 - Single workstation](diagrams/01-workstation.svg)
 
@@ -66,7 +68,7 @@ Read the top row from left to right. The centre shows the conversation between O
 
 ## [09 - Company and external knowledge](diagrams/09-knowledge-intake.svg)
 
-![Internal connectors preserve source permissions. Outside publications are reviewed and imported into a separate local collection.](diagrams/09-knowledge-intake.svg)
+![Jira, Confluence, GitHub and Bitbucket feed document search. Actions and Pipelines provide separate build evidence. Outside publications are imported as reviewed copies.](diagrams/09-knowledge-intake.svg)
 
 **Ask the source owners:** who can read this material, who approves imports, and how soon must withdrawn or obsolete records disappear? [Source and connector choices](15-knowledge-sources-and-connectors.md)
 
@@ -87,6 +89,18 @@ Read the top row from left to right. The centre shows the conversation between O
 ![The technician asks about a part. Aino finds a conflict and an unavailable inventory service, then prepares a draft for review.](diagrams/12-parts-workflow.svg)
 
 **Rehearse a failure:** read the top row left to right and the bottom row right to left. Ask the technician whether the draft clearly separates a compatibility conflict from unknown stock. [Finnish agent example](16-in-house-agents.md)
+
+## [13 - Did the fix reach production?](diagrams/13-engineering-evidence.svg)
+
+![Jira and Confluence link to GitHub Actions or Bitbucket Pipelines via a pull request. A deployment record is needed to confirm a release.](diagrams/13-engineering-evidence.svg)
+
+**Ask engineering and support:** can an employee start with a symptom and find the deployed version without asking several teams? [Trace an issue to production](06-code-building-and-external-capabilities.md#trace-a-reported-fix-to-production).
+
+## [14 - Pluribus support and account access](diagrams/14-customer-support.svg)
+
+![The support LLM handles public questions. A signed-in customer can see their own data in private cards from a separate account API.](diagrams/14-customer-support.svg)
+
+**Ask the customer service lead:** which questions can the public handbook answer, which require a verified account, and which need a person? Start with one assistant, then [decide whether any specialist needs to be a separate agent](17-customer-support.md#one-assistant-or-a-team-of-agents).
 
 ## Reuse in a proposal
 

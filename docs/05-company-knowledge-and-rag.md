@@ -62,6 +62,8 @@ Most DIY RAG prototypes fail in production for five predictable reasons:
 
 ## 3. Connector & Data Source Strategy
 
+An employee should be able to start with a symptom, not a list of systems to search. Use the company glossary to match Finnish product names to English terms in **Jira and the Confluence wiki**. Follow verified issue and pull request links into **GitHub or Bitbucket**, then check **GitHub Actions or Bitbucket Pipelines** and the deployment record. Recheck permissions at every step. Report gaps rather than inferring that similar text refers to the same fix. See [staff questions and connector limits](15-knowledge-sources-and-connectors.md#what-staff-can-find-across-systems).
+
 Prioritize curated sources. The waves are examples, not a schedule. All named cloud services require approved local exports in an isolated deployment. Apply the [isolation and permission rules](03-security-and-network-architecture.md) to every source, including the glossary, graph, parent sections and citations. Record consent and retention rules before transcribing meetings.
 
 | Priority | Source Category | Examples | Key Ingestion Notes |

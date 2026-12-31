@@ -1,42 +1,67 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="title desc" font-family="Avenir Next, DejaVu Sans, sans-serif">
-<title id="title">Two paths into the local knowledge base</title>
-<desc id="desc">Company documents arrive through permission-aware connectors. Approved outside publications are staged separately and imported as dated references, never as agent instructions.</desc>
+<title id="title">What the internal assistant can look up</title>
+<desc id="desc">Onyx searches approved Jira issues, Confluence wiki pages and pull requests. A separate read-only tool checks GitHub Actions and Bitbucket Pipelines results. External publications arrive as reviewed snapshots.</desc>
 <rect x="0" y="0" width="1280" height="720" rx="0" fill="#fafbf8" stroke="none" stroke-width="2"/>
 <rect x="50" y="43" width="7" height="11" rx="1" fill="#007367" stroke="none" stroke-width="2"/>
 <rect x="60" y="36" width="7" height="18" rx="1" fill="#2359b3" stroke="none" stroke-width="2"/>
 <rect x="70" y="29" width="7" height="25" rx="1" fill="#007367" stroke="none" stroke-width="2"/>
 <text x="94" y="51" font-size="16" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="1.6">AI CONSULTANCY   /   FINLAND + EU</text>
 <text x="1120" y="51" font-size="16" font-weight="700" fill="#007367" text-anchor="end" letter-spacing="1.6">KNOWLEDGE   /   SOURCES</text>
-<text x="1230" y="52" font-size="20" font-weight="700" fill="#102e44" text-anchor="end" letter-spacing="0">09 / 12</text>
-<text x="48" y="115" font-size="46" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">Two paths into the local knowledge base</text>
+<text x="1230" y="52" font-size="20" font-weight="700" fill="#102e44" text-anchor="end" letter-spacing="0">09 / 14</text>
+<text x="48" y="115" font-size="46" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">What the internal assistant can look up</text>
 <rect x="50" y="139" width="1180" height="2" rx="0" fill="#ccd9dc" stroke="none" stroke-width="2"/>
-<rect x="50" y="168" width="1180" height="184" rx="18" fill="#def2eb" stroke="#8bcabc" stroke-width="2"/>
-<text x="72" y="201" font-size="16" font-weight="700" fill="#007367" text-anchor="start" letter-spacing="1.6">INTERNAL SOURCES   /   CONTROLLED BY THE COMPANY</text>
+<g transform="translate(0 -56)">
+<rect x="50" y="212" width="1180" height="131" rx="16" fill="#def2eb" stroke="#8bcabc" stroke-width="2"/>
 <g>
 <rect x="73" y="222" width="334" height="104" rx="11" fill="#ffffff" stroke="#8bcabc" stroke-width="2"/>
 <path transform="translate(88 255) scale(0.95)" d="M9 4h15l8 8v24H9zM24 4v9h8M15 19h11m-11 6h11m-11 6h7" fill="none" stroke="#007367" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="139" y="269" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">Company records</text>
-<text x="139" y="298" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Wiki, Git, shared files</text>
+<text x="139" y="269" font-size="21" font-weight="700" fill="#102e44">Jira + Confluence wiki</text>
+<text x="139" y="298" font-size="18" font-weight="500" fill="#3b586d">GitHub / Bitbucket PRs</text>
 </g>
 <g>
 <rect x="473" y="222" width="334" height="104" rx="11" fill="#ffffff" stroke="#8bcabc" stroke-width="2"/>
 <path transform="translate(488 255) scale(0.95)" d="M20 3L5 9v9q0 12 15 19 15-7 15-19V9zM13 19l5 5 10-11" fill="none" stroke="#007367" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="539" y="269" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">Local connectors</text>
+<text x="539" y="269" font-size="22" font-weight="700" fill="#102e44">Connectors / exports</text>
 <text x="539" y="298" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Rights + revisions</text>
 </g>
 <g>
 <rect x="873" y="222" width="334" height="104" rx="11" fill="#ffffff" stroke="#8bcabc" stroke-width="2"/>
 <path transform="translate(888 255) scale(0.95)" d="M5 10a15 6 0 1 0 30 0 15 6 0 1 0-30 0M5 10v20a15 6 0 0 0 30 0V10M5 20a15 6 0 0 0 30 0" fill="none" stroke="#007367" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="939" y="269" font-size="23" font-weight="700" fill="#102e44" text-anchor="start" letter-spacing="0">Company index</text>
-<text x="939" y="298" font-size="19" font-weight="500" fill="#3b586d" text-anchor="start" letter-spacing="0">Approved procedures</text>
+<text x="939" y="269" font-size="23" font-weight="700" fill="#102e44">Onyx search</text>
+<text x="939" y="298" font-size="19" font-weight="500" fill="#3b586d">Permitted records only</text>
 </g>
 <polyline points="407,274 471,274" fill="none" stroke="#102e44" stroke-width="3" stroke-linejoin="round"/>
 <path d="M0 0l-14-7v14Z" transform="translate(471 274) rotate(0)" fill="#102e44"/>
 <polyline points="807,274 871,274" fill="none" stroke="#102e44" stroke-width="3" stroke-linejoin="round"/>
 <path d="M0 0l-14-7v14Z" transform="translate(871 274) rotate(0)" fill="#102e44"/>
-<text x="640" y="390" font-size="21" font-weight="600" fill="#102e44" text-anchor="middle" letter-spacing="0">Keep source, revision, access rules and expiry with each record.</text>
-<rect x="50" y="415" width="1180" height="184" rx="18" fill="#e5edfd" stroke="#a3bded" stroke-width="2"/>
-<text x="72" y="448" font-size="16" font-weight="700" fill="#2359b3" text-anchor="start" letter-spacing="1.6">EXTERNAL SOURCES   /   REVIEWED IMPORT</text>
+</g>
+<g id="pipeline-evidence">
+  <rect x="50" y="309" width="1180" height="131" rx="16" fill="#e5edfd" stroke="#a3bded" stroke-width="2"/>
+  <g fill="#fff" stroke="#a3bded" stroke-width="2">
+    <rect x="73" y="322" width="334" height="104" rx="11"/>
+    <rect x="473" y="322" width="334" height="104" rx="11"/>
+    <rect x="873" y="322" width="334" height="104" rx="11"/>
+  </g>
+  <g fill="none" stroke="#2359b3" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M92 363h12l11 11-11 11H92l11-11zM120 363l11 11-11 11"/>
+    <path d="M491 361h32v26h-32zM498 369l5 5-5 5m11 0h7"/>
+    <path d="M891 360h30v28h-30zM897 373l6 6 12-13"/>
+    <path d="M407 374h60m340 0h60"/>
+  </g>
+  <path d="M471 374l-14-7v14zM871 374l-14-7v14z" fill="#2359b3"/>
+  <g font-size="21" font-weight="700" fill="#102e44">
+    <text x="139" y="369">GitHub Actions</text>
+    <text x="539" y="369">Read-only CI tool</text>
+    <text x="939" y="369">Build evidence</text>
+  </g>
+  <g font-size="19" font-weight="500" fill="#3b586d">
+    <text x="139" y="398">Bitbucket Pipelines</text>
+    <text x="539" y="398">Local API or snapshot</text>
+    <text x="939" y="398">Commit, run, tests</text>
+  </g>
+</g>
+<g transform="translate(0 6)">
+<rect x="50" y="456" width="1180" height="131" rx="16" fill="#fff0d8" stroke="#eab879" stroke-width="2"/>
 <g>
 <rect x="73" y="469" width="334" height="104" rx="11" fill="#ffffff" stroke="#a3bded" stroke-width="2"/>
 <path transform="translate(88 502) scale(0.95)" d="M12 31h16a9 9 0 0 0 1-18A11 11 0 0 0 8 16a8 8 0 0 0 4 15Z" fill="none" stroke="#2359b3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -59,7 +84,8 @@
 <path d="M0 0l-14-7v14Z" transform="translate(471 521) rotate(0)" fill="#102e44"/>
 <polyline points="807,521 871,521" fill="none" stroke="#984409" stroke-width="3" stroke-linejoin="round" stroke-dasharray="8 8"/>
 <path d="M0 0l-14-7v14Z" transform="translate(871 521) rotate(0)" fill="#984409"/>
+</g>
 <rect x="0" y="632" width="1280" height="88" rx="0" fill="#102e44" stroke="none" stroke-width="2"/>
 <rect x="50" y="659" width="5" height="34" rx="2" fill="#75e1bc" stroke="none" stroke-width="2"/>
-<text x="76" y="684" font-size="22" font-weight="600" fill="#ffffff" text-anchor="start" letter-spacing="0">Private questions stay on site. Across an air gap, the dashed step uses approved media.</text>
+<text x="76" y="684" font-size="22" font-weight="600" fill="#ffffff">No live cloud connections in the private zone. Move approved snapshots across air gaps by media.</text>
 </svg>

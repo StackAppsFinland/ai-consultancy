@@ -2,11 +2,15 @@
 
 Help Finnish companies search their own records and build software without sending private work to a hosted model. Start with one measurable task in Finland, then adapt the service for other EU markets. This is a **planning guide**, not a tested installation, price list or compliance certification.
 
-[Zoom into the Onyx + internal LLM map](docs/diagrams/onyx-internal-llm.svg) · [Print on A3](docs/diagrams/onyx-internal-llm.pdf) · [Browse 12 detail diagrams](docs/14-deployment-diagrams.md) · [Presentation PDF](docs/diagrams/deployment-setups.pdf)
+[Zoom into the Onyx + internal LLM map](docs/diagrams/onyx-internal-llm.svg) · [Print on A3](docs/diagrams/onyx-internal-llm.pdf) · [Browse 14 detail diagrams](docs/14-deployment-diagrams.md) · [Presentation PDF](docs/diagrams/deployment-setups.pdf)
 
 [![Onyx connects staff to an internal language model, access-filtered company documents, approved external references and optional live business tools.](docs/diagrams/onyx-internal-llm.svg)](docs/diagrams/onyx-internal-llm.svg)
 
 In this [example deployment](docs/15-knowledge-sources-and-connectors.md#self-hosted-onyx-with-an-internal-llm), staff ask questions in Onyx. The company's own model drafts answers from permitted evidence. External publications come in as reviewed copies; private questions never need to go to an outside model.
+
+**For employees:** [“Did the fix reach production?”](docs/06-code-building-and-external-capabilities.md#trace-a-reported-fix-to-production) Follow a Jira issue and Confluence wiki decision to GitHub or Bitbucket, check GitHub Actions or Bitbucket Pipelines, then verify the deployment. Staff can start from a symptom without knowing which team, repository or build contains the answer.
+
+**For customers:** [“Where is my refund, and is my subscription still active?”](docs/17-customer-support.md) The proposed **Pluribus** assistant handles both topics in one chat using specialist skills. After sign-in, the portal shows the customer's own verified account details in that conversation. Customers never access staff search.
 
 ## Start in Finland
 
@@ -50,7 +54,7 @@ Start with a task the client can measure: answer a policy question with the righ
 
 - **Knowledge:** search only what the employee can access. Withhold answers if permissions or evidence are missing.
 - **Model:** the [Qwen on Mac trial](docs/04-model-and-inference-stack.md) is one worked example. More replicas help queues, not wrong answers.
-- **Delivery:** only reviewed releases cross the boundary. A public chatbot uses a separate service and public-only corpus.
+- **Delivery:** only reviewed releases cross the staff boundary. Customer support uses a separate model, public help library and optional read-only account service.
 - **Decision:** expand, narrow the use case or stop using the [pilot scorecard](docs/07-delivery-playbook-and-operations.md).
 
 Start with the [discovery worksheet](docs/08-client-intake-checklist.md). Keep completed worksheets, client files, prompts, benchmark traces and credentials in the client's approved storage, not this repository.
@@ -72,6 +76,7 @@ Start with the [discovery worksheet](docs/08-client-intake-checklist.md). Keep c
 | 11 | [Hardware and prices](docs/11-hardware-and-prices.md) | Windows, Apple, Linux, blades and GPU servers; system RAM vs accelerator memory and example budgets. |
 | 12 | [Finland and EU rollout](docs/12-finland-and-eu.md) | Finnish client offer, multilingual pilot, procurement and EU expansion checks. |
 | 13 | [GDPR and data protection](docs/13-gdpr-and-data-protection.md) | Lawful use, consultancy duties, impact assessments, transfers, rights, deletion and incidents. |
-| 14 | [Deployment diagrams](docs/14-deployment-diagrams.md) | One A3 system map, twelve detailed diagrams and a presentation PDF covering infrastructure, knowledge and agents. |
+| 14 | [Deployment diagrams](docs/14-deployment-diagrams.md) | One A3 system map, 14 detail diagrams and a presentation PDF covering infrastructure, agents, engineering and customer support. |
 | 15 | [Knowledge sources and connectors](docs/15-knowledge-sources-and-connectors.md) | Wikis, databases, APIs, outside publications, search platforms and freshness rules. |
 | 16 | [In-house agents](docs/16-in-house-agents.md) | Six departmental roles, a worked soul and skill, Strands integration, permissions and handoffs. |
+| 17 | [Customer support chatbot](docs/17-customer-support.md) | Public answers, signed-in self-service, own-account permissions, human handoffs and resolution measures. |

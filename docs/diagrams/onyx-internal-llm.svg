@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 2520 1782" width="2520" height="1782" role="img" aria-labelledby="title desc">
-  <title id="title">Self-hosted Onyx and the internal company LLM</title>
-  <desc id="desc">Staff sign into Onyx. Onyx combines access-filtered search results with permitted live lookups, sends the question and evidence to the local language model, then returns a cited answer. Company documents and reviewed external copies feed local indexing. Optional Strands workflows and internal systems sit behind a separate tool service. No private question goes to a cloud model.</desc>
+  <title id="title">Self-hosted Onyx, internal engineering evidence and separate customer support</title>
+  <desc id="desc">Staff use Onyx and an internal model to combine Jira, Confluence, GitHub and Bitbucket records with permitted CI results and business data. Cloud sources enter as reviewed copies. A separate chatbot uses a dedicated support model and public articles. A customer portal API independently verifies sign-in and ownership for personal account cards.</desc>
   <defs>
     <style>
       text { font-family: "Avenir Next", "DejaVu Sans", sans-serif; fill: #102e44; font-size: 24px; font-weight: 500 }
@@ -68,7 +68,7 @@
     <path d="M1650 110h65" class="line searchLine"/>
     <text x="1735" y="118" class="tag teal">Indexed</text>
     <path d="M1880 110h65" class="line toolLine"/>
-    <text x="1965" y="118" class="tag blue">Live tools</text>
+    <text x="1965" y="118" class="tag blue">Read tools</text>
     <path d="M2135 110h65" class="line" stroke="#a4490c" stroke-dasharray="9 10" marker-end="url(#goldTip)"/>
     <text x="2220" y="118" class="tag amber">Reviewed import</text>
   </g>
@@ -161,11 +161,12 @@
     <rect x="92" y="1018" width="700" height="303" rx="20" fill="#def2eb" stroke="#92cdbf" stroke-width="2"/>
     <use xlink:href="#docs" x="122" y="1044" stroke="#007367"/>
     <text x="203" y="1058" class="k teal">APPROVED COLLECTIONS</text>
-    <text x="203" y="1102" class="title">Onyx connectors</text>
-    <text x="126" y="1155" class="sub">Internal records</text>
-    <text x="126" y="1191" class="s">Confluence, file shares, Git, approved wiki exports</text>
-    <text x="126" y="1242" class="sub">Imported reference library</text>
-    <text x="126" y="1278" class="s">Separate local copies with owners and expiry dates</text>
+    <text x="203" y="1102" class="title">Connectors + imports</text>
+    <text x="126" y="1150" class="sub">Jira issues + Confluence wiki</text>
+    <text x="126" y="1185" class="s">Requirements, decisions, page revisions and files</text>
+    <text x="126" y="1231" class="sub">GitHub + Bitbucket</text>
+    <text x="126" y="1266" class="s">Pull requests and approved repository documents</text>
+    <text x="126" y="1299" class="tag teal">Cloud sources: reviewed exports only</text>
   </g>
   <g id="hardware">
     <rect class="card" x="898" y="1018" width="724" height="303" rx="20"/>
@@ -180,12 +181,13 @@
   <g id="live-systems">
     <rect x="1728" y="1018" width="700" height="303" rx="20" fill="#e5edfd" stroke="#a3bded" stroke-width="2"/>
     <use xlink:href="#db" x="1760" y="1044" stroke="#2359b3"/>
-    <text x="1840" y="1058" class="k blue">READ AT QUESTION TIME</text>
-    <text x="1840" y="1102" class="title">Business systems</text>
-    <text x="1762" y="1155" class="sub">Views + internal APIs</text>
-    <text x="1762" y="1191" class="s">SQL Server, PostgreSQL, ERP, CRM and tickets</text>
-    <text x="1762" y="1242" class="sub">Existing Elasticsearch, if needed</text>
-    <text x="1762" y="1278" class="s">Custom search tool, not the Onyx document index</text>
+    <text x="1840" y="1058" class="k blue">INTERNAL API OR DATED SNAPSHOT</text>
+    <text x="1840" y="1102" class="title">Business + engineering</text>
+    <text x="1762" y="1150" class="sub">Views + internal APIs</text>
+    <text x="1762" y="1185" class="s">SQL Server, PostgreSQL, ERP, CRM, Elasticsearch</text>
+    <text x="1762" y="1231" class="sub">GitHub Actions / Bitbucket Pipelines</text>
+    <text x="1762" y="1266" class="s">Commit, run, test reports and deployment records</text>
+    <text x="1762" y="1299" class="tag blue">Read status only. No reruns or deployments.</text>
   </g>
   <path d="M442 1490V1326" class="line" stroke="#a4490c" stroke-dasharray="10 12" marker-end="url(#goldTip)"/>
   <text x="475" y="1392" class="tag amber">Approved copies only</text>
@@ -195,15 +197,20 @@
   <g id="outside">
     <rect x="48" y="1490" width="1160" height="244" rx="22" fill="#fff0d8" stroke="#eab879" stroke-width="2"/>
     <text x="86" y="1538" class="k amber">OUTSIDE THE PRIVATE NETWORK   /   SEPARATE STAGING</text>
-    <text x="86" y="1596" class="title">External knowledge, not external inference</text>
-    <text x="86" y="1644">Supplier manuals, software docs, Finlex, EUR-Lex and StatFin</text>
-    <text x="86" y="1691" class="s">Review origin, licence and revision. For an air gap, transfer by approved media.</text>
+    <text x="86" y="1596" class="title">Reviewed external knowledge</text>
+    <text x="86" y="1644">Manuals, Finlex, EUR-Lex, StatFin and scoped cloud exports</text>
+    <text x="86" y="1691" class="s">Check rights and freshness. For an air gap, transfer by approved media.</text>
   </g>
-  <g id="example">
+  <g id="public-support">
     <rect x="1246" y="1490" width="1226" height="244" rx="22" fill="#102e44"/>
-    <text x="1284" y="1538" class="k mint">WORKED EXAMPLE   /   AINO, THE SERVICE ASSISTANT</text>
-    <text x="1284" y="1596" class="title white">Does this part fit, and is it in Tampere?</text>
-    <text x="1284" y="1644" class="ice">A   Compare the company procedure with the supplier bulletin.</text>
-    <text x="1284" y="1691" class="ice">B   Check depot stock. If the lookup fails, report availability as unknown.</text>
+    <text x="1284" y="1538" class="k mint">SEPARATE PUBLIC SERVICE   /   NO ROUTE TO THE PRIVATE NETWORK</text>
+    <text x="1284" y="1595" class="title white">Pluribus: one assistant, multiple support skills</text>
+    <g class="line" stroke="#83edc9">
+      <path d="M1480 1638h90m-12-10 12 10-12 10M1888 1638h90m-12-10 12 10-12 10"/>
+    </g>
+    <text x="1284" y="1646" class="white sub">Website chat</text>
+    <text x="1600" y="1646" class="white sub">Public help index</text>
+    <text x="2006" y="1646" class="white sub">Dedicated support LLM</text>
+    <text x="1284" y="1695" class="ice s">Signed in: the portal API checks ownership and shows private account cards outside the LLM.</text>
   </g>
 </svg>

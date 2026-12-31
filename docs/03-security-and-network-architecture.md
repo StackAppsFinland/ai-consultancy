@@ -35,6 +35,12 @@ Use separate service identities and authenticated encrypted connections. Limit f
 4. Recheck access before serving cached answers, conversation history, downloads and queued work. Invalidate affected sessions, derived data and caches on revocation. Keep private scopes separate. A file already exported cannot be recalled by updating an index.
 5. Treat retrieved text, code and tool results as data, not authority. Limit tools to the current user's scope. Require approval bound to the exact action and destination for writes. Disable remote image loads, external link previews, hosted fallback and unapproved IDE telemetry.
 
+## Customer access is not staff access
+
+Keep the [support chatbot](17-customer-support.md) in the separate delivery zone. Public help comes from reviewed articles, not a filtered view of the staff index. Customers cannot query internal Onyx, Jira, Confluence, GitHub, Bitbucket or pipeline records. Customer sign-in does not change that boundary.
+
+For account questions, use a separately authorised customer portal API. Verify the customer, tenant, record ownership and allowed fields on every read. Display the result outside the language model and clear it at sign-out. A public service must not open a path into an isolated site; if the only source is inside that site, omit live account access.
+
 ## Installation and updates
 
 - Lock the rack and inventory ports, radios, service accounts and recovery media. Use disk encryption, client-held recovery material, supported OS protections, a restricted management path and supervised services. On Macs, plan FileVault unlock and verify recovery after a cold restart.

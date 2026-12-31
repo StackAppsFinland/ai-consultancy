@@ -2,7 +2,7 @@
 
 **The installation should know where to look, not just what to say.** Start by asking a specialist to walk through a difficult decision. Capture the official rule, the exception they check, the external source that can invalidate it and the system that tells them the current situation. Turn that walkthrough into an acceptance case.
 
-![Private documents and reviewed outside publications reach separate local collections. No private query goes to the publisher.](diagrams/09-knowledge-intake.svg)
+![Onyx indexes authorised project records. A separate read-only tool checks CI results. External publications enter as reviewed copies.](diagrams/09-knowledge-intake.svg)
 
 ## Choose the right way to get each fact
 
@@ -10,7 +10,8 @@
 |---|---|---|
 | Confluence Data Center, MediaWiki, BookStack, internal wiki | Use a supported connector or a scoped API adapter. Capture page hierarchy, sections, attachments, changes and removals. | Page ID, space, revision, language, owner and inherited restrictions. A public parent does not make its attachments public. |
 | SharePoint, SMB shares, document management | Import approved libraries and file versions. For cloud-only systems, use the client's authorised staging/export process. | Groups, explicit denials, classification, effective dates and the authoritative version. Test moved and renamed files. |
-| Git, issues, architecture decisions, build records | Pin repository, branch and commit. Link symbols to reviewed decisions and release notes. | Repository and project scope. Distinguish a proposal, merged change and shipped release. Exclude secrets and personal workspaces. |
+| Jira, Confluence wiki, GitHub and Bitbucket | Link project decisions and tickets to reviewed pull requests, repository documents and approved code snapshots. | Keep each source's restrictions. A link to another system is not a grant to read it. |
+| GitHub Actions, Bitbucket Pipelines and release records | Read selected run summaries through an internal tool or import a dated export. | Keep the tested commit, run ID, artifact and deployment environment distinct. Exclude credentials, raw logs and unreviewed artifacts. |
 | Experienced staff and project history | Interview a subject expert about exceptions, failed approaches and terminology. Return the draft to them for approval as a dated wiki decision record. | Who approved it, where it applies, why it changed, who may read it and when to review it. Do not turn a private chat into company policy. |
 | PostgreSQL, SQL Server, MySQL, Oracle or a reporting warehouse | Ask the data owner for a narrow view or stored operation, e.g. `stock_at_depot(part_id, depot_id)`. Bind parameters and use a read-only identity with user-specific row and column controls. | Entity, tenant, site, unit, source timestamp and reporting lag. An inaccessible or missing row is **not** zero stock. |
 | ERP, CRM, ticketing and other REST or GraphQL APIs | Wrap approved operations such as `part_revision(part_id)` or `ticket_status(ticket_id)`. Validate inputs and returned fields. Use delegated permissions or a policy-enforcing broker. | Tenant, purpose, record permissions, pagination, rate limits and observation time. Separate reads from approved writes. |
@@ -18,6 +19,30 @@
 | Finnish and EU reference data | Stage selected [Finlex legislation](https://www.finlex.fi/en/open-data/integration-quick-guide), [EUR-Lex material](https://eur-lex.europa.eu/) or [StatFin tables via PxWeb](https://stat.fi/en/services/statistical-data-services/open-data-and-interfaces/interface-use-of-databases). | Jurisdiction, language, applicable date, table ID, units, reporting period and revisions. A translation or statistical release is not an internal approval. |
 
 These are integration patterns, not a claim that a specific product ships every connector. Confirm the customer's version, hosting arrangement, licence and access semantics before quoting.
+
+## What staff can find across systems
+
+**Give staff one place to ask, not one permission level.** A support specialist may know the customer-facing symptom but not the engineering ticket number. Search permitted wiki pages for the symptom and product version, follow explicit links to the issue, then check the associated change and release. Return a short explanation with links that open under the employee's own identity. Do not reveal the titles, counts or existence of restricted records.
+
+| Employee question | Sources to combine | What a useful answer looks like |
+|---|---|---|
+| Support: "Can I tell the customer this bug is fixed?" | Jira, GitHub or Bitbucket, CI results and production release history | Distinguish proposed, merged, tested and deployed. Provide an approved public release note or say what is still unconfirmed. Never paste internal discussion into a customer reply. |
+| Engineering: "Why do we still support this old format?" | Confluence decision, Jira acceptance criteria, pull request and versioned repository docs | Explain the original constraint and affected versions. Link the decision and any later replacement rather than treating the latest comment as policy. |
+| QA: "Which checks ran on this release?" | GitHub Actions or Bitbucket Pipelines, test reports and artifact manifest | Name the tested commit, run attempt and skipped or failed checks. Flag a different build rather than quoting a green result from another branch. |
+| Sales: "Which plan includes this feature in Finland?" | Approved product wiki, published release notes, price list and permitted CRM view | Give market, edition, effective date and exceptions. A planned Jira item is not a saleable entitlement. |
+| Field service: "Can we supply the replacement today?" | Equipment wiki, supplier bulletin, catalogue API and depot inventory view | Separate compatibility from availability. Show site, units and observation time; do not turn a failed lookup into zero stock. |
+
+### Connector coverage and limits
+
+| Source | Documented route | Where extra work is needed |
+|---|---|---|
+| [Jira](https://docs.onyx.app/admins/connectors/official/jira) | Onyx can index issues in selected projects. Keep the issue key and link to the applicable specification. | Onyx permission sync does not reproduce Jira issue security levels or restricted comment visibility. Exclude affected projects from that sync; use an independently authorised lookup or a reviewed subset instead. |
+| [Confluence wiki](https://docs.onyx.app/admins/connectors/official/confluence) | Scope by space or page. Preserve the page ID, revision, parent restrictions and approved attachments. | Check inherited access, moved pages, attachments and removals with the actual edition. Exclude material whose restrictions cannot be enforced. |
+| [GitHub](https://docs.onyx.app/admins/connectors/official/github) | The documented connector covers issue and pull request titles and descriptions, metadata and supported documentation files. | It does not index source code, commits, diffs, review comments, GitHub wikis or releases. Use a separately authorised repository mirror or API for those where needed. |
+| [Bitbucket](https://docs.onyx.app/admins/connectors/official/bitbucket) | The documented connector indexes Bitbucket Cloud pull requests, not a full repository checkout. | No native source permission sync here. Admit only a verified common audience or exclude it. For Data Center, plan a supported adapter or scoped export rather than assuming the Cloud connector works. |
+| [GitHub Actions](https://docs.github.com/en/rest/actions/workflow-runs) and [Bitbucket Pipelines](https://developer.atlassian.com/cloud/bitbucket/rest/api-group-pipelines/) | A separate read-only adapter can obtain selected run metadata. Resolve the tested revision, attempt, steps and results against the release record. | These are not implicit in PR indexing. A run may test a temporary merge. Never infer production status from a successful job. Jenkins or GitLab CI can supply equivalent evidence through their own adapters. |
+
+These are product capabilities, **not permission to connect the private zone to SaaS**. Use reachable, approved internal services or separately staged exports under the [isolation profile](03-security-and-network-architecture.md). Record source and access timestamps; if a grant expires, block the result. For stale deployment data, state the last verified time rather than claiming current status.
 
 ## Pick one primary retrieval route
 
