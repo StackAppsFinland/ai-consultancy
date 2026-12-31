@@ -2,6 +2,8 @@
 
 Choose the boundary before promising a connector, remote support or a delivery date. Document every permitted flow, including identity, name resolution, time, backups, monitoring, downloads and human transfers. A VLAN is not a physical air gap.
 
+If external inference is under consideration, [assess the cloud service separately](09-cloud-alternatives-and-safety.md). None of these profiles grants permission to send private prompts to a hosted model.
+
 | Profile | Who connects? | Data and maintenance |
 |---|---|---|
 | **A · Physical air gap** | Dedicated terminals, identity, administration and support inside a physically separate network. No routed corporate LAN, VPN, live SaaS, dual-homed hosts or wireless bridge. | Local sources or approved offline imports. Use reviewed media and a transfer register. No exports by default. |

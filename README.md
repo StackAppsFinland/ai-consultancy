@@ -2,12 +2,33 @@
 
 Help a company answer questions from its own records and build software without sending private work to a hosted model. This is a **planning guide**, not a tested installation, price list or compliance certification.
 
+## Why choose an on-site LLM?
+
+**Start with what the company is allowed to disclose.** An engineer can ask about a published standard without revealing much. Asking how to apply it to an unreleased design can expose the invention, even if the engineer never uploads a drawing. The same company can reasonably use different systems for those two questions.
+
+| Reason to run locally | What the company gains | What it must still do |
+|---|---|---|
+| Keep sensitive work in custody | Process source code, customer records or research without sending them to another operator. | Keep search, embeddings, logs, editor extensions, backups and support access inside the approved boundary too. |
+| Meet a contractual or security restriction | Limit processing to named sites, equipment and authorized personnel. | Obtain the required approvals. Ownership of the hardware is not clearance. |
+| Work through an internet or provider outage | Keep an internal service available to a plant, lab or disconnected site. | Test offline sign-in, startup, updates and recovery, and budget for spare capacity. |
+| Control changes and evidence | Pin a model and its sources, validate updates before rollout and decide what to retain. | Staff patching, monitoring, access reviews, rollback and incident response. |
+| Handle sustained demand | Reuse capacity for recurring workloads such as overnight document processing. | Compare [three-year costs](docs/01-sizing-and-hardware.md) per accepted task, including staff time and idle equipment. Local is not always cheaper. |
+
+## When cloud is a better fit
+
+For permitted material, a managed service can offer stronger models, burst capacity and operational support without buying a cluster. A well-managed cloud service may be safer than a neglected server. **An encrypted connection protects the journey; it does not decide who may process the contents.**
+
+See [Cloud alternatives and internet safety](docs/09-cloud-alternatives-and-safety.md) for the differences between consumer chat, enterprise APIs, private cloud and accredited environments, with decisions for military, banking and R&D work.
+
 ## The first client decision
 
-For a 50-person firm considering four 96 GB Mac Studios, **borrow or stage one first**. Give a small team two tasks: answer a policy question with the right citation and propose a tested change to an approved repository. Compare both with the way the team works today. If only one task matters, pilot just that one.
+Start with a task the client can measure: answer a policy question with the right citation or propose a tested change to an approved repository. Compare with the current workflow before buying equipment.
+
+1. [Compare paid, free and open models](docs/10-model-comparison.md) for the task. Screen for permitted use, languages, quality and offline requirements.
+2. [Compare hardware and indicative prices](docs/11-hardware-and-prices.md), from a Windows desktop or Mac to multi-terabyte servers, blades and GPU systems. Test existing capacity first. Choose memory for the model and workload, not the employee count.
 
 - **Knowledge:** search only what the employee can access. Withhold answers if permissions or evidence are missing.
-- **Model:** try [Qwen3.6-35B-A3B locally](docs/04-model-and-inference-stack.md). More replicas help queues, not wrong answers.
+- **Model:** the [Qwen on Mac trial](docs/04-model-and-inference-stack.md) is one worked example. More replicas help queues, not wrong answers.
 - **Delivery:** only reviewed releases cross the boundary. A public chatbot uses a separate service and public-only corpus.
 - **Decision:** expand, narrow the use case or stop using the [pilot scorecard](docs/07-delivery-playbook-and-operations.md).
 
@@ -20,8 +41,11 @@ Start with the [discovery worksheet](docs/08-client-intake-checklist.md). Keep c
 | 01 | [Hardware sizing](docs/01-sizing-and-hardware.md) | Example loads for 25–1,000 employees, a four-Mac layout, GPU alternatives and cost worksheet. |
 | 02 | [Industry playbooks](docs/02-industry-playbooks.md) | First workflows, data boundaries and acceptance checks for seven sectors. |
 | 03 | [Security and network design](docs/03-security-and-network-architecture.md) | Physical air gap vs restricted LAN, identity, revocation, staged updates and evidence for sign-off. |
-| 04 | [Model selection](docs/04-model-and-inference-stack.md) | Qwen3.6 vs Qwen3.5, artifact provenance, memory, runtime and performance tests. |
+| 04 | [Worked model pilot](docs/04-model-and-inference-stack.md) | Qwen3.6 vs Qwen3.5, artifact provenance, memory, runtime and performance tests. |
 | 05 | [Company knowledge](docs/05-company-knowledge-and-rag.md) | Permission-aware search, citations, document updates and when to consider fine-tuning. |
 | 06 | [Coding and external delivery](docs/06-code-building-and-external-capabilities.md) | Isolated builds, offline dependencies, release approval and a separate public assistant. |
 | 07 | [Pilot and operations](docs/07-delivery-playbook-and-operations.md) | Evidence for rollout, training, monitoring, incident response and recovery. |
 | 08 | [Client Discovery & Sizing Intake Checklist](docs/08-client-intake-checklist.md) | Structured client interview worksheet to capture headcount, concurrency, industry compliance, data sources, code-building needs, and infrastructure readiness. |
+| 09 | [Cloud alternatives and internet safety](docs/09-cloud-alternatives-and-safety.md) | What encryption covers, provider terms, sector examples and a cloud approval checklist. |
+| 10 | [Model comparison](docs/10-model-comparison.md) | Hosted, open-weight and open-source choices, licensing, strengths, weaknesses and local specialists. |
+| 11 | [Hardware and prices](docs/11-hardware-and-prices.md) | Windows, Apple, Linux, blades and GPU servers; system RAM vs accelerator memory and example budgets. |

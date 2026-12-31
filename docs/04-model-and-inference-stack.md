@@ -1,4 +1,6 @@
-# 04 — Which model should we put on the first Mac?
+# 04 — Worked pilot: comparing two Qwen models on a Mac
+
+Select the [model family](10-model-comparison.md) and [hardware](11-hardware-and-prices.md) first. This example uses MLX on Apple silicon. On a Windows or Linux machine use a compatible model format and runtime, and repeat the measurements rather than carrying over Mac results.
 
 **Pilot candidate: Qwen3.6-35B-A3B, 4-bit MLX conversion.** Try it on one 96 GB Mac Studio for cited company answers and code changes. Testing one model for both tasks makes it easier to tell whether a specialist is worth another service. No local benchmark or client approval is implied.
 

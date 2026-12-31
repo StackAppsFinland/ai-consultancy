@@ -33,7 +33,14 @@ For each workload, collect aggregate counts and token lengths without saving pro
 
 ## Section 2: Security, Isolation & Compliance Requirements
 
-- [ ] **Required Isolation Profile:**
+Use the [cloud safety guide](09-cloud-alternatives-and-safety.md) to decide separately for each workflow. Record categories and evidence references here, not real customer data or sensitive examples.
+
+- [ ] **Why on-site or cloud?** Which requirement decides it: disclosure limits, offline availability, model capability, staffing or cost? ___
+- [ ] **Permitted route:** On-site / approved cloud / separate local and cloud workflows / no AI pending approval: ___
+- [ ] **Data boundary:** Allowed and prohibited data, including attached context, files, search results, outputs and logs: ___
+- [ ] **If hosted:** Approved service, tenant, features, processing and support locations, subprocessors, training and retention terms, deletion and outage plan: ___
+- [ ] **Approval record:** Named approver, evidence references, remaining risks, stop conditions and review date: ___
+- [ ] **For on-site work, required isolation profile:**
   - [ ] **Tier A:** True physical air-gap (zero internet path, offline airlock updates only)
   - [ ] **Tier B:** Restricted LAN/VPN (no internet route from private services, staged updates)
   - [ ] **Tier C:** Split-Zone (zero-egress internal vault + sanitized external release / optional DMZ tier)
@@ -90,12 +97,15 @@ List each approved source, including the local import path for cloud exports. Pr
 
 - [ ] **Server Room / Closet Available?** _(Dedicated cooled server room vs. quiet office rack cabinet)_
 - [ ] **Available Power Circuits:** _(Standard 120V/230V 15A–20A office circuit vs. 208V/240V 30A datacenter PDU)_
-- [ ] **Noise & Heat Constraints:** _(If placed near desks -> strongly favors Mac Studio cluster over loud 1U/4U GPU servers)_
+- [ ] **Noise, cooling and rack limits:** Approved site, available rack depth, power per rack and cooling capacity: ___
 - [ ] **Internal Network Speed:** _(1GbE / 10GbE / 25GbE+ backbone; managed switch VLAN availability)_
 - [ ] **Existing Backup / NAS Infrastructure:** _(ZFS/Synology/TrueNAS/Veeam available, or include dedicated backup appliance in BOM?)_
 - [ ] **Hardware Preference & Budget Envelope:**
   - [ ] Target CapEx range: ___
-  - [ ] Preference for Apple Silicon Mac Studio cluster / Linux NVIDIA GPU / Hybrid?
+  - [ ] Existing desktops, workstations, rack servers, blade enclosures or accelerator clusters: ___
+  - [ ] Per host: CPU RAM, unified memory if applicable, GPU model/count and memory per device, network and storage: ___
+  - [ ] Supported OS editions, driver versions, licenses, offline requirements and support expiry: ___
+  - [ ] Two [model candidates](10-model-comparison.md) and comparable [hardware quotes](11-hardware-and-prices.md) with date, currency, tax basis and exclusions: ___
   - [ ] Service hours, recovery time, maximum data loss and acceptable degraded mode: ___
   - [ ] Operating budget, support owner, power tariff and current expenses that can actually be retired: ___
 

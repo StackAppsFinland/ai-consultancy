@@ -2,15 +2,17 @@
 
 A 50-person software team can keep more requests in flight than a 1,000-person factory. Start with the [intake worksheet](08-client-intake-checklist.md). Get the busiest interval per workflow, not just seats or daily users.
 
+Use the [model comparison](10-model-comparison.md) to select the workload and the [hardware price guide](11-hardware-and-prices.md) to shortlist platforms. The four-Mac layout below is one example, not a minimum or maximum.
+
 ## From headcount to test load
 
 The example below assumes **one chat request per ten employees per busy minute** and **24 seconds of service per request** with no queue. These are invented inputs for arithmetic, not industry averages or Mac benchmarks. Replace both with observations. Count each model call in an agent loop separately, not one call per developer.
 
 | Employees | Example calls/min | Mean simultaneous calls | What to compare in a pilot |
 |---:|---:|---:|---|
-| 25 | 2.5 | 1 | One Mac and an existing internal services host |
-| 50 | 5 | 2 | One vs two chat replicas; test the four-Mac layout if other workloads compete |
-| 100 | 10 | 4 | Four independent Macs vs a batched GPU server at the same quality target |
+| 25 | 2.5 | 1 | One existing workstation or a small dedicated worker with internal search |
+| 50 | 5 | 2 | One vs two chat replicas; isolate batch jobs if other workloads compete |
+| 100 | 10 | 4 | Independent workers vs a batched GPU server at the same quality target |
 | 250 | 25 | 10 | Separate interactive chat, coding and batch queues; measure each pool |
 | 500 | 50 | 20 | Replicated pools plus redundant gateway and data services |
 | 1,000 | 100 | 40 | Load by department and site, including a lost server and peak overlap |
@@ -21,7 +23,7 @@ Replay the measured arrival pattern, including bursts and long prompts. For each
 
 **Worked procurement rule:** if one replica sustained 6 calls/min at the agreed targets and peak demand were 10 calls/min, two replicas would be the arithmetic minimum (`ceil(10/6)`). Test three if one must be removable. This is an example, not a measured rate. Retest the whole path under load with one replica unavailable; shared search, storage or gateway capacity may dominate.
 
-## Four Mac Studios, 96 GB each
+## Worked example: four Mac Studios, 96 GB each
 
 [Apple's 2025 Mac Studio specifications](https://support.apple.com/en-us/122211) list a 96 GB M3 Ultra, a 256 GB option and a 128 GB option on the higher M4 Max configuration. Check orderability and local pricing. Use 10Gb Ethernet for this layout; independent replicas need no Thunderbolt mesh.
 
