@@ -1,6 +1,6 @@
 # 08 — Client Discovery & Sizing Intake Checklist
 
-Complete this worksheet in client-controlled storage, not in Git. Use it to select a pilot, not to promise capacity.
+**Consultant and IT follow-up.** Start with the [customer questionnaire](18-customer-discovery-questionnaire.md) or [fillable PDF](customer-discovery.pdf). Carry answers forward, verify estimates and ask only the remaining technical questions. Complete this worksheet in client-controlled storage, not in Git. Use it to select a pilot, not to promise capacity.
 
 - [ ] **First task, owner and reviewer:** ___
 - [ ] **Current alternative, monthly volume, time including review, error cost:** ___

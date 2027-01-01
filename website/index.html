@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI discovery questionnaire | Acme Oy</title>
+  <link rel="icon" href="/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" type="module"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap bar">
+      <div class="brand">
+        <img src="/mark.svg" width="37" height="37" alt="">
+        <span>Acme Oy</span><span class="division">AI Consultancy</span>
+      </div>
+      <div class="tools">
+        <button class="plain" id="reset" disabled><svg class="icon"><use href="/icons.svg#reset"/></svg>Reset</button>
+        <button class="outline" id="demo" disabled><svg class="icon"><use href="/icons.svg#flask"/></svg>Load demo</button>
+      </div>
+    </div>
+  </header>
+  <main spellcheck="false">
+    <div class="intro">
+      <svg id="terrain" viewBox="0 0 800 210" preserveAspectRatio="none" aria-hidden="true"></svg>
+      <div class="wrap">
+        <h1>AI discovery questionnaire<span>.</span></h1>
+        <div class="meta">
+          <span><svg class="icon"><use href="/icons.svg#clock"/></svg>About 20 min</span>
+          <span><svg class="icon"><use href="/icons.svg#list"/></svg>24 questions</span>
+          <span><svg class="icon"><use href="/icons.svg#grid"/></svg>4 sections</span>
+        </div>
+      </div>
+    </div>
+    <div class="wrap layout">
+      <aside>
+        <div class="panel steps">
+          <div class="progress">
+            <div class="between"><strong>Your progress</strong><span id="percent">0%</span></div>
+            <progress id="meter" value="0" max="24" aria-label="Questions answered"></progress>
+            <p id="count">0 of 24 questions answered</p>
+          </div>
+          <nav aria-label="Questionnaire sections"></nav>
+        </div>
+        <div class="privacy">
+          <svg class="icon"><use href="/icons.svg#lock"/></svg>
+          <div><strong>Private by design</strong>
+            <p>Answers stay in this tab until you copy them. Refreshing clears the form. Leave out names, secrets and personal records.</p>
+          </div>
+        </div>
+      </aside>
+      <div>
+        <p id="demoNote" hidden>Fictional demo data &middot; Edit any answer or reset to start fresh.</p>
+        <section class="panel sheet" aria-labelledby="heading">
+          <header class="sheetHeading">
+            <div class="stamp"><svg class="icon" aria-hidden="true"><use id="symbol" href="/icons.svg#target"/></svg></div>
+            <h2 tabindex="-1" id="heading">Business goals</h2>
+            <span id="step"></span>
+          </header>
+          <div id="content"><p role="status">Loading questions...</p></div>
+        </section>
+      </div>
+    </div>
+  </main>
+  <div id="notice" role="status"></div>
+  <dialog aria-labelledby="confirmTitle">
+    <h2 id="confirmTitle"></h2>
+    <p id="confirmText"></p>
+    <form method="dialog" class="tools">
+      <button class="outline" value="cancel" autofocus>Cancel</button>
+      <button id="confirmButton" class="primary" value="yes"></button>
+    </form>
+  </dialog>
+</body>
+</html>

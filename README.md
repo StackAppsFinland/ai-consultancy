@@ -57,7 +57,17 @@ Start with a task the client can measure: answer a policy question with the righ
 - **Delivery:** only reviewed releases cross the staff boundary. Customer support uses a separate model, public help library and optional read-only account service.
 - **Decision:** expand, narrow the use case or stop using the [pilot scorecard](docs/07-delivery-playbook-and-operations.md).
 
-Start with the [discovery worksheet](docs/08-client-intake-checklist.md). Keep completed worksheets, client files, prompts, benchmark traces and credentials in the client's approved storage, not this repository.
+**Before the first meeting:** send the [fillable customer discovery questionnaire](docs/customer-discovery.pdf) or use its [editable version](docs/18-customer-discovery-questionnaire.md). Use the answers to [prepare a one-page recommendation](docs/07-delivery-playbook-and-operations.md#run-the-discovery-conversation) and arrange [technical follow-up](docs/08-client-intake-checklist.md) with IT. Keep completed forms and client material in the client's approved storage, not this repository.
+
+## Local discovery demo
+
+Run `python3 website/serve.py` from the repository root with Python 3.10+ and open [the questionnaire](http://127.0.0.1:4173). No packages, accounts or API keys are needed. Use `--port 4174` if the default port is busy.
+
+1. Click **Load demo** for a fictional Finnish parts supplier, or answer the [24 discovery questions](docs/18-customer-discovery-questionnaire.md) yourself. Skip unknowns.
+2. Open **Review & copy**. The editable brief starts with the consultant role and decision criteria from [SOUL.md](SOUL.md), followed by the answers. Review and redact before copying. Rebuilding the brief replaces manual edits.
+3. Choose **Copy to clipboard** and paste into a model approved for that data. Review its suggestions against the [consultancy playbook](docs/07-delivery-playbook-and-operations.md#run-the-discovery-conversation). The website does not call a model, submit responses or save drafts.
+
+Reloading or resetting clears the form, not your clipboard or any copies you made. Use fictional data in shared previews. The server listens on loopback and serves the blank questions, consultant instructions and static assets only; it is not a hosted client portal.
 
 ## Documentation Index
 
@@ -80,3 +90,4 @@ Start with the [discovery worksheet](docs/08-client-intake-checklist.md). Keep c
 | 15 | [Knowledge sources and connectors](docs/15-knowledge-sources-and-connectors.md) | Wikis, databases, APIs, outside publications, search platforms and freshness rules. |
 | 16 | [In-house agents](docs/16-in-house-agents.md) | Six departmental roles, a worked soul and skill, Strands integration, permissions and handoffs. |
 | 17 | [Customer support chatbot](docs/17-customer-support.md) | Public answers, signed-in self-service, own-account permissions, human handoffs and resolution measures. |
+| 18 | [Customer discovery questionnaire](docs/18-customer-discovery-questionnaire.md) | Plain-language pre-meeting questions on priorities, data, users, limits, budget and success. [Fillable A4 PDF](docs/customer-discovery.pdf). |

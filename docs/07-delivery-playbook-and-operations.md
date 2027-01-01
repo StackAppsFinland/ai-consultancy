@@ -2,11 +2,34 @@
 
 Sell a decision before selling hardware. Agree on the deliverable and acceptance criteria at each stage. A recommendation to use ordinary search, improve document quality or keep the existing workflow is a valid outcome.
 
+## Run the discovery conversation
+
+Send the blank [fillable customer questionnaire](customer-discovery.pdf) or use the [editable questions](18-customer-discovery-questionnaire.md) in a meeting. Agree how the answers will be returned, who may read them and when to delete them. Keep responses in approved client storage, outside Git. Do not request production access or sample records at this stage.
+
+Invite someone who does the work and someone who can change it. Walk through one fictional example from start to finish. Ask what the user would do with the answer, how they would check it and what happens if it is wrong. Use the [technical intake](08-client-intake-checklist.md) with IT and source owners for the gaps, not as a second customer survey.
+
+| Answers | Decision to make | Evidence to request next |
+|---|---|---|
+| 01-06: task and current effort | Choose one frequent or costly problem. Compare a process fix, better search and an AI trial. | Baseline hours per month = monthly cases x minutes per case / 60. This is effort, not promised savings. Record estimates separately from measured figures. |
+| 07-12: audience and sources | Choose a pilot group, languages and one or two sources. Use search for stable documents and an authorised lookup for current facts. | Representative formats, busy-period counts, source owner and allowed/denied role pairs. Test workload before sizing hardware. |
+| 13-15: data and location | Rule out prohibited processing and support locations. Compare [on-site and cloud options](09-cloud-alternatives-and-safety.md) only within those limits. | Confirm restrictions, [privacy screening](13-gdpr-and-data-protection.md) and permitted data flow. If unresolved, use fictional material only or pause. |
+| 16-18: authority and customers | Separate staff help, public guidance and [signed-in account views](17-customer-support.md). Identify the human decision maker. | Start read-only. Exclude account access until ownership checks are proven. Never infer permission from a requested feature. |
+| 19-24: decision and budget | Agree trial scope, cost ceiling, operating owner and stop conditions, or recommend no trial. | Record baseline, target, reviewer, decision date and funding route in the scorecard. Mark unknown costs as assumptions, not zero. |
+
+**Return a one-page recommendation** to the sponsor for correction before quoting:
+
+- **Problem and scope:** ___ task, ___ users, ___ current effort, ___ explicitly excluded.
+- **Options:** keep or improve today's process ___; proposed alternative ___; why it fits better ___.
+- **Data and safeguards:** permitted sources and locations ___; forbidden uses ___; approvals still needed ___.
+- **Trial:** permitted test material ___; success measure and target ___; stop rule ___; reviewer ___.
+- **Costs and ownership:** estimated trial, rollout and monthly ranges with VAT basis ___; assumptions ___; service owner ___.
+- **Decision:** proceed / narrow / resolve prerequisites / do not proceed. Next action, responsible role and date ___.
+
 ## Engagement stages
 
 | Stage | Deliverable | Who decides whether to continue? |
 |---|---|---|
-| Discovery | [Completed intake](08-client-intake-checklist.md), permitted data flow, baseline task times, initial cost ceiling and exclusions | Sponsor, data owner and IT |
+| Discovery | Customer priorities, [technical intake](08-client-intake-checklist.md) and one-page recommendation | Sponsor, data owner and IT |
 | Feasibility | One staged host, approved example records, cold-start and recovery notes, [model comparison](04-model-and-inference-stack.md) | IT and domain reviewer |
 | On-site pilot | Limited user group, read-only source, measured load, permission and isolation evidence, operating cost and support estimate | Security, source owners and sponsor |
 | Rollout | Dated bill of materials, acceptance record, training, support contacts, fallback and agreed service hours | Service owner and budget holder |
